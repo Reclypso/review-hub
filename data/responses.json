@@ -45,5 +45,21 @@
     },
     "notes": "",
     "syncedAt": "2026-12-27T18:40:44.472Z"
+  },
+  "ssn-jump-quests": {
+    "status": "ready_for_bot",
+    "updatedAt": "2026-12-27T18:49:59.364Z",
+    "answers": {
+      "first-course": "high-tide",
+      "cheat-the-clock": "in",
+      "course-layout": "same-course-sometimes-flipped",
+      "treasure-odds": "a-sure-rare"
+    },
+    "questionNotes": {
+      "first-course": "merge this with the dangerous high tide idea I had on the earlier review.",
+      "treasure-odds": "Maybe add cosmetics and effects for rewards instead of just in game combat items like golden scarf trails or other cool fancy beautiful effects something that is premium like something in maplestory in the NX shop that costed real money and gave you a super cool effect. These extra effects can be selected at the start of any run or mode and are just cool flex items you have that dont give you in game advantage."
+    },
+    "notes": "",
+    "syncedAt": "2026-12-27T18:49:59.994Z"
   }
 }
