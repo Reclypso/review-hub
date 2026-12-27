@@ -19,5 +19,31 @@
     "answers": {},
     "notes": "",
     "syncedAt": "2026-12-27T07:31:08.000Z"
+  },
+  "ssn-rpg-depth": {
+    "status": "ready_for_bot",
+    "updatedAt": "2026-12-27T18:37:39.291Z",
+    "answers": {
+      "bosses-freed": "freed",
+      "home-style": "a-room-i-walk-around",
+      "gate-rarity": "about-two-lands-in-three",
+      "puzzle-fail-cost": "only-the-prize",
+      "earned-faces": "no-keep-all-28-from-run-one",
+      "pip-talk": "once-per-room-at-most",
+      "lost-face": "yes-as-the-final-reward",
+      "gambler-role": "rival",
+      "run-length": "keep-six-lands",
+      "top-puzzles": [
+        "dark-walk",
+        "dice-lock",
+        "don-t-wake-him"
+      ]
+    },
+    "questionNotes": {
+      "gate-rarity": "What are even in the fox gates? Also I think they should appear on the map even during a fight and you can still go in and come back out with the map unchanged\n",
+      "top-puzzles": "Also I like the tide lift idea maybe tide lift can be like a get to the tower before the tide drowns you type thing a more dangerous type of jump quest with good rewards if you make it to the top in time. It's kinda like this tower climbing game where lava is below you and if you touch it you die but in this you would just get washed away with the tide and maybe lose an item if you fail and go back to your original map."
+    },
+    "notes": "",
+    "syncedAt": "2026-12-27T18:40:44.472Z"
   }
 }
