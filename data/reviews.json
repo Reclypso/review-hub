@@ -1,0 +1,4282 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27T07:31:08.000Z",
+  "projects": [
+    {
+      "id": "six-sided-ninja",
+      "name": "Six-Sided Ninja"
+    },
+    {
+      "id": "emerald-tower",
+      "name": "Emerald Tower"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ssn-rpg-depth",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — RPG & Whole-Game Depth",
+      "status": "needs_review",
+      "postedAt": "2026-12-26",
+      "source": "Opus depth analysis, December 26, 2026. Read-only review of rooms, fight plans, story scenes, notes and saved test-bot runs. Nothing was changed, and Opus has not played it, so judge feel with your own hands.",
+      "summary": {
+        "lead": "You’re right that it feels repetitive, and the cause is specific. The game has plenty of stuff. What it lacks is different things to do: every fight asks you to kill everybody, every break is a shop, and after the opening heist almost nobody speaks to you again.",
+        "stats": [
+          {
+            "value": "36",
+            "label": "die faces"
+          },
+          {
+            "value": "47",
+            "label": "pieces of gear"
+          },
+          {
+            "value": "21",
+            "label": "combos"
+          },
+          {
+            "value": "18",
+            "label": "fox deals"
+          }
+        ],
+        "points": [
+          "**Why it repeats.** All six lands run the same eight rooms in the same order. In Lands 2 to 6, one small pest is about half of everything you meet.",
+          "**The plan is five pillars, in this order.** Strangers and wild rooms, Pip and the Fox speak, Fox Gates puzzle portals, the Teahouse as home, then saving between lands.",
+          "**One rule keeps it healthy.** The main run gives gear. Side activities give looks, story and trophies. Nothing outside a run makes a run easier.",
+          "**What not to add.** No levels or permanent stat boosts, no crafting or new currencies, no walkable town, no new monsters yet, no daily chores.",
+          "**Smallest possible taste.** Strangers, ten Pip lines and Dice Lock: one fix each for repetition, story and variety."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "why",
+          "title": "Why it feels bland now",
+          "blurb": "Same skeleton, same monsters, tiny shop breaks, a silent middle.",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "Every land has the same skeleton"
+            },
+            {
+              "type": "text",
+              "text": "Six lands with eight rooms each, and the order never changes. A full run plays this pattern six times. By the third land you know what is behind every door. Even the endings match: last enemy falls, prize die drops, gate opens."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Room",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Warm-up fight, 2 waves"
+                ],
+                [
+                  "2",
+                  "Fight, 3 waves, then three doors"
+                ],
+                [
+                  "3",
+                  "**Quiet room:** fox deal, die bench, treasure or capsule cat"
+                ],
+                [
+                  "4",
+                  "Harder fight, 3 waves"
+                ],
+                [
+                  "5",
+                  "Mini-boss"
+                ],
+                [
+                  "6",
+                  "**Quiet room:** Teahouse"
+                ],
+                [
+                  "7",
+                  "Hardest fight, 3 waves with elites"
+                ],
+                [
+                  "8",
+                  "Boss"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "It really is the same monster"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Each land has **four ordinary monsters**, one elite and one boss. They never visit each other’s lands.",
+                "One small pest does most of the work. In Lands 2 to 6 it is **about half of everything you meet**. In Snowbell Peaks, about 22 of the 41 monsters you fight on average are Ice Hares.",
+                "The elite makes the same two attacks in every land. Only its look, traits and one after-effect change.",
+                "The fight plans hold over 400 handwritten waves, but the variety is mostly in the numbers: three of these and one of those. You are rarely asked to do anything new.",
+                "Every monster arrives in the same puff of smoke and already knows where you are. You never find one asleep, stealing, arguing or running away."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "The breaks are shops, and they’re tiny"
+            },
+            {
+              "type": "stats",
+              "items": [
+                {
+                  "value": "11 s",
+                  "label": "spent in quiet rooms, by test bots"
+                },
+                {
+                  "value": "200 s",
+                  "label": "length of a whole land"
+                },
+                {
+                  "value": "~5%",
+                  "label": "of a land is rest"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Each quiet room is one screen wide and asks a single question: which upgrade do you want? That is more fight-thinking, so it doesn’t feel like rest. Apart from the capsule cat and the Fox looming over his deals, **nobody is there**. People linger more than bots, but the shape is clear."
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "Watch the Teahouse",
+              "text": "The drops and pacing update makes it simpler: one purchase and a rice cake. That is a cleaner choice, but it makes your main rest stop even shorter. It needs something human in its place."
+            },
+            {
+              "type": "heading",
+              "text": "The story sits at the two ends"
+            },
+            {
+              "type": "text",
+              "text": "The opening heist is excellent, and Pip is a real character in it with 13 lines. The ending is lovely too. Between them there are short land and boss scenes with no dialogue, and Pip’s only line during a normal run is “WAIT FOR ME!” The Fox, your main villain, says nothing until the finale."
+            },
+            {
+              "type": "text",
+              "text": "The best secret isn’t told at all. In the trailer idea, the curse took the thief’s face and left a die in its place. The game never mentions it."
+            },
+            {
+              "type": "heading",
+              "text": "The game doesn’t remember you"
+            },
+            {
+              "type": "text",
+              "text": "It saves found boots, stars, armor and charms, plus star awakenings. It doesn’t record wins, bosses beaten, combos discovered or best runs. After you beat the Nine-Tailed Fox, the title screen looks exactly the same."
+            },
+            {
+              "type": "heading",
+              "text": "What you asked for that’s partly there"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "You want",
+                "What exists",
+                "Why it doesn’t land"
+              ],
+              "rows": [
+                [
+                  "Breaks",
+                  "Two quiet rooms per land",
+                  "They’re menus with a floor"
+                ],
+                [
+                  "Progression",
+                  "Gear and star looks carry over",
+                  "Nothing in the world visibly changes"
+                ],
+                [
+                  "Story",
+                  "Heist, 12 short scenes, ending",
+                  "Silent in the middle"
+                ],
+                [
+                  "Random events",
+                  "Fox visits when Debt fills, storm gusts, coin-stealing crows",
+                  "Nearly all of them are punishments"
+                ],
+                [
+                  "Relaxed play",
+                  "Zen Mode, Die Lab",
+                  "Easier fighting, not a different activity"
+                ],
+                [
+                  "Puzzles",
+                  "**None**",
+                  "Nothing to fix; it’s a clean start"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "strangers",
+          "title": "Pillar 1: Strangers and wild rooms",
+          "tag": "Small, then Medium",
+          "blurb": "Directly fixes your strongest complaint, using monsters you already own.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**Swap rooms, don’t add them.** A full run is already long. Keep eight rooms and change what they hold."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Room",
+                "Proposed"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "Warm-up fight, sometimes with a stranger from another land"
+                ],
+                [
+                  "2",
+                  "Fight, then three doors"
+                ],
+                [
+                  "3",
+                  "Quiet choice, **with somebody in it**"
+                ],
+                [
+                  "4",
+                  "**Wild room:** a special event or signature room"
+                ],
+                [
+                  "5",
+                  "Mini-boss"
+                ],
+                [
+                  "6",
+                  "Teahouse, **with a guest and a Pip moment**"
+                ],
+                [
+                  "7",
+                  "Hardest fight"
+                ],
+                [
+                  "8",
+                  "Boss, **then the Fox reacts**"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Fights sit back to back in three places: after rooms 1, 4 and 7. Those are the spots where a surprise puzzle gate should open, at most once per land. A run then breathes in and out without a schedule you can memorise."
+            },
+            {
+              "type": "heading",
+              "text": "Events that break the pattern"
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Strangers",
+                  "tag": "Mostly existing pieces",
+                  "body": "A monster turns up in the wrong land: an Umbrella Ghost lost in the Lantern Market, or a Rain Frog sliding on ice. You already have 24 ordinary monsters, so this is the cheapest cure for “the same monster all the time”. Some rely on their home land’s oil, water or ice, so hand-pick the ones that travel well."
+                },
+                {
+                  "title": "Marked thief",
+                  "tag": "New behavior",
+                  "body": "A creature with a glowing sack doesn’t fight. It runs. Catch it before it reaches the edge, or lose the prize."
+                },
+                {
+                  "title": "Lights out",
+                  "tag": "Darkness exists",
+                  "body": "For one wave, only you, Pip and flames give light. Throw Pip to see what’s coming."
+                },
+                {
+                  "title": "Sleeping prize",
+                  "tag": "Mostly existing pieces",
+                  "body": "The Second Heist from your notes. Gold sits under a sleeping fox. Take it for Debt and an ambush, or walk past."
+                },
+                {
+                  "title": "Festival truce",
+                  "tag": "New scene, existing art",
+                  "body": "Lanterns are up, nobody is hostile, and there’s a mask-shooting stall. You have thirty seconds of fun and win a silly prize."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Your notes also have strong signature rooms for each land: the Die Merchant’s bet, Lightning Rod, High Tide and The Long Roll. These are the best possible use of room 4."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "How to start",
+              "text": "First let six to eight monsters travel. Then build one signature room, the Die Merchant, because it also introduces the Gambler. **Test:** after a run, can you name a room you remember?"
+            }
+          ]
+        },
+        {
+          "id": "voices",
+          "title": "Pillar 2: Pip and the Fox speak",
+          "tag": "Small",
+          "blurb": "The cheapest story in the game: short lines and an old scarf.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The rule is one line, one picture or one object at a time, never a wall of text. These build on ideas already in your notes."
+            },
+            {
+              "type": "heading",
+              "text": "Pip talks again"
+            },
+            {
+              "type": "text",
+              "text": "He barks at most once per room, with an off switch. Quiet rooms are where he should be most himself: napping on the counter, chasing the cat, staring at a statue of the Fox and going silent."
+            },
+            {
+              "type": "quotes",
+              "items": [
+                "AGAIN! AGAIN!",
+                "HE’S LISTENING.",
+                "MY FACE!",
+                "I KNOW THAT THRONE."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "The Fox reacts to how you play"
+            },
+            {
+              "type": "text",
+              "text": "After each boss, he says one short thing based on your run. This fits the overnight idea of him reading your bill at the end. He should always look like the real Nine-Tailed Fox boss, as you’ve already decided."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Your run",
+                "What he says"
+              ],
+              "rows": [
+                [
+                  "Many deals signed",
+                  "“SIGN AGAIN, THIEF.”"
+                ],
+                [
+                  "No Debt at all",
+                  "“SO CAREFUL. SO DULL.”"
+                ],
+                [
+                  "Pip thrown constantly",
+                  "“YOU’LL WEAR HIM OUT.”"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Small things that remember you"
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Old Scarf",
+                  "body": "Where you fell, your torn scarf hangs on a branch in the next run. Touch it and a few coins drop, with the label OLD SCARF. It says that run mattered."
+                },
+                {
+                  "title": "The snowman",
+                  "body": "In the Peaks scene, Pip befriends a snowman and the Daruma Giant crushes it. Let players find the pieces later and rebuild it. It costs little, and the heart-tug is already set up."
+                },
+                {
+                  "title": "Lands heal",
+                  "body": "Once you beat a boss, that land keeps a visible change in later runs: lit lanterns, open stalls or a ringing bell."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "The long arc, told across many runs"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "You steal Pip.",
+                "You learn the bosses are prisoners too.",
+                "Pip begins to recognise places. He knows that throne.",
+                "The Fox lets him go. **This ending already exists.**",
+                "The little fox turns up at your Teahouse: “ONE MORE GAME?”",
+                "Nine Tails, your planned challenge ladder. Each win returns one tail and one short memory.",
+                "The last memory shows the thief’s own face."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Step 5 fixes a real problem. Your ending says THE DIE IS YOURS, so why run again? Because now he’s **asking** to play, not hunting you."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "How to start",
+              "text": "About twenty Pip lines and ten Fox lines are enough. **Test:** does anyone turn Pip off? If so, he talks too much."
+            }
+          ]
+        },
+        {
+          "id": "fox-gates",
+          "title": "Pillar 3: Fox Gates, surprise puzzle portals",
+          "tag": "Medium",
+          "blurb": "Your best new idea, and the one players will talk about. Three puzzles to start, five on the shelf.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**What you see.** The last enemy falls. Sometimes blue foxfire curls up beside the normal exit and becomes a round gate. The label says FOX GATE. Step in or walk past."
+            },
+            {
+              "type": "heading",
+              "text": "The rules to hold to"
+            },
+            {
+              "type": "list",
+              "items": [
+                "One screen, usually under a minute, and you can leave at any time.",
+                "It opens only after a fight is won, never during one, and it’s never required.",
+                "Everyone gets the same plain Pip and bouncing stars inside, so no build is locked out.",
+                "Layouts are shuffled so answers can’t be memorised.",
+                "You lose no health. If a puzzle can cost Debt, the gate shows it before you enter."
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Rewards",
+              "text": "Pick one of two: a rare die face, a rare piece of gear, a dye or look, or a story page. Your idea of winning a rare item here is a good one. Just don’t make top-tier gear **guaranteed**, or the optional puzzle becomes homework."
+            },
+            {
+              "type": "heading",
+              "text": "Start with these three"
+            },
+            {
+              "type": "text",
+              "text": "One is about exploring, one is about thinking and one is about nerve. Together they’ll tell you quickly whether gates belong in the game."
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Dark Walk",
+                  "tag": "Exploring",
+                  "body": "The room is black. Pip glows. Throw him ahead and his light shows ledges and spikes for a moment. Remember them, jump, call him back, throw again.",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "Pip’s glow, aimed throws, darkness"
+                    },
+                    {
+                      "label": "New",
+                      "value": "The room and its hazards"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dice Lock",
+                  "tag": "Thinking",
+                  "body": "Three stone seals, each carved with a number. Throw Pip onto a seal so he lands showing that number. You already see his next face before you throw, and you can tip him one side in mid-air. Work out which seal to do first, then how to tip him for the rest. **The most “only in this game” puzzle on the list.**",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "Aiming, the face preview, tipping"
+                    },
+                    {
+                      "label": "New",
+                      "value": "The seals"
+                    }
+                  ]
+                },
+                {
+                  "title": "Don’t Wake Him",
+                  "tag": "Nerve",
+                  "body": "The Fox’s huge face fills the background, sleeping. Cross the room to the prize. When his eyes start to open, freeze. If he sees you move, he laughs, you return to the start and gain 1 Debt.",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "His face with shut, narrow, open and laughing eyes"
+                    },
+                    {
+                      "label": "New",
+                      "value": "The watching rule"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "On the shelf for later"
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Lantern Relay",
+                  "body": "Four dead lanterns, one star. Bounce a single star off the walls so it lights them all.",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "Bouncing stars"
+                    },
+                    {
+                      "label": "New",
+                      "value": "Lanterns that light. Today they’re all scenery"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tumbling Stone",
+                  "body": "A stone die taller than you blocks a path. Each star knocks it over one square, left or right. Roll it into the socket with the matching face up.",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "Stars turning dice, giant die art"
+                    },
+                    {
+                      "label": "New",
+                      "value": "A stone that moves across the floor"
+                    }
+                  ]
+                },
+                {
+                  "title": "Bell Song",
+                  "body": "Four bells hang at different heights. They play a short tune, flashing as they ring. Hit them in the same order with stars. The flashes mean you can solve it with the sound off.",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "Bell sounds and art"
+                    },
+                    {
+                      "label": "New",
+                      "value": "Bells you can play"
+                    }
+                  ]
+                },
+                {
+                  "title": "Three Rings",
+                  "body": "Paper hoops float in the air. Throw Pip, then strike him again in mid-air to send him through all three before he touches the ground.",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "Mid-air strikes and the slowed time around them"
+                    },
+                    {
+                      "label": "New",
+                      "value": "The hoops"
+                    }
+                  ]
+                },
+                {
+                  "title": "Tide Lift",
+                  "body": "A Moon Tide special. The water rises and falls on its own rhythm. Ride it up to a high shelf, then drop as it falls to reach a door below.",
+                  "meta": [
+                    {
+                      "label": "Exists",
+                      "value": "The changing tide and swimming"
+                    },
+                    {
+                      "label": "New",
+                      "value": "Almost only the room layout"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "Avoid mirror-beam puzzles for now",
+              "text": "They look tempting, but the only mirror in the game today belongs to one enemy, and beam puzzles don’t use Pip."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "How to start",
+              "text": "Three puzzles, and one gate per land at most. Make sure a new player sees one in their first run. **Test:** do players step in the second time without being told?"
+            }
+          ]
+        },
+        {
+          "id": "teahouse",
+          "title": "Pillar 4: The Teahouse as home",
+          "tag": "Medium, grows to Large",
+          "blurb": "Makes progress visible. One cozy room that fills up with the characters you’ve beaten.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Your Master Plan already says “The Teahouse is home” between runs, with a wardrobe mirror, claw rack and combo journal. It was never built, and it’s the best answer to “real RPG feel”. Make it **one cozy room, not a town**. You wake there after a run, and walking out of the gate starts the next one. RUN AGAIN stays the first button, so nobody has to visit."
+            },
+            {
+              "type": "heading",
+              "text": "Beaten bosses move in"
+            },
+            {
+              "type": "text",
+              "text": "This is Opus’s favorite idea in the report."
+            },
+            {
+              "type": "list",
+              "items": [
+                "A tiny Master Slime wobbles on a cushion.",
+                "The Paper Dragon hangs from the ceiling as a lantern.",
+                "The Thunder Tanuki drums softly in the corner.",
+                "The Twin Koi circle in the pond outside.",
+                "The Daruma Giant sits on a shelf, small and grumpy.",
+                "After a full win, the little fox from your ending curls up by the fire."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The story reason is already half there. The bosses fight with dice, the koi circle a stolen one, and the Fox Court has a Hall of Stolen Dice. Suppose the Fox bound them, and your win **freed** them. Every boss then becomes a reward you can see, with no extra power attached."
+            },
+            {
+              "type": "heading",
+              "text": "Somebody who remembers you: the Gambler"
+            },
+            {
+              "type": "text",
+              "text": "Start with one recurring character rather than a village. The Gambler, one of the four masked guards, is the natural pick. The Lantern Market already has a die merchant’s stall drawn with no merchant in it."
+            },
+            {
+              "type": "text",
+              "text": "You meet the Gambler off duty. They bet you can’t land Pip on a chosen face, and next time they remember who won. Then you reach the Fox Court and they’re standing guard. Now that fight means something. Keep the bets on **throwing skill**, never on luck, because your mood rule says “never a casino”."
+            },
+            {
+              "type": "heading",
+              "text": "Wishes, not chores"
+            },
+            {
+              "type": "text",
+              "text": "Snowbell Peaks already has a rack of wooden wish tablets drawn in the background. Before a run, hang **one of three** wishes:"
+            },
+            {
+              "type": "quotes",
+              "items": [
+                "SIGN NO DEALS",
+                "FREE THE KOI",
+                "LAND SIX SIXES"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "You also get a small daruma doll with one eye painted. When the wish comes true, the second eye fills in. Rewards are a dye, a journal page, a new look or a new die face added to the pool. Keep one wish at a time, with no daily list and no expiry."
+            },
+            {
+              "type": "heading",
+              "text": "Progress without breaking the game"
+            },
+            {
+              "type": "text",
+              "text": "Experience points and permanent stat boosts were deliberately cut, and Opus agrees. If every run makes you stronger, early lands become boring and losing just means you haven’t ground enough. Your own rule is the right one: **unlocks add options, never power.** RPG growth can still come from more options, more looks, more friends and more story."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "How to start",
+              "text": "Very small: save wins and bosses beaten, and show guests in one room. Add wishes, the journal and the shrine later. **Test:** do you visit when you don’t have to?"
+            }
+          ]
+        },
+        {
+          "id": "save",
+          "title": "Pillar 5: Save between lands",
+          "tag": "Medium",
+          "blurb": "No new fun by itself, but it makes long, relaxed play possible.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Today, quitting loses the whole run. That works against everything relaxed in this plan. If you add only one comfort feature, make it this one."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Test",
+              "text": "Do you finish more six-land runs over two sittings?"
+            }
+          ]
+        },
+        {
+          "id": "modes",
+          "title": "Relaxed play and crossover modes",
+          "blurb": "Things to do at home that give looks and story, never power.",
+          "blocks": [
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "The rule",
+              "text": "The main run gives gear. Side activities give looks, story and trophies. Nothing outside a run makes a run easier. A Fox Gate you find **during** a run counts as part of the run, so it may give gear. Replaying that puzzle from home may not."
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Teahouse evenings",
+                  "body": "Pet the cat, listen to the tanuki, see who moved in and try on gear. There’s no goal. Pip finds a new place to nap each visit."
+                },
+                {
+                  "title": "Shrine restoration",
+                  "body": "The title screen or Teahouse shows a dark, broken shrine. Each **first** repairs a piece: first boss freed, first combo found, first gate solved. No wood or stone to collect and no building timer. It’s a picture of everything you’ve done, and it grows the notebook’s idea of lighting one lantern per boss."
+                },
+                {
+                  "title": "Trophy shelf and combo journal",
+                  "body": "The game has 21 combos and doesn’t list them in one place. Put them in a book with dark silhouettes and a “1 AWAY” marker when you’re close."
+                },
+                {
+                  "title": "Trials",
+                  "body": "Each Fox Gate you’ve solved appears on a wall at home. Replay it for fewer throws and a better medal. This gives you a puzzle mode almost free, **after** the gates exist."
+                },
+                {
+                  "title": "Festival stall",
+                  "body": "The mask-shooting game from the truce event, playable at home. Good for two minutes while you decide on a loadout."
+                },
+                {
+                  "title": "Zen Mode",
+                  "body": "Already covers “let me enjoy the main run without stress”. Keep it. Let story and guests progress there too, so relaxed players aren’t shut out."
+                },
+                {
+                  "title": "Endless Waves and the weekly run",
+                  "tag": "Later",
+                  "body": "Both are in your notebook, and the plan is sensible: Endless opens after your first win and pays in a cape, not power. Leave both until later. Endless is **more fighting**, so it won’t fix what you described."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "build-order",
+          "title": "What to build, in order",
+          "blurb": "Ranked by fun for the effort, after the drops and pacing update.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Small mostly reuses what exists. Medium needs one new system and some art. Large needs several.",
+              "columns": [
+                "#",
+                "Pillar",
+                "Size",
+                "Why here"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "**Strangers and wild rooms**",
+                  "Small, then Medium",
+                  "Directly fixes your strongest complaint, using monsters you own"
+                ],
+                [
+                  "2",
+                  "**Pip and the Fox speak**",
+                  "Small",
+                  "The cheapest story in the game: short lines and Old Scarf"
+                ],
+                [
+                  "3",
+                  "**Fox Gates, first three puzzles**",
+                  "Medium",
+                  "Your best new idea, and the one players will talk about"
+                ],
+                [
+                  "4",
+                  "**Teahouse as home**",
+                  "Medium, grows to Large",
+                  "Makes progress visible"
+                ],
+                [
+                  "5",
+                  "**Save between lands**",
+                  "Medium",
+                  "No new fun by itself, but it makes long, relaxed play possible"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "After that: Trials, then Nine Tails, then Endless and the weekly run."
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "Smallest possible taste",
+              "text": "Build **Strangers, ten Pip lines and Dice Lock**. That’s one fix for repetition, one for story and one for variety."
+            }
+          ]
+        },
+        {
+          "id": "not-to-add",
+          "title": "What NOT to add",
+          "blurb": "Nine guardrails, and what to protect.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**Don’t add levels or permanent stat boosts.** They would make early runs feel like grinding and later ones feel easy.",
+                "**Don’t add crafting or more currencies.** Coins and Debt are clear. A third thing to count makes breaks feel like work again.",
+                "**Don’t force puzzles or put them mid-fight.** Some players will dislike them, and that’s fine if they can walk past.",
+                "**Don’t build a walkable town.** One lovable room beats six empty streets.",
+                "**Don’t write dialogue trees or escort missions.** Neither suits a game this fast.",
+                "**Don’t draw new monsters yet.** Remix the 24 you have first. You may find you don’t need more.",
+                "**Don’t add rooms on top of rooms.** If gates make runs drag, remove a wave from room 7.",
+                "**Don’t add more modes before the main run is fun.** Extra modes split your time and hide the problem.",
+                "**Don’t make daily chores.** People should come back because they want to."
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "Protect what already works",
+              "text": "The heist, seeing Pip’s face before the throw, dice you can cheat, the finale built from your own six faces, and short text."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "bosses-freed",
+          "source": "Section 7, question 1",
+          "prompt": "Are the bosses freed or beaten?",
+          "type": "single",
+          "hint": "Leans toward freed.",
+          "recommended": [
+            "freed"
+          ],
+          "section": "teahouse",
+          "options": [
+            {
+              "id": "freed",
+              "label": "Freed",
+              "detail": "Cozy Teahouse, kinder story"
+            },
+            {
+              "id": "beaten",
+              "label": "Beaten",
+              "detail": "Keeps the world darker"
+            }
+          ]
+        },
+        {
+          "id": "home-style",
+          "source": "Section 7, question 2",
+          "prompt": "Is home a room you walk around or a picture you click?",
+          "type": "single",
+          "hint": "No firm pick. Walking feels more RPG; a picture is cheaper and faster.",
+          "section": "teahouse",
+          "options": [
+            {
+              "id": "a-room-i-walk-around",
+              "label": "A room I walk around",
+              "detail": "Feels more RPG"
+            },
+            {
+              "id": "a-picture-i-click",
+              "label": "A picture I click",
+              "detail": "Cheaper and faster"
+            }
+          ]
+        },
+        {
+          "id": "gate-rarity",
+          "source": "Section 7, question 3",
+          "prompt": "How rare are Fox Gates?",
+          "type": "single",
+          "hint": "About two lands in three, so they stay a surprise.",
+          "recommended": [
+            "about-two-lands-in-three"
+          ],
+          "section": "fox-gates",
+          "options": [
+            {
+              "id": "every-land",
+              "label": "Every land"
+            },
+            {
+              "id": "about-two-lands-in-three",
+              "label": "About two lands in three"
+            },
+            {
+              "id": "about-one-land-in-three",
+              "label": "About one land in three"
+            }
+          ]
+        },
+        {
+          "id": "puzzle-fail-cost",
+          "source": "Section 7, question 4",
+          "prompt": "What does failing a puzzle cost?",
+          "type": "single",
+          "hint": "Only the prize, except Don’t Wake Him, where the Fox adds 1 Debt.",
+          "recommended": [
+            "only-the-prize"
+          ],
+          "section": "fox-gates",
+          "options": [
+            {
+              "id": "only-the-prize",
+              "label": "Only the prize",
+              "detail": "Except Don’t Wake Him, which adds 1 Debt"
+            },
+            {
+              "id": "only-the-prize-no-exceptions",
+              "label": "Only the prize, no exceptions"
+            },
+            {
+              "id": "1-debt-in-every-puzzle",
+              "label": "1 Debt in every puzzle"
+            }
+          ]
+        },
+        {
+          "id": "earned-faces",
+          "source": "Section 7, question 5",
+          "prompt": "Should some die faces be earned?",
+          "type": "single",
+          "hint": "No firm pick. All 28 ordinary faces are available from run one. New faces could be earned instead of locking old ones.",
+          "section": "teahouse",
+          "options": [
+            {
+              "id": "no-keep-all-28-from-run-one",
+              "label": "No, keep all 28 from run one"
+            },
+            {
+              "id": "lock-a-few-of-the-28",
+              "label": "Lock a few of the 28",
+              "detail": "New players get discoveries, you lose some today"
+            },
+            {
+              "id": "only-brand-new-faces-are-earned",
+              "label": "Only brand-new faces are earned"
+            }
+          ]
+        },
+        {
+          "id": "pip-talk",
+          "source": "Section 7, question 6",
+          "prompt": "How much should Pip talk?",
+          "type": "single",
+          "hint": "Your call. The plan caps him at one line per room, with an off switch.",
+          "section": "voices",
+          "options": [
+            {
+              "id": "chatterbox",
+              "label": "Chatterbox"
+            },
+            {
+              "id": "once-per-room-at-most",
+              "label": "Once per room at most"
+            },
+            {
+              "id": "rarely-and-it-hits-harder",
+              "label": "Rarely, and it hits harder"
+            }
+          ]
+        },
+        {
+          "id": "lost-face",
+          "source": "Section 7, question 7",
+          "prompt": "Do we ever see the thief’s lost face?",
+          "type": "single",
+          "hint": "Your call. Showing it is a strong final reward. Never showing it is a strong mystery.",
+          "section": "voices",
+          "options": [
+            {
+              "id": "yes-as-the-final-reward",
+              "label": "Yes, as the final reward"
+            },
+            {
+              "id": "never-keep-the-mystery",
+              "label": "Never, keep the mystery"
+            }
+          ]
+        },
+        {
+          "id": "gambler-role",
+          "source": "Section 7, question 8",
+          "prompt": "Should the Gambler be a friend, a rival or both?",
+          "type": "single",
+          "hint": "Your call. This decides how the Fox Court fight feels.",
+          "section": "teahouse",
+          "options": [
+            {
+              "id": "friend",
+              "label": "Friend"
+            },
+            {
+              "id": "rival",
+              "label": "Rival"
+            },
+            {
+              "id": "both",
+              "label": "Both"
+            }
+          ]
+        },
+        {
+          "id": "run-length",
+          "source": "Section 7, question 9",
+          "prompt": "Is six lands still the right default?",
+          "type": "single",
+          "hint": "Three might suit the relaxed game you’re describing, with six as the grand tour.",
+          "options": [
+            {
+              "id": "keep-six-lands",
+              "label": "Keep six lands"
+            },
+            {
+              "id": "three-lands-by-default",
+              "label": "Three lands by default",
+              "detail": "Six becomes the grand tour"
+            }
+          ]
+        },
+        {
+          "id": "top-puzzles",
+          "source": "Section 7, question 10",
+          "prompt": "Which three puzzles made you smile first?",
+          "type": "multi",
+          "max": 3,
+          "hint": "Would start with Dark Walk, Dice Lock and Don’t Wake Him, but trust your smile over that order.",
+          "recommended": [
+            "dark-walk",
+            "dice-lock",
+            "don-t-wake-him"
+          ],
+          "section": "fox-gates",
+          "options": [
+            {
+              "id": "dark-walk",
+              "label": "Dark Walk"
+            },
+            {
+              "id": "dice-lock",
+              "label": "Dice Lock"
+            },
+            {
+              "id": "lantern-relay",
+              "label": "Lantern Relay"
+            },
+            {
+              "id": "tumbling-stone",
+              "label": "Tumbling Stone"
+            },
+            {
+              "id": "don-t-wake-him",
+              "label": "Don’t Wake Him"
+            },
+            {
+              "id": "bell-song",
+              "label": "Bell Song"
+            },
+            {
+              "id": "three-rings",
+              "label": "Three Rings"
+            },
+            {
+              "id": "tide-lift",
+              "label": "Tide Lift"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-jump-quests",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — 60-Second Jump Quests",
+      "status": "needs_review",
+      "postedAt": "2026-12-26",
+      "source": "Opus Jump Quest ideas, Part 1, December 26, 2026. Ideas to review; nothing is approved or built. Distances come from the game’s own speed and jump numbers, and Opus has not played it, so your hands get the final say on feel. Two builds in progress change how he looks and aims when he throws, not how he moves.",
+      "summary": {
+        "lead": "Yes. Movement is the best thing in the game, and nothing today asks you to show it off. Start with a rooftop sprint in the Lantern Market.",
+        "stats": [
+          {
+            "value": "60 s",
+            "label": "on a six-pip die clock"
+          },
+          {
+            "value": "0.5 s",
+            "label": "back on your ledge after a slip"
+          },
+          {
+            "value": "4",
+            "label": "courses"
+          },
+          {
+            "value": "1 of 3",
+            "label": "rare pieces to pick"
+          }
+        ],
+        "points": [
+          "**Every skill stays on.** Double jumps, glides, swaps and speed boots all work, and each course has shortcuts that reward them.",
+          "**No MapleStory misery.** Wide ledges, no monsters, bumps that never hurt, and a slip costs about 3 seconds at most.",
+          "**The clock is a die.** Six pips, one going out every ten seconds. It starts on your first step, so you can look first.",
+          "**CHEAT THE CLOCK.** At zero, the Fox offers 10 more seconds for 1 Debt, once. It’s your whole game in one button.",
+          "**The treasure.** Finish in time and pick 1 of 3 rare pieces. Gold, under 40 seconds, adds a fourth choice and a look.",
+          "**Where they live.** A Jump Quest is a kind of Fox Gate: optional, only after a won fight, and it shares the limit of one gate per land."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "why-fits",
+          "title": "Why it fits",
+          "blurb": "The ninja is already fast and forgiving.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "He runs across a whole screen in under 4 seconds. A jump pressed slightly late off a ledge still counts. He can dash once in every jump, and drop fast by tapping Down."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "What made MapleStory’s annoying",
+                "What we do instead"
+              ],
+              "rows": [
+                [
+                  "Slow, fussy little hops",
+                  "Big jumps and dashes, with ledges wide enough to land running"
+                ],
+                [
+                  "One slip sends you back to the bottom",
+                  "You’re back on your last ledge in half a second"
+                ],
+                [
+                  "Your best skills don’t work inside",
+                  "Every skill works, and shortcuts reward them"
+                ],
+                [
+                  "Things knock you off",
+                  "No monsters. Obstacles bump you and never hurt"
+                ],
+                [
+                  "It drags on",
+                  "60 seconds, then it’s over"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skills",
+          "title": "What each skill buys you",
+          "blurb": "One block is one floor tile. The screen is 30 blocks wide and 17 tall.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "What it does on a course"
+              ],
+              "rows": [
+                [
+                  "**Everyone**",
+                  "Jumps almost 5 blocks up and 7 across, or 11 across with the air dash"
+                ],
+                [
+                  "**Spring-Coil Tabi** or **Updraft** face",
+                  "6 blocks up. With both, 7"
+                ],
+                [
+                  "**Flash-Step Tabi** or **Phoenix Wings**",
+                  "A second jump: about 9 blocks up. With both, three jumps and nearly 13"
+                ],
+                [
+                  "**Kite Cloak**",
+                  "Glides about 16 blocks, half a screen"
+                ],
+                [
+                  "**Amethyst Cloak**",
+                  "Throw Pip, dash while he’s in the air, and swap places: up to 16 blocks in any direction, and your dash comes back"
+                ],
+                [
+                  "**Body Swap** face",
+                  "If Pip lands on it, you appear where he landed"
+                ],
+                [
+                  "**Rising Shadow** face",
+                  "A second air dash"
+                ],
+                [
+                  "**Windrunner Tabi**, **Leaf Gale** face",
+                  "Run 20% and 12% faster"
+                ],
+                [
+                  "**Shadow-Stride Tabi**",
+                  "30% faster for 2 seconds each time you throw or tip Pip, and dashes come back sooner"
+                ],
+                [
+                  "**Tailwind** face, when it lands",
+                  "40% faster for 6 seconds, and your dash comes back"
+                ],
+                [
+                  "**Smoke Dash** face, when it lands",
+                  "Your dash comes back. You start every run with this one"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "What he can’t do today",
+              "text": "Wall jump, grab ledges, stand on Pip or call Pip back. Pip waits 4 seconds where he lands, then runs home, or you touch him to pick him up. Double jumps come only from the two pieces above. Hitting Pip in mid-air gives a small hop, enough to save a short jump but not to replace one."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "One thing to fix for these courses",
+              "text": "With no monsters to hit, Pip takes about 24 seconds to refill. So start each quest with him full, and hang a bell or two on the route. Hit one with a star and he’s full again."
+            }
+          ]
+        },
+        {
+          "id": "courses",
+          "title": "The four courses",
+          "blurb": "Rooftop Dash first, then a climb, a rising sea and a storm.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Rooftop Dash",
+                  "tag": "Lantern Market · build first",
+                  "body": "Sideways, six screens long, one screen tall.",
+                  "meta": [
+                    {
+                      "label": "Start",
+                      "value": "Run and hop along the stall roofs. Awnings already throw you over 7 blocks up, higher than any normal jump."
+                    },
+                    {
+                      "label": "Middle",
+                      "value": "Cross three drifting parade floats. Miss one and you land in the street, which is the slow road: slippery oil, then an awning back up."
+                    },
+                    {
+                      "label": "Late",
+                      "value": "Two curtains of fox fire. Only a dash gets through. Your opening heist already has one, and it bumps you back without hurting."
+                    },
+                    {
+                      "label": "Finish",
+                      "value": "Bounce up a staircase of awnings to the pagoda balcony."
+                    },
+                    {
+                      "label": "Shortcuts",
+                      "value": "With the Kite Cloak, leave an awning, hold Jump and sail most of a screen over the floats. With Shadow-Stride, throw Pip, then tip him to restart the speed burst. With the Amethyst Cloak, throw him past a float and swap. Flash-Step skips an awning at the end."
+                    }
+                  ]
+                },
+                {
+                  "title": "Sky Island Climb",
+                  "tag": "Twilight Fox Shrine",
+                  "body": "Straight up, about six screens and 25 jumps.",
+                  "meta": [
+                    {
+                      "label": "Bottom",
+                      "value": "Wide islands in an easy zigzag, with blossom falling past you."
+                    },
+                    {
+                      "label": "Middle",
+                      "value": "The path splits. The left side is steady steps. The right side is **the Needle**, small islands stacked 7 blocks apart."
+                    },
+                    {
+                      "label": "Top",
+                      "value": "Tiny islands, then a gate, the treasure and a view of the Fox Court far away."
+                    },
+                    {
+                      "label": "Shortcuts",
+                      "value": "The Needle opens for Flash-Step, Phoenix Wings, or Spring-Coil plus Updraft. With both second jumps you can skip whole islands. Anyone with Body Swap can throw Pip to a higher island. He shows his next face before you throw, and the first tip is free."
+                    }
+                  ]
+                },
+                {
+                  "title": "High Tide",
+                  "tag": "Moon Tide",
+                  "body": "Straight up, about five screens, with the sea rising under you. The water is the clock and the safety net.",
+                  "meta": [
+                    {
+                      "label": "Water",
+                      "value": "Fall in and you float. You can jump again from anywhere in water, but you move about a quarter slower. It stops a few ledges below the treasure, so floating alone never wins."
+                    },
+                    {
+                      "label": "Route",
+                      "value": "Up a wrecked boat, over sunken bells, across the great gate, then a last dry climb."
+                    },
+                    {
+                      "label": "Shortcuts",
+                      "value": "Water doesn’t slow a dash, so dash straight through flooded passages. Flash-Step refills the moment you touch water. The Kite Cloak crosses the gate in one glide."
+                    },
+                    {
+                      "label": "New",
+                      "value": "Today’s tide moves less than 2 blocks, so a rise this big is new. It would replace the smaller Tide Lift puzzle in the earlier plan."
+                    }
+                  ]
+                },
+                {
+                  "title": "Storm Stalks",
+                  "tag": "Bamboo Storm",
+                  "body": "Sideways, about five screens, then a short climb up a drum tower.",
+                  "meta": [
+                    {
+                      "label": "Start",
+                      "value": "Bamboo rafts sink as soon as you stand on them, so keep moving. They already do this."
+                    },
+                    {
+                      "label": "Middle",
+                      "value": "A wide ravine. The storm calls each gust a second early. Jump with it and you fly half again as far. Without it, take the lower rafts."
+                    },
+                    {
+                      "label": "Finish",
+                      "value": "Hop up the drums before the last gust fades."
+                    },
+                    {
+                      "label": "Shortcuts",
+                      "value": "Kite Cloak plus a gust carries you about four fifths of a screen in **one jump**. Rising Shadow’s two dashes ignore the wind completely."
+                    },
+                    {
+                      "label": "New",
+                      "value": "Gusts blow only during fights today, in a random direction. Here they’d blow forward on a steady beat you can learn."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Fox Court twist, for later",
+              "text": "Any course again, with fox fire climbing behind you."
+            }
+          ]
+        },
+        {
+          "id": "fairness",
+          "title": "Fairness and the clock",
+          "blurb": "Built for a plain ninja, with strong builds allowed to feel strong.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**Built for a plain ninja.** No climb is over 4 blocks and no gap is over 9, so nobody needs special gear. Aim for a clean plain run of about 45 seconds, which leaves 15 for mistakes.",
+                "**Falling.** You reappear on your last ledge in half a second with your dash ready, while the clock keeps running. A slip should never cost more than about 3 seconds. The game has no pits today, so this part is new.",
+                "**The clock is a die.** Six pips, one going out every ten seconds. It starts on your **first step**, so you can look first.",
+                "**Strong builds should feel strong.** Coin trails mark the fast lanes. Six Wind pieces wake **No Floor**, with endless air dashes, and that build will practically fly the course. Let it. Your Master Plan says to let players break the game."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Small protections"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Your face streak is frozen inside, so a throw here can’t break it.",
+                "Only one fox deal slows movement: Fox Skin, which doubles the wait between dashes. The courses still work, because you only get one dash per jump anyway.",
+                "Zen Mode gets 90 seconds.",
+                "You can leave at any time."
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "When time runs out",
+              "text": "The treasure closes. You lose no health. You keep every coin you touched, get a small bag of coins, and an exit opens beside you."
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "CHEAT THE CLOCK",
+              "text": "Opus’s favorite twist. At zero, the Fox offers 10 more seconds for 1 Debt, once. The gate would show this price before you step in."
+            }
+          ]
+        },
+        {
+          "id": "treasure",
+          "title": "The treasure",
+          "blurb": "A better prize than the Treasure room, without becoming homework.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "You finish",
+                "You get"
+              ],
+              "rows": [
+                [
+                  "Too late",
+                  "Your coins, plus a small bag"
+                ],
+                [
+                  "**In 60 seconds**",
+                  "**PICK 1 of 3 rare pieces**, better than the Treasure room, which promises only one rare"
+                ],
+                [
+                  "**Gold: in 40 seconds**",
+                  "A fourth piece to choose from, plus a look, such as a gold scarf trail"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Lean toward movement gear.** Flash-Step, Shadow-Stride and the Amethyst Cloak are all rare already. Win one here and the next course feels different. Boots you’ve worn already stay yours to start with, so that’s a lasting **option**, not extra power.",
+                "**Gold gives more choice, not more stuff.** Otherwise the strongest builds would just keep getting stronger.",
+                "**No promised legendary.** Four pieces drop only from fights today. Keep those special, so the quest never becomes homework.",
+                "**First time at the top:** ring a bell, see the view and hear one short line from Pip. Later, that bell hangs in your Teahouse."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Looks like these don’t exist in the game yet, so the first one is new art."
+            }
+          ]
+        },
+        {
+          "id": "where",
+          "title": "Where they appear, and build size",
+          "blurb": "A kind of Fox Gate, labelled 60 SECONDS.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "It uses the same blue gate, in the same spots (after rooms 1, 4 or 7), always after a won fight and always optional. It shares the limit of one gate per land, so runs don’t get longer. About one gate in three would be a Jump Quest."
+            },
+            {
+              "type": "heading",
+              "text": "Three Fox Gate rules it changes on purpose"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**You keep your own gear.** Puzzle gates give everyone the same kit.",
+                "**It’s bigger than one screen.**",
+                "**The course stays the same, so you can learn it.** Flip it left to right for variety, as the game already does with its fight rooms."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Put Rooftop Dash among the **first** three gates: one for thinking, one for nerve, one for speed."
+            },
+            {
+              "type": "text",
+              "text": "**Later, at the Teahouse:** replay finished courses on the Trials wall. Show two best times, **PLAIN NINJA** and **ANYTHING GOES**, and race your own ghost. Replays give medals and looks, never gear."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Build",
+                "Size"
+              ],
+              "rows": [
+                [
+                  "A rough Rooftop Dash you can race",
+                  "Small"
+                ],
+                [
+                  "A finished Rooftop Dash",
+                  "Medium"
+                ],
+                [
+                  "The first **tall** course",
+                  "A step bigger, because the camera has never moved up or down"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "If you want just one thing",
+              "text": "Build a rough Rooftop Dash and race it five times. If you want a sixth go, Jump Quests belong in the game."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "first-course",
+          "source": "Part 1, gut check 1",
+          "prompt": "Which course made you grin first?",
+          "type": "single",
+          "hint": "Would build Rooftop Dash first, but trust yourself.",
+          "recommended": [
+            "rooftop-dash"
+          ],
+          "section": "courses",
+          "options": [
+            {
+              "id": "rooftop-dash",
+              "label": "Rooftop Dash",
+              "detail": "Lantern Market, sideways sprint"
+            },
+            {
+              "id": "sky-island-climb",
+              "label": "Sky Island Climb",
+              "detail": "Fox Shrine, straight up"
+            },
+            {
+              "id": "high-tide",
+              "label": "High Tide",
+              "detail": "Moon Tide, rising sea"
+            },
+            {
+              "id": "storm-stalks",
+              "label": "Storm Stalks",
+              "detail": "Bamboo Storm, ride the gusts"
+            }
+          ]
+        },
+        {
+          "id": "cheat-the-clock",
+          "source": "Part 1, gut check 2",
+          "prompt": "CHEAT THE CLOCK for 1 Debt: in or out?",
+          "type": "single",
+          "hint": "In.",
+          "recommended": [
+            "in"
+          ],
+          "section": "fairness",
+          "options": [
+            {
+              "id": "in",
+              "label": "In",
+              "detail": "10 more seconds, once"
+            },
+            {
+              "id": "out",
+              "label": "Out",
+              "detail": "60 seconds is 60 seconds"
+            }
+          ]
+        },
+        {
+          "id": "course-layout",
+          "source": "Part 1, gut check 3",
+          "prompt": "Same course every time, or shuffled?",
+          "type": "single",
+          "hint": "The same, sometimes flipped, so you can master it.",
+          "recommended": [
+            "same-course-sometimes-flipped"
+          ],
+          "section": "where",
+          "options": [
+            {
+              "id": "same-course-sometimes-flipped",
+              "label": "Same course, sometimes flipped"
+            },
+            {
+              "id": "always-exactly-the-same",
+              "label": "Always exactly the same"
+            },
+            {
+              "id": "shuffled-every-time",
+              "label": "Shuffled every time"
+            }
+          ]
+        },
+        {
+          "id": "treasure-odds",
+          "source": "Part 1, gut check 4",
+          "prompt": "Treasure: a sure rare, or a gamble that could be legendary?",
+          "type": "single",
+          "hint": "The sure rare.",
+          "recommended": [
+            "a-sure-rare"
+          ],
+          "section": "treasure",
+          "options": [
+            {
+              "id": "a-sure-rare",
+              "label": "A sure rare"
+            },
+            {
+              "id": "a-gamble-maybe-legendary",
+              "label": "A gamble, maybe legendary"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-map-sizes",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — Different Map Sizes",
+      "status": "needs_review",
+      "postedAt": "2026-12-26",
+      "source": "Opus Jump Quest and map size ideas, Part 2, December 26, 2026. Ideas to review; nothing is approved or built.",
+      "summary": {
+        "lead": "Yes, and you’re half right. Widths already vary a little. Heights don’t: every room is exactly one screen tall. That’s why they blur together.",
+        "stats": [
+          {
+            "value": "960–2,048",
+            "label": "px wide today"
+          },
+          {
+            "value": "1 screen",
+            "label": "tall, in every room"
+          },
+          {
+            "value": "79",
+            "label": "rooms, all the same height"
+          }
+        ],
+        "points": [
+          "**You only ever see one screen.** So a 1.6-screen room and a 1.9-screen room look the same. The main floor also sits at the same height everywhere.",
+          "**Use contrast, not random sizes.** A tight brawl feels tighter right after a long chase. Reshape rooms you have instead of adding more.",
+          "**Tight and long rooms are the best deal.** Rooms can already be any width. The missing piece is an arrow to the last monster.",
+          "**Tall rooms have the biggest wow and the most work.** The camera, backgrounds and flying monsters all need to learn to climb.",
+          "**Rollout order.** One tight and one long fight per land, then Rooftop Dash, then Sky Island Climb, then one tall fight per land only if the climb feels great."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "today",
+          "title": "What the game has now",
+          "blurb": "Widths vary from 1 to 2.1 screens. Height never does.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Room",
+                "How many",
+                "Width",
+                "Height"
+              ],
+              "rows": [
+                [
+                  "Fights",
+                  "54",
+                  "1.5 to 2.1 screens, usually about 1.8",
+                  "**1 screen**"
+                ],
+                [
+                  "Mini-boss",
+                  "6",
+                  "1.2 to 1.5 screens",
+                  "**1 screen**"
+                ],
+                [
+                  "Boss",
+                  "6",
+                  "1.3 to 1.5 screens",
+                  "**1 screen**"
+                ],
+                [
+                  "Quiet rooms and Teahouse",
+                  "12",
+                  "Exactly 1 screen",
+                  "**1 screen**"
+                ],
+                [
+                  "Practice room (Die Lab)",
+                  "1",
+                  "1.5 screens",
+                  "**1 screen**"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "**Why they feel identical anyway:** you only see one screen at a time, so 1.6 and 1.9 screens look the same. The main floor also sits at the same height in every room, and no ledge is more than 10 blocks above it."
+            },
+            {
+              "type": "text",
+              "text": "**The camera** follows you left and right, shows slightly more of what’s ahead and stops at the room’s ends. It never moves up or down. Jumps are cut short at the top of the screen so you can’t leave the picture."
+            }
+          ]
+        },
+        {
+          "id": "shapes",
+          "title": "Three shapes: tight, long, tall",
+          "blurb": "What each one feels like, and what it risks.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Don’t make every room a random size. **Use contrast:** a tight brawl feels tighter right after a long chase. Reshape rooms you have instead of adding more."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Shape",
+                "What it feels like",
+                "What needs care",
+                "Risk"
+              ],
+              "rows": [
+                [
+                  "**Tight: 1 screen**",
+                  "A brawl with nowhere to hide",
+                  "Fewer monsters, since they shouldn’t appear on top of you",
+                  "**Low**"
+                ],
+                [
+                  "**Long: 3 to 4 screens**",
+                  "A running fight, with each wave further along",
+                  "Finding the last monster",
+                  "**Low to medium**"
+                ],
+                [
+                  "**Tall: 2 or more screens**",
+                  "A climb, with danger above and below",
+                  "Camera, backgrounds, flying monsters",
+                  "**Medium to high**"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "Tight and long are the best deal",
+              "text": "Rooms can already be any width, and one-screen rooms already work. New monsters already appear within about two thirds of a screen of you, so long fights would naturally travel along with you. The missing piece is an arrow to the last monster, because a wave won’t end until it’s dead. Gear you can’t see already gets an arrow."
+            }
+          ]
+        },
+        {
+          "id": "tall",
+          "title": "What tall rooms need",
+          "blurb": "The biggest wow and the most work.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "The camera has to learn to climb, as calmly as it moves sideways.",
+                "Every painted background is exactly one screen tall, so tall rooms need more art.",
+                "Flying monsters stay in a fixed height band, so they’d be left at the bottom.",
+                "Nothing should attack you from off screen. Some monsters already wait until you can see them, and all of them would have to."
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Pip is less of a worry than you’d think",
+              "text": "He bounces off the edges of the screen, so he stays in view. If he gets left behind, he runs home through walls within about 10 seconds. Only his upper limit needs to rise with the camera."
+            }
+          ]
+        },
+        {
+          "id": "leave-alone",
+          "title": "What to leave alone",
+          "blurb": "Three things that should stay the size they are.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**Boss arenas.** Their attacks are tuned to fit.",
+                "**The Teahouse.** Small is cozy.",
+                "**Zooming out to fit bigger rooms.** It would break your one-pixel-size rule."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rollout",
+          "title": "The order to go in",
+          "blurb": "Least risk first. Each step proves the next.",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**One tight fight and one long fight per land.** This gives the biggest “whole game” change for the least risk.",
+                "**Rooftop Dash.** At six screens, it also proves very long rooms work.",
+                "**Sky Island Climb.** This teaches the camera to climb in a room with no monsters, so much less can go wrong.",
+                "**One tall fight per land**, but only if the climb feels great."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The two ideas help each other: “get to the top” needs taller rooms, and a Jump Quest is the safest place to try the first one."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "favorite-shape",
+          "source": "Part 2, gut check 1",
+          "prompt": "Which excites you most?",
+          "type": "multi",
+          "hint": "Tight and long first, with tall arriving through the Jump Quest.",
+          "recommended": [
+            "tight-brawls",
+            "long-running-fights"
+          ],
+          "section": "shapes",
+          "options": [
+            {
+              "id": "tight-brawls",
+              "label": "Tight brawls",
+              "detail": "1 screen"
+            },
+            {
+              "id": "long-running-fights",
+              "label": "Long running fights",
+              "detail": "3 to 4 screens"
+            },
+            {
+              "id": "tall-climbs",
+              "label": "Tall climbs",
+              "detail": "2 or more screens high"
+            }
+          ]
+        },
+        {
+          "id": "land-shapes",
+          "source": "Part 2, gut check 2",
+          "prompt": "Should each land have its own shape?",
+          "type": "single",
+          "hint": "Yes. You’d feel which land you’re in.",
+          "recommended": [
+            "yes-a-shape-per-land"
+          ],
+          "section": "shapes",
+          "options": [
+            {
+              "id": "yes-a-shape-per-land",
+              "label": "Yes, a shape per land",
+              "detail": "Long Market streets, tall Shrine, tight Peaks passes"
+            },
+            {
+              "id": "no-mix-shapes-everywhere",
+              "label": "No, mix shapes everywhere"
+            }
+          ]
+        },
+        {
+          "id": "tall-camera",
+          "source": "Part 2, gut check 3",
+          "prompt": "In tall rooms, should the camera glide with you or flip up a screen at a time?",
+          "type": "single",
+          "hint": "Glide.",
+          "recommended": [
+            "glide"
+          ],
+          "section": "tall",
+          "options": [
+            {
+              "id": "glide",
+              "label": "Glide",
+              "detail": "Suits speed"
+            },
+            {
+              "id": "flip",
+              "label": "Flip",
+              "detail": "Cheaper, could reuse today’s backgrounds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-boss-overhaul",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — Full Boss Overhaul",
+      "status": "needs_review",
+      "postedAt": "2026-12-26",
+      "source": "Opus boss and audio review, Part A and Part C, December 26, 2026. Review only; nothing in the game was changed.",
+      "summary": {
+        "lead": "Your boss instinct is right. Today no boss hurts you by touch, three of the six never move between rolls, and the other three barely do. You can walk straight through all of them.",
+        "stats": [
+          {
+            "value": "1 pip",
+            "label": "for touching a boss"
+          },
+          {
+            "value": "1.5 s",
+            "label": "safe after a touch"
+          },
+          {
+            "value": "4 × 200",
+            "label": "HP split slimes"
+          },
+          {
+            "value": "12 s",
+            "label": "to kill all four"
+          }
+        ],
+        "points": [
+          "**Free movement.** Every boss drifts toward you between rolls, at 13 to 35% of your run speed. The die is saved for five unique skills plus STUMBLE.",
+          "**The body hurts, and dashing through it is safe.** Touching a boss costs 1 pip, then you get 1.5 safe seconds. No touch damage while he is Stumbled.",
+          "**Master Slime’s SPLIT** goes from 2 weak slimes to 4 with 200 health each. Kill all four in 12 seconds and he falls into a free STUMBLE. Survivors heal him 2% each.",
+          "**Gold signature attacks.** At half health, one side of the die turns gold and becomes a hard signature attack. The Fox’s comes at a quarter.",
+          "**Build order.** Free movement, contact damage and Master Slime first. You play it, then one boss at a time."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "today",
+          "title": "What the bosses do today",
+          "blurb": "Same loop for all six. The die glows for 2 seconds while the boss stands still.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Every boss follows the same loop: a short idle, the die spins, the die glows for about 2 seconds while the boss stands still, the attack, a short rest. Even the bosses that can drift only do so for about half a second per loop. Three star hits while the die glows tip it one side over. All boss hits cost 1 pip out of your 6."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Boss",
+                "Health",
+                "Moves between rolls",
+                "Hurts by touch",
+                "Sides on the die today"
+              ],
+              "rows": [
+                [
+                  "**Master Slime**",
+                  "6,800",
+                  "Never",
+                  "No",
+                  "SLAM, SPIT, SPLIT, ROLL, RAIN, STUMBLE"
+                ],
+                [
+                  "**Paper Dragon**",
+                  "7,200",
+                  "Slow drift, stops well short of you",
+                  "No",
+                  "DIVE ×2, BREATH ×2, FIRECRACKERS, STUMBLE"
+                ],
+                [
+                  "**Thunder Tanuki**",
+                  "7,600",
+                  "Slow drift, stops well short",
+                  "No",
+                  "THUNDERBOLTS ×2, DRUM ROLL, BELLY DROP, STORM GUST, STUMBLE"
+                ],
+                [
+                  "**Twin Koi**",
+                  "6,400",
+                  "Drift, stops short",
+                  "No",
+                  "TIDAL WAVE ×2, WHIRLPOOL, KOI LEAP, BUBBLE STORM, STUMBLE"
+                ],
+                [
+                  "**Daruma Giant**",
+                  "8,400",
+                  "Never",
+                  "No",
+                  "ROLL ×2, ICICLES, GLARE, SNOWFALL, STUMBLE"
+                ],
+                [
+                  "**Nine-Tailed Fox**",
+                  "8,800",
+                  "Never, except smoke teleports after attacks",
+                  "No",
+                  "Your own six faces, one attack per face family. Your weakest face is STUMBLE"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Mini-bosses, room 5 of each land"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Mini-boss",
+                "Health",
+                "Moves",
+                "Hurts by touch",
+                "Skills"
+              ],
+              "rows": [
+                [
+                  "**Shrine Elite**",
+                  "860",
+                  "Walks at you",
+                  "No",
+                  "Club sweep, leap slam"
+                ],
+                [
+                  "**Wardens of Lanterns, Storms, Tides, Frost**",
+                  "About 1,030",
+                  "Walks at you",
+                  "No",
+                  "Same two attacks. The slam adds fire pillars, lightning, bubbles or icicles"
+                ],
+                [
+                  "**The Four Masked Guards**",
+                  "94 to 188 each, extra tough",
+                  "Yes",
+                  "No",
+                  "Blade: three-step cut. Seal: stamp and fire. Fan: three talismans. Gambler: swaps places"
+                ],
+                [
+                  "**The Fox’s Bodyguard**",
+                  "440",
+                  "Walks at you",
+                  "No",
+                  "Ordinary elite attacks"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "A warden’s die only sets a trait (SHIELDED, RICH, BRUTAL, DROWSY, SWIFT or BRITTLE). It never picks an attack."
+            },
+            {
+              "type": "heading",
+              "text": "The main problems"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Repeats.** The Dragon has only three different skills. Tanuki, Koi and Daruma have four, with one doubled.",
+                "**The Fox looks repetitive.** Six attack families share only two body motions.",
+                "**Fights are short.** In a small set of automated test runs, beaten bosses lasted about 30 to 75 seconds. Master Slime lasted about 28. That is too short to see a full set of skills, so check boss health after the overhaul is playable."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "movement",
+          "title": "Free movement and contact damage",
+          "blurb": "One rule to learn: the body hurts, and dashing through it is safe.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Rule",
+                "Setting"
+              ],
+              "rows": [
+                [
+                  "Damage",
+                  "1 pip, the same as any other boss hit"
+                ],
+                [
+                  "Safe time after a touch",
+                  "1.5 seconds (normal hits give 1.1). He cannot touch-hit you again until you have left his body"
+                ],
+                [
+                  "Knockback",
+                  "About 40% stronger than a normal hit, always toward the open side of the room. If you are cornered, it throws you over him"
+                ],
+                [
+                  "What counts as touching",
+                  "The middle 60 to 65% of his body, never wider than one dash can clear. Brushing a tail or an ear is free"
+                ],
+                [
+                  "Dashing through",
+                  "Safe, with a short grace if the dash ends inside him"
+                ],
+                [
+                  "Warning cue",
+                  "A red rim glows on him when you get close. “DON’T TOUCH” shows once, at your first boss"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Contact is off when"
+            },
+            {
+              "type": "list",
+              "items": [
+                "He is Stumbled, stunned, arriving, changing phase or falling. A Stumble is your invitation to get in close.",
+                "He has just teleported or landed (first half second), so he can never appear on top of you and hit you.",
+                "He is doing a big movement skill. Then only the marked danger zone hurts, so one move can never hit twice."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How each boss drifts"
+            },
+            {
+              "type": "text",
+              "text": "He drifts at about 60% speed while the die glows and stops the moment an attack marker appears, so markers always tell the truth. All drift is 25% faster below half health."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Boss",
+                "How it drifts",
+                "Speed against your run"
+              ],
+              "rows": [
+                [
+                  "**Master Slime**",
+                  "Oozes in slow surges, squashing flat before each push",
+                  "15%"
+                ],
+                [
+                  "**Paper Dragon**",
+                  "Glides like a ribbon, dipping and rising",
+                  "30%"
+                ],
+                [
+                  "**Thunder Tanuki**",
+                  "Swaggers, belly first, and pauses to pat it",
+                  "23%"
+                ],
+                [
+                  "**Twin Koi**",
+                  "Circle each other while the pair glides at you",
+                  "35%"
+                ],
+                [
+                  "**Daruma Giant**",
+                  "Rocks side to side, and each rock shuffles him forward",
+                  "13%"
+                ],
+                [
+                  "**Nine-Tailed Fox**",
+                  "A slow, regal prowl that never looks hurried",
+                  "25%"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Who gets it",
+              "text": "All six bosses, the Shrine Elite and the Wardens. Ordinary monsters should stay safe to touch, or crowded rooms become a mess."
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "This breaks a written rule on purpose",
+              "text": "The game’s rule today is “only an enemy’s announced attack can hurt you”, and an automated check enforces it. The rule and the check both need updating."
+            }
+          ]
+        },
+        {
+          "id": "split",
+          "title": "Master Slime’s SPLIT",
+          "blurb": "Four tough slimes, a 12-second clock and a real reason to race.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "",
+                "Ordinary Lantern Slime",
+                "Split slime today",
+                "Proposed split slime"
+              ],
+              "rows": [
+                [
+                  "How many",
+                  "n/a",
+                  "2 (3 below half health)",
+                  "**4, always**"
+                ],
+                [
+                  "Health each",
+                  "90, rising to about 119 late in Land 1",
+                  "60",
+                  "**200**"
+                ],
+                [
+                  "Speed",
+                  "Normal",
+                  "Normal",
+                  "**Hops 30% faster, lunges about a third farther, shorter waits**"
+                ],
+                [
+                  "Damage",
+                  "1 pip",
+                  "1 pip",
+                  "**1 pip, and leaves sticky puddles**"
+                ],
+                [
+                  "Warning before a lunge",
+                  "0.45 seconds",
+                  "Same",
+                  "**Same, so it stays fair**"
+                ],
+                [
+                  "Coins",
+                  "Normal",
+                  "1",
+                  "**3**"
+                ],
+                [
+                  "Look",
+                  "Ordinary slime",
+                  "Identical",
+                  "**Bigger, darker jelly with a gold die pip glowing inside**"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How it plays"
+            },
+            {
+              "type": "list",
+              "items": [
+                "Two slimes land on each side of you. No more than two attack at once. Master Slime rolls less often while they are out.",
+                "**A 12-second clock starts.** Kill all four in time and he collapses into a free STUMBLE.",
+                "Any survivors hop back into him and heal him 2% each.",
+                "There are never more than four. If some are still alive, his die skips SPLIT."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Together they have 800 health, about 12% of the boss. That is more than triple today’s split slimes and more than double an ordinary slime. If 12 seconds feels too tight on starter gear, raise the clock before lowering their health. The darker slime needs one small new art sheet."
+            }
+          ]
+        },
+        {
+          "id": "master-slime",
+          "title": "Master Slime’s new skills",
+          "tag": "Medium",
+          "blurb": "Signature: SWALLOW. He inhales, and eats leftover split slimes to heal.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Quick means code and effects using art we already have. Art means new drawings or animation. Every boss keeps STUMBLE and the tipping game.",
+              "columns": [
+                "Side",
+                "Plan",
+                "What happens and how you see it coming",
+                "How you dodge",
+                "Build"
+              ],
+              "rows": [
+                [
+                  "**SLAM**",
+                  "Keep",
+                  "Leaps onto a marked spot and sends out two shockwaves. Twice below half health",
+                  "Leave the mark, then jump the wave",
+                  "Quick"
+                ],
+                [
+                  "**STICKY SPIT**",
+                  "Change",
+                  "Lobbed globs stick, swell, then pop",
+                  "Move away, or pop one early with a star",
+                  "Quick"
+                ],
+                [
+                  "**SPLIT**",
+                  "Change",
+                  "Four 200-health slimes and a 12-second clock",
+                  "Kill all four before the clock ends",
+                  "Art, small"
+                ],
+                [
+                  "**ROLL**",
+                  "Change",
+                  "Squashes, then rolls to the wall **and bounces back**",
+                  "Jump the first pass. The second bounces high, so run under it",
+                  "Quick"
+                ],
+                [
+                  "**RAIN**",
+                  "Change",
+                  "A marching wall of drops, shadows first, with one gap",
+                  "Walk with the gap",
+                  "Quick"
+                ],
+                {
+                  "tone": "gold",
+                  "cells": [
+                    "**SWALLOW**",
+                    "**Signature**, replaces RAIN",
+                    "Opens wide and inhales. The pull gets stronger, and he eats leftover split slimes to heal",
+                    "Dash away against the pull",
+                    "Quick"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-dragon",
+          "title": "Paper Dragon’s new skills",
+          "tag": "Large",
+          "blurb": "Signature: BLACKOUT. Only his eyes glow before each of three dives.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Side",
+                "Plan",
+                "What happens and how you see it coming",
+                "How you dodge",
+                "Build"
+              ],
+              "rows": [
+                [
+                  "**DIVE**",
+                  "Keep",
+                  "Diving strike through a marked zone, then one shockwave",
+                  "Dash behind him, then jump the wave",
+                  "Quick"
+                ],
+                [
+                  "**BREATH**",
+                  "Change",
+                  "Sweeps fire, turns once with a flash, and leaves a burning trail",
+                  "Get behind the sweep and watch for the turn",
+                  "Quick"
+                ],
+                [
+                  "**CRACKER STRING**",
+                  "Change",
+                  "A lit fuse runs along a string of firecrackers across the floor",
+                  "Dash through the gap that has already popped",
+                  "Quick"
+                ],
+                [
+                  "**SKY RUN**",
+                  "New",
+                  "Streaks across at one of three heights. Drifting paper shows which",
+                  "Stay low, jump, or take a ledge",
+                  "Quick"
+                ],
+                [
+                  "**THOUSAND FOLDS**",
+                  "New",
+                  "Folds into a flock of paper cranes. One carries his die",
+                  "Weave through and hit the die crane to end it early",
+                  "Art"
+                ],
+                {
+                  "tone": "gold",
+                  "cells": [
+                    "**BLACKOUT**",
+                    "**Signature**, replaces DIVE",
+                    "Eats the lanterns. In the dark, only his eyes glow before each of three dives",
+                    "Watch the eyes and dash on the flash",
+                    "Quick"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thunder-tanuki",
+          "title": "Thunder Tanuki’s new skills",
+          "tag": "Medium",
+          "blurb": "Signature: STORM SOLO. Remember the pattern the floor shows you.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Side",
+                "Plan",
+                "What happens and how you see it coming",
+                "How you dodge",
+                "Build"
+              ],
+              "rows": [
+                [
+                  "**THUNDER BEAT**",
+                  "Change",
+                  "Marked lightning lands on the beat of the music",
+                  "Step between marks in time",
+                  "Quick"
+                ],
+                [
+                  "**DRUM ROLL**",
+                  "Keep",
+                  "A drum roll with lightning, then one huge slam and two shockwaves",
+                  "Leave the marked floor, then jump the wave",
+                  "Quick"
+                ],
+                [
+                  "**BELLY BOUNCE**",
+                  "Change",
+                  "Belly drop, then smaller and faster bounces toward you",
+                  "Run under the first and jump the last",
+                  "Quick"
+                ],
+                [
+                  "**STORM GUST**",
+                  "Change",
+                  "Wind pushes you toward crackling lightning rods",
+                  "Run against it and dash past a rod",
+                  "Quick"
+                ],
+                [
+                  "**LEAF TRICK**",
+                  "New",
+                  "A puff of leaves, then three Tanuki. Only the real one casts a shadow",
+                  "Hit the real one. A wrong guess pops and zaps",
+                  "Art, small"
+                ],
+                {
+                  "tone": "gold",
+                  "cells": [
+                    "**STORM SOLO**",
+                    "**Signature**, replaces THUNDER BEAT",
+                    "Floor panels light up in a pattern, then lightning repeats it",
+                    "Remember the pattern and stand clear",
+                    "Quick"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "twin-koi",
+          "title": "Twin Koi’s new skills",
+          "tag": "Large",
+          "blurb": "Signature: BLACK TIDE, WHITE TIDE. Half the arena floods, then the other.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Side",
+                "Plan",
+                "What happens and how you see it coming",
+                "How you dodge",
+                "Build"
+              ],
+              "rows": [
+                [
+                  "**TIDAL WAVE**",
+                  "Change",
+                  "Low waves and tall waves. Foam height shows which",
+                  "Jump the low one, dash through the tall one",
+                  "Quick"
+                ],
+                [
+                  "**WHIRLPOOL**",
+                  "Keep",
+                  "Pulls you toward the spinning pair",
+                  "Run out, and dash if caught",
+                  "Quick"
+                ],
+                [
+                  "**KOI LEAP**",
+                  "Change",
+                  "The two leap across each other along dotted arcs",
+                  "Stand where the arcs cross overhead",
+                  "Art"
+                ],
+                [
+                  "**BUBBLE STORM**",
+                  "Keep",
+                  "Rows of bubbles rise from marked spots. Below half health the gap disappears",
+                  "Slip through the gap, or pop your own gap with a star",
+                  "Quick"
+                ],
+                [
+                  "**SKIPPING ROPE**",
+                  "New",
+                  "They take opposite ends and swing a glowing line, faster each pass",
+                  "Jump in rhythm",
+                  "Art"
+                ],
+                {
+                  "tone": "gold",
+                  "cells": [
+                    "**BLACK TIDE, WHITE TIDE**",
+                    "**Signature**, replaces TIDAL WAVE",
+                    "Half the arena turns black and half white. One half floods, then the other. The next side ripples first",
+                    "Cross on the ripple, and do not stop",
+                    "Quick"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Both koi are drawn as one picture today. Drawing them separately is what makes this boss Large, and it unlocks two skills."
+            }
+          ]
+        },
+        {
+          "id": "daruma-giant",
+          "title": "Daruma Giant’s new skills",
+          "tag": "Large",
+          "blurb": "Signature: DARUMA TOWER. Knock out the glowing slice before he topples.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Side",
+                "Plan",
+                "What happens and how you see it coming",
+                "How you dodge",
+                "Build"
+              ],
+              "rows": [
+                [
+                  "**ROLL**",
+                  "Change",
+                  "Fast roll. Hitting the wall shakes marked icicles loose",
+                  "Take a ledge, then watch the ceiling",
+                  "Quick"
+                ],
+                [
+                  "**ICICLES**",
+                  "Change",
+                  "Fallen icicles stay standing for a while as cover",
+                  "Avoid the marks, then remember where they stand",
+                  "Quick"
+                ],
+                [
+                  "**GLARE**",
+                  "Change",
+                  "His eyes light up, then beams sweep the room",
+                  "Hide behind an icicle or get onto a ledge",
+                  "Quick, new beam effect"
+                ],
+                [
+                  "**SNOWFALL**",
+                  "Change",
+                  "Snowballs grow as they roll",
+                  "Jump them early while small",
+                  "Quick"
+                ],
+                [
+                  "**SIX COUNT**",
+                  "New",
+                  "He tumbles and lands on a number. That many shockwaves follow",
+                  "Read the number and jump that many times",
+                  "Quick"
+                ],
+                {
+                  "tone": "gold",
+                  "cells": [
+                    "**DARUMA TOWER**",
+                    "**Signature**, replaces SNOWFALL",
+                    "He becomes a wobbling stack of slices, like the hammer toy, and starts to topple on you",
+                    "Knock out the glowing slice, or run clear",
+                    "Art"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nine-tailed-fox",
+          "title": "Nine-Tailed Fox’s new skills",
+          "tag": "Large",
+          "blurb": "Signature: NINE TAILS, at a quarter health. Your six faces become six different fights.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Keep the best idea in the game: **he rolls your own six faces against you.** Give each family its own attack, so six faces means six fights."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Face family",
+                "Plan",
+                "What happens and how you see it coming",
+                "How you dodge",
+                "Build"
+              ],
+              "rows": [
+                [
+                  "**Star**",
+                  "Change",
+                  "A ring of nine stars closes in. The gap slowly rotates",
+                  "Leave through the gap",
+                  "Quick"
+                ],
+                [
+                  "**Shadow**",
+                  "New",
+                  "Your own shadow repeats your last 3 seconds of movement and hurts",
+                  "Never double back",
+                  "Quick"
+                ],
+                [
+                  "**Wind**",
+                  "Change",
+                  "Wide tail sweep, then a gale",
+                  "Get behind him: that side is safe",
+                  "Quick"
+                ],
+                [
+                  "**Fox**",
+                  "Change",
+                  "Foxfire races down marked lanes",
+                  "Move to the unlit lane",
+                  "Quick"
+                ],
+                [
+                  "**Venom**",
+                  "Change",
+                  "Pools spread and shrink the safe floor",
+                  "Save a ledge for last",
+                  "Quick"
+                ],
+                [
+                  "**Blood**",
+                  "Change",
+                  "Jaws snap where you stand, three times",
+                  "Keep moving and dash the third",
+                  "Quick"
+                ],
+                {
+                  "tone": "gold",
+                  "cells": [
+                    "**NINE TAILS**",
+                    "**Signature**, at a quarter health",
+                    "Nine quick strikes. A tail goes dark after each",
+                    "Survive all nine and he drops into a free STUMBLE",
+                    "Quick first, art later"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "He can glide on his existing frames at first. A proper prowl animation should follow, because he is the final boss."
+            }
+          ]
+        },
+        {
+          "id": "mini-bosses",
+          "title": "Mini-bosses",
+          "tag": "Medium as a set",
+          "blurb": "One new land signature each. The Bodyguard stays as he is.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Mini-boss",
+                "New land signature",
+                "How you dodge",
+                "Build"
+              ],
+              "rows": [
+                [
+                  "**Shrine Elite**",
+                  "SHRINE BELL: a ring wave spreads from a struck bell",
+                  "Jump the ring",
+                  "Quick"
+                ],
+                [
+                  "**Warden of Lanterns**",
+                  "LANTERN TOSS: thrown lanterns leave fire where they land",
+                  "Move off the marked spots",
+                  "Quick"
+                ],
+                [
+                  "**Warden of Storms**",
+                  "LIGHTNING ROD: plants a rod that links to him with a bolt",
+                  "Never stand between them",
+                  "Quick"
+                ],
+                [
+                  "**Warden of Tides**",
+                  "UNDERTOW: the floor drags you toward his club",
+                  "Jump often, dash out",
+                  "Quick"
+                ],
+                [
+                  "**Warden of Frost**",
+                  "ICE WALLS: walls box you in before the slam",
+                  "Break one with stars or hop it",
+                  "Quick"
+                ],
+                [
+                  "**Four Masked Guards**",
+                  "One shared die picks which two attack together. The last one standing goes all out",
+                  "Read the pair, choose who falls last",
+                  "Quick"
+                ],
+                [
+                  "**The Fox’s Bodyguard**",
+                  "No change",
+                  "—",
+                  "—"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "order",
+          "title": "Build order",
+          "blurb": "Master Slime first, the Fox near the end, using everything learned.",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "**Free movement and contact damage, plus Master Slime.** Play it and tune it.",
+                "**Thunder Tanuki:** the most new fun for the least new art.",
+                "**Paper Dragon:** the thinnest skill set today.",
+                "**Daruma Giant.**",
+                "**Twin Koi.**",
+                "**Nine-Tailed Fox**, using everything learned.",
+                "**Wardens and Guards.**"
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "Expect to tune after you play",
+              "text": "Build each boss’s new sounds with its skills. Everything here makes the game harder, and the clumsiest test bot already takes 6 to 17 hits per boss against your 6 health."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "touch-damage",
+          "source": "Part C, decision 1",
+          "prompt": "Touching a boss costs 1 pip?",
+          "type": "single",
+          "hint": "Yes, for all bosses, the Shrine Elite and the Wardens. Ordinary monsters stay safe to touch.",
+          "recommended": [
+            "yes-bosses-shrine-elite-and-wardens"
+          ],
+          "section": "movement",
+          "options": [
+            {
+              "id": "yes-bosses-shrine-elite-and-wardens",
+              "label": "Yes, bosses, Shrine Elite and Wardens",
+              "detail": "Ordinary monsters stay safe to touch"
+            },
+            {
+              "id": "yes-but-only-the-six-bosses",
+              "label": "Yes, but only the six bosses"
+            },
+            {
+              "id": "no-touch-damage",
+              "label": "No touch damage"
+            }
+          ]
+        },
+        {
+          "id": "touch-safety",
+          "source": "Part C, decision 2",
+          "prompt": "Touch safety: 1.5 safe seconds, dashing through is safe, no touch damage during STUMBLE?",
+          "type": "single",
+          "hint": "Yes.",
+          "recommended": [
+            "yes-all-three"
+          ],
+          "section": "movement",
+          "notePrompt": "What would you change?",
+          "options": [
+            {
+              "id": "yes-all-three",
+              "label": "Yes, all three"
+            },
+            {
+              "id": "change-something",
+              "label": "Change something",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "drift-speed",
+          "source": "Part C, decision 3",
+          "prompt": "Slow drift, 13 to 35% of your run speed and a little faster below half health?",
+          "type": "single",
+          "hint": "Yes.",
+          "recommended": [
+            "yes-13-to-35"
+          ],
+          "section": "movement",
+          "options": [
+            {
+              "id": "yes-13-to-35",
+              "label": "Yes, 13 to 35%"
+            },
+            {
+              "id": "slower",
+              "label": "Slower"
+            },
+            {
+              "id": "faster",
+              "label": "Faster"
+            }
+          ]
+        },
+        {
+          "id": "boss-order",
+          "source": "Part C, decision 4",
+          "prompt": "Which bosses first?",
+          "type": "single",
+          "hint": "Master Slime first, you play it, then one boss at a time.",
+          "recommended": [
+            "master-slime-then-one-at-a-time"
+          ],
+          "section": "order",
+          "options": [
+            {
+              "id": "master-slime-then-one-at-a-time",
+              "label": "Master Slime, then one at a time",
+              "detail": "You play it before the next"
+            },
+            {
+              "id": "all-at-once",
+              "label": "All at once"
+            }
+          ]
+        },
+        {
+          "id": "split-slimes",
+          "source": "Part C, decision 5",
+          "prompt": "SPLIT: 4 slimes with 200 health each?",
+          "type": "single",
+          "hint": "Yes.",
+          "recommended": [
+            "yes-4-200-health"
+          ],
+          "section": "split",
+          "options": [
+            {
+              "id": "yes-4-200-health",
+              "label": "Yes, 4 × 200 health"
+            },
+            {
+              "id": "4-slimes-less-health",
+              "label": "4 slimes, less health"
+            },
+            {
+              "id": "fewer-slimes",
+              "label": "Fewer slimes"
+            }
+          ]
+        },
+        {
+          "id": "split-clock",
+          "source": "Part C, decision 6",
+          "prompt": "SPLIT clock: kill all four in 12 seconds for a free STUMBLE, or survivors heal him 2% each?",
+          "type": "single",
+          "hint": "Yes. If it feels too tight on starter gear, raise the clock before lowering their health.",
+          "recommended": [
+            "yes-12-seconds-and-2"
+          ],
+          "section": "split",
+          "options": [
+            {
+              "id": "yes-12-seconds-and-2",
+              "label": "Yes, 12 seconds and 2%"
+            },
+            {
+              "id": "yes-but-a-longer-clock",
+              "label": "Yes, but a longer clock"
+            },
+            {
+              "id": "no-clock",
+              "label": "No clock"
+            }
+          ]
+        },
+        {
+          "id": "gold-signature",
+          "source": "Part C, decision 7",
+          "prompt": "A hard gold signature attack at half health for each boss (a quarter for the Fox)?",
+          "type": "single",
+          "hint": "Yes.",
+          "recommended": [
+            "yes"
+          ],
+          "section": "nine-tailed-fox",
+          "options": [
+            {
+              "id": "yes",
+              "label": "Yes"
+            },
+            {
+              "id": "yes-but-easier",
+              "label": "Yes, but easier"
+            },
+            {
+              "id": "no-signature-attacks",
+              "label": "No signature attacks"
+            }
+          ]
+        },
+        {
+          "id": "skill-cuts",
+          "source": "Part C, decision 8",
+          "prompt": "Any skill in the new sets you want to cut or swap?",
+          "type": "single",
+          "hint": "None, build them as listed.",
+          "recommended": [
+            "none-build-as-listed"
+          ],
+          "section": "master-slime",
+          "notePrompt": "Which skills, and what instead?",
+          "options": [
+            {
+              "id": "none-build-as-listed",
+              "label": "None, build as listed"
+            },
+            {
+              "id": "cut-or-swap-some",
+              "label": "Cut or swap some",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "new-boss-art",
+          "source": "Part C, decision 9",
+          "prompt": "New art for the bigger skills?",
+          "type": "single",
+          "hint": "Yes, made when we reach each boss: paper cranes, separate koi, Daruma tower, split slimes and Tanuki copies.",
+          "recommended": [
+            "yes-when-we-reach-each-boss"
+          ],
+          "section": "order",
+          "notePrompt": "Which pieces of art?",
+          "options": [
+            {
+              "id": "yes-when-we-reach-each-boss",
+              "label": "Yes, when we reach each boss"
+            },
+            {
+              "id": "only-some-of-it",
+              "label": "Only some of it",
+              "asksNote": true
+            },
+            {
+              "id": "no-new-art-for-now",
+              "label": "No new art for now"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-elevenlabs-audio",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — Full ElevenLabs Audio Replacement",
+      "status": "needs_review",
+      "postedAt": "2026-12-26",
+      "source": "Opus boss and audio review, Part B and Part C, December 26, 2026. No sound was made and no credits were spent. Opus cannot listen to audio: these findings come from sound records, the tools that made each file, exact file matching and frequency measurements. The final judgement is yours.",
+      "summary": {
+        "lead": "Only 46 of the 323 sound files are pure ElevenLabs. The Fox’s voice is already one of them, and it still sounds bad, so “make it in ElevenLabs” is not enough by itself. He needs one designed voice, picked by your ears.",
+        "stats": [
+          {
+            "value": "323",
+            "label": "files audited"
+          },
+          {
+            "value": "3",
+            "label": "replacement batches"
+          },
+          {
+            "value": "70k–100k",
+            "label": "credits for everything"
+          },
+          {
+            "value": "60",
+            "label": "paid takes rescued"
+          }
+        ],
+        "split": {
+          "title": "Where the 323 files came from",
+          "unit": "files",
+          "parts": [
+            {
+              "key": "pure",
+              "label": "Pure ElevenLabs",
+              "value": 46,
+              "percent": "14%"
+            },
+            {
+              "key": "mixed",
+              "label": "Half and half",
+              "value": 85,
+              "percent": "26%"
+            },
+            {
+              "key": "none",
+              "label": "No ElevenLabs",
+              "value": 192,
+              "percent": "59%"
+            }
+          ]
+        },
+        "points": [
+          "**Why the Fox sounds bad.** One-line prompts produced three different characters, the laughs are heavily muffled, a fake echo was added, and no person listened before it went in.",
+          "**Why “ElevenLabs” sounds still feel like the base ones.** In 85 half-and-half files, the first instant is still the old computer-made hit, and it carries on quietly underneath.",
+          "**Three batches.** Fox and bosses first, then combat, dice and movement, then interface, cutscenes and music.",
+          "**It fits your Creator plan.** Roughly 70,000 credits by estimate, or 100,000 with plenty of retries. Music is most of that.",
+          "**A free head start.** 60 ElevenLabs takes you already paid for were never used, including real fox barks, howls and growls. They have since been copied somewhere permanent."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "count",
+          "title": "The exact count",
+          "blurb": "46 pure, 85 mixed, 192 computer-made. Every one of them is in use.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "Counted by file",
+              "columns": [
+                "Group",
+                "Pure ElevenLabs",
+                "Half and half",
+                "No ElevenLabs",
+                "Total files"
+              ],
+              "rows": [
+                [
+                  "Sound effects and Fox voice",
+                  "35",
+                  "85",
+                  "113",
+                  "233"
+                ],
+                [
+                  "Land ambience",
+                  "7",
+                  "0",
+                  "0",
+                  "7"
+                ],
+                [
+                  "Music",
+                  "4",
+                  "0",
+                  "53",
+                  "57"
+                ],
+                [
+                  "Cutscenes",
+                  "0",
+                  "0",
+                  "26",
+                  "26"
+                ],
+                [
+                  "**Total**",
+                  "**46 (14%)**",
+                  "**85 (26%)**",
+                  "**192 (59%)**",
+                  "**323**"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "caption": "Counted by item",
+              "columns": [
+                "Item",
+                "Pure",
+                "Mixed",
+                "Computer-made"
+              ],
+              "rows": [
+                [
+                  "Different sounds (94)",
+                  "12",
+                  "23",
+                  "59"
+                ],
+                [
+                  "Songs (15)",
+                  "3",
+                  "1",
+                  "11"
+                ],
+                [
+                  "Ambience beds (7)",
+                  "7",
+                  "0",
+                  "0"
+                ],
+                [
+                  "Cutscene soundtracks (13)",
+                  "0",
+                  "0",
+                  "13"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Half and half** means the first instant of each sound is still the old computer-made hit, and it carries on quietly underneath the ElevenLabs part. That may be why “ElevenLabs” sounds still feel like the base ones.",
+                "**Every sound is used.** There are no duplicate or left-over files in the game. A line in the project notes about old unused sounds is out of date.",
+                "**The audio workshop folder** holds 142 more files, all computer-made. 98 are exact copies of files already counted above, so they were not counted twice.",
+                "**Misleading label:** 10 songs sit in a folder labelled ElevenLabs but are computer-made."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inventory",
+          "title": "What is what",
+          "blurb": "All seven categories, by name.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Category",
+                "Files",
+                "Where it came from"
+              ],
+              "rows": [
+                [
+                  "**Pure ElevenLabs**",
+                  "46",
+                  "`fox_laugh`, `fox_heh`, `fox_cackle`, `fox_snarl`, `fox_fall`, `thunder`, `tide_turn`, `splash`, `boss_beaten`, `win`, `defeat`, `duo`; 7 ambience beds; title, ending and teahouse music; one layer of the Fox boss song"
+                ],
+                [
+                  "**Mixed: fights**",
+                  "39",
+                  "`roar`, `elite`, `slam`, `slime_slam`, `splat`, `kill`, `dragon_roar`, `kitsune_cursed_roll_bell`, `hero_star_hit`, `pip_tumble`, `pip_land_clack`"
+                ],
+                [
+                  "**Mixed: die face powers**",
+                  "46",
+                  "12 powers: star, smoke, ricochet, afterimage, venom, coin, glass, leaf, slime, bell, boulder, cyclone"
+                ],
+                [
+                  "**Computer-made: workshop pack**",
+                  "92",
+                  "38 sounds: ninja moves, Pip, coins, streak chimes, enemy warning, and Dragon, Tanuki, Koi, Daruma and Fox skills"
+                ],
+                [
+                  "**Computer-made: small sounds**",
+                  "21",
+                  "`ui_move`, `ui_ok`, `ui_deny`, `bounce`, `catch`, `clack`, `clear`, `full`, `heal`, `jump`, `lights_out`, `mercy`, `poof`, `portal`, `shoot`, `swing`, `tax`, `throw`, `throw_big`, `drop_rare`, `drop_legendary`"
+                ],
+                [
+                  "**Computer-made: music layers**",
+                  "53",
+                  "10 land and boss songs (44 layers), all of Land 1 (6), three layers of the Fox boss song"
+                ],
+                [
+                  "**Computer-made: cutscenes**",
+                  "26",
+                  "13 scenes, each with one music and one effects file"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "**Evidence:** the ElevenLabs files have records listing the service, prompt and take (made December 23). The workshop pack’s own brief says no ElevenLabs, and the small-sound tool describes itself as “no samples, no services”."
+            }
+          ]
+        },
+        {
+          "id": "fox",
+          "title": "Why the Fox sounds bad",
+          "blurb": "32 files: 19 pure ElevenLabs, 1 mixed, 12 computer-made, and no single voice.",
+          "blocks": [
+            {
+              "type": "table",
+              "caption": "There are also computer-made Fox barks in the cutscenes.",
+              "columns": [
+                "Sound",
+                "Files",
+                "Made by",
+                "When you hear it",
+                "Problem"
+              ],
+              "rows": [
+                [
+                  "`fox_laugh`",
+                  "4",
+                  "ElevenLabs",
+                  "He collects a Debt, or a deal is signed",
+                  "Prompted as an “ancient, breathy” spirit. Very muffled"
+                ],
+                [
+                  "`fox_heh`",
+                  "4",
+                  "ElevenLabs",
+                  "Fox Mask tips, Wild Face, Pip theft",
+                  "Prompted as a raspy old man, a different character"
+                ],
+                [
+                  "`fox_cackle`",
+                  "3",
+                  "ElevenLabs",
+                  "He tips his die back or takes coins",
+                  "Same raspy man, very muffled"
+                ],
+                [
+                  "`fox_snarl`",
+                  "4",
+                  "ElevenLabs",
+                  "Heist, hex, phase changes",
+                  "Prompted as a huge beast, a third character. Two takes are mostly bass"
+                ],
+                [
+                  "`fox_fall`",
+                  "4",
+                  "ElevenLabs",
+                  "His defeat",
+                  "Almost all bass, so little emotion comes through"
+                ],
+                [
+                  "`kitsune_cursed_roll_bell`",
+                  "1",
+                  "Mixed",
+                  "Cursed roll",
+                  "Old computer hit still inside"
+                ],
+                [
+                  "`tax`",
+                  "1",
+                  "Computer",
+                  "He takes your coins. The Coin Crow uses it too",
+                  "**Still contains the old buzzy computer Fox laugh**"
+                ],
+                [
+                  "`fox_punish_drop`",
+                  "1",
+                  "Computer",
+                  "A Debt punishment lands",
+                  "Measures as nearly all bass, so likely a dull thud instead of a gong"
+                ],
+                [
+                  "`fox_debt_tick`, `curse_sting`, `lights_out`",
+                  "5",
+                  "Computer",
+                  "Debt rising, curses, lights going out",
+                  "Generic synth"
+                ],
+                [
+                  "`kitsune_foxfire_cast`, `kitsune_pip_steal`, `kitsune_defeat_shatter`",
+                  "5",
+                  "Computer",
+                  "Fire, stealing Pip, his end",
+                  "Generic synth"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "What went wrong"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**No single voice.** One-line sound-effect prompts produced three characters instead of one Fox.",
+                "**Muffled.** In the laughs, 93 to 97% of the sound sits in the low bass range, with almost none of the breath and teeth that make a voice feel close.",
+                "**Processed.** A fake echo was added on top, and some moments shift the pitch.",
+                "**Nobody listened.** Takes were chosen by measurements and a second AI.",
+                "**Gaps.** His tail sweep borrows an ordinary sword swish, and his fire pillars are silent."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "You most likely heard these ElevenLabs takes, since they went into the game on December 23. If your copy was older than that night, you heard the buzzy computer laugh instead. Both need replacing."
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "The fix",
+              "text": "One designed Fox voice, real fox and animal textures layered under it, no fake echo, and several takes for you to choose from."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Rescued takes",
+              "text": "60 of the 191 ElevenLabs takes already paid for were never used, including real fox barks, howls and growls. The report found them in a temporary folder that could be wiped. All 191 have since been copied to permanent storage."
+            }
+          ]
+        },
+        {
+          "id": "gaps",
+          "title": "Other boss sound gaps",
+          "blurb": "Silent skills, shared pops and one warning ping for everything.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Tanuki, Koi and Daruma have no voice at all.",
+                "The five land bosses fall with the same small pop as a slime, plus a shared fanfare.",
+                "Master Slime’s ROLL and RAIN are silent. SPIT uses the generic shot sound.",
+                "One warning ping covers every enemy and boss.",
+                "20 ordinary creatures from Lands 2 to 6 have no sounds of their own."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batch-1",
+          "title": "Batch 1: Fox and bosses",
+          "blurb": "34 existing sounds, about 40 new. About 2,400 credits, plus about 3,000 set aside for designing voices.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Set",
+                "Sounds",
+                "Direction"
+              ],
+              "rows": [
+                [
+                  "**Fox voice**",
+                  "5 redone: laugh, heh, cackle, snarl, fall",
+                  "One designed voice: old, elegant, amused, close to your ear. Real fox chatter under the laughs, real growl under the snarl. A snarl is the same Fox losing patience"
+                ],
+                [
+                  "**Fox effects**",
+                  "9: the cursed bell plus the 8 computer-made sounds",
+                  "Dry wood, temple bell, cold blue fire. Debt ticks like an abacus bead. `tax` becomes coins sliding away, with a separate bird sound for the Coin Crow"
+                ],
+                [
+                  "**Boss skills**",
+                  "12: Dragon fireworks and flame; Tanuki drum, lightning and gust; Koi surge, splash and chime; Daruma roll, thud, quake and bell",
+                  "Real materials: folded paper, taiko skin, storm air, deep water, lacquered wood, packed snow"
+                ],
+                [
+                  "**Shared boss sounds**",
+                  "8: warning ping, boss die hit, `roar`, `slime_slam`, `dragon_roar`, `elite`, `slam`, `splat`",
+                  "The warning cuts through everything. The die sounds like heavy carved bone"
+                ],
+                [
+                  "**New boss voices**",
+                  "About 20: wake, hurt, stumble and freed for five land bosses",
+                  "Slime: wet, silly gurgle. Dragon: rustling paper roar. Tanuki: jolly belly laugh. Koi: two-note water song. Daruma: deep wooden groan"
+                ],
+                [
+                  "**New skill sounds**",
+                  "About 20",
+                  "Made as each new skill is built: swallow, blackout, storm solo, tower topple, nine tails, tail sweep, fire pillar"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Rules for every batch"
+            },
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Make about 8 takes per sound and shortlist the best 3. **You pick by ear, inside the game.**",
+                "No computer-made layer underneath. Trim each sound so it starts instantly.",
+                "Tune chimes and warnings to the music, so they never clash.",
+                "Keep the prompt and take number for every file."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batch-2",
+          "title": "Batch 2: combat, dice and movement",
+          "blurb": "39 existing sounds, about 40 new. About 1,300 credits.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Set",
+                "Sounds",
+                "Direction"
+              ],
+              "rows": [
+                [
+                  "**Ninja and stars**",
+                  "15: throws, critical hit, star hit, jumps, dash, landing, hurt, death, swing, shoot, catch, bounce",
+                  "Light cloth, thin steel, short and crisp. You hear these thousands of times, so nothing tiring"
+                ],
+                [
+                  "**Pip and dice**",
+                  "9: hurl, tip, juggle, legs, scurry, grab, clack, tumble, landing",
+                  "A small carved bone die with a cheeky personality"
+                ],
+                [
+                  "**Die face powers**",
+                  "12",
+                  "One clear material for each power, with no synth layer"
+                ],
+                [
+                  "**Other combat**",
+                  "3: `kill`, `full`, `poof`",
+                  "A soft paper-and-smoke pop"
+                ],
+                [
+                  "**New creature sounds**",
+                  "About 40: attack and defeat for 20 creatures",
+                  "Small, readable, and different by land"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "batch-3",
+          "title": "Batch 3: interface, rewards, cutscenes and music",
+          "blurb": "14 interface sounds, 13 scenes and 11 songs. Most of the credits.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Set",
+                "Count",
+                "Direction"
+              ],
+              "rows": [
+                [
+                  "**Interface and rewards**",
+                  "14 sounds: menus, coin, benches, room unlock, heal, mercy, portal, room clear, rare and legendary drops, streak chimes",
+                  "Wood, paper and small bells. Streak chimes climb with the music"
+                ],
+                [
+                  "**Cutscenes**",
+                  "13 scenes (26 files)",
+                  "Real effects and scored music, using the new Fox voice"
+                ],
+                [
+                  "**Songs**",
+                  "11 computer-made songs, plus the Fox boss song’s other layers",
+                  "Real shamisen, koto, flute and taiko with a modern beat. Keep the tempo so THUNDER BEAT still lands"
+                ],
+                [
+                  "**Ambience**",
+                  "None",
+                  "Already ElevenLabs. Redo only if you dislike one"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "credits",
+          "title": "Credits",
+          "blurb": "About 70,000 for everything, or 100,000 with generous retries.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Work",
+                "Estimated credits"
+              ],
+              "rows": [
+                [
+                  "Batch 1: Fox and bosses",
+                  "About 2,400, plus about 3,000 set aside for designing voices"
+                ],
+                [
+                  "Batch 2: combat, dice, movement",
+                  "About 1,300"
+                ],
+                [
+                  "Batch 3: interface and rewards",
+                  "About 340"
+                ],
+                [
+                  "Batch 3: cutscenes",
+                  "About 5,200 (mostly music)"
+                ],
+                [
+                  "Batch 3: songs",
+                  "About 43,000, plus 15,000 set aside for layers"
+                ],
+                [
+                  "**Everything**",
+                  "**About 70,000, or 100,000 with generous retries**"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "**What this is based on:** the real cost of the December 23 session. Short effects cost 1 to 5 credits a take and a two-minute song take cost about 900. It assumes 8 takes per effect and 4 per song. The set-aside amounts are guesses.",
+                "**Does it fit?** Yes. On December 23 the Creator plan had about 132,500 of 143,824 credits left, resetting January 7, 2027. The balance was not rechecked for this report.",
+                "**Biggest risk:** songs must split into layers that build with the fight. Test one song before paying for all of them.",
+                "**Phase it by your ears, not by price.** Every sound effect in the game costs less than a handful of songs.",
+                "**Steam requires you to disclose AI-made audio**, and ElevenLabs counts."
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "start-batch-1",
+          "source": "Part C, decision 10",
+          "prompt": "Start ElevenLabs Batch 1 now, Fox and bosses?",
+          "type": "single",
+          "hint": "Yes, Fox voice first.",
+          "recommended": [
+            "yes-fox-voice-first"
+          ],
+          "section": "batch-1",
+          "options": [
+            {
+              "id": "yes-fox-voice-first",
+              "label": "Yes, Fox voice first"
+            },
+            {
+              "id": "yes-boss-sounds-first",
+              "label": "Yes, boss sounds first"
+            },
+            {
+              "id": "not-yet",
+              "label": "Not yet"
+            }
+          ]
+        },
+        {
+          "id": "fox-words",
+          "source": "Part C, decision 11",
+          "prompt": "Does the Fox speak words?",
+          "type": "single",
+          "hint": "No. Only laughs, growls and breaths in one designed voice.",
+          "recommended": [
+            "no-only-laughs-growls-and-breaths"
+          ],
+          "section": "fox",
+          "options": [
+            {
+              "id": "no-only-laughs-growls-and-breaths",
+              "label": "No, only laughs, growls and breaths"
+            },
+            {
+              "id": "a-few-short-spoken-lines",
+              "label": "A few short spoken lines"
+            }
+          ]
+        },
+        {
+          "id": "pick-by-ear",
+          "source": "Part C, decision 12",
+          "prompt": "You pick the final Fox and boss takes by ear before they go in?",
+          "type": "single",
+          "hint": "Yes, from a shortlist of 3.",
+          "recommended": [
+            "yes-from-a-shortlist-of-3"
+          ],
+          "section": "batch-1",
+          "options": [
+            {
+              "id": "yes-from-a-shortlist-of-3",
+              "label": "Yes, from a shortlist of 3"
+            },
+            {
+              "id": "only-the-fox",
+              "label": "Only the Fox"
+            },
+            {
+              "id": "no-choose-for-me",
+              "label": "No, choose for me"
+            }
+          ]
+        },
+        {
+          "id": "batches-2-3",
+          "source": "Part C, decision 13",
+          "prompt": "Batches 2 and 3 after that, including all music and cutscenes?",
+          "type": "single",
+          "hint": "Yes, with one test song before the rest.",
+          "recommended": [
+            "yes-with-one-test-song-first"
+          ],
+          "section": "credits",
+          "options": [
+            {
+              "id": "yes-with-one-test-song-first",
+              "label": "Yes, with one test song first"
+            },
+            {
+              "id": "batch-2-only-for-now",
+              "label": "Batch 2 only for now"
+            },
+            {
+              "id": "decide-after-batch-1",
+              "label": "Decide after Batch 1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-small-polish",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — Small Polish Calls",
+      "status": "needs_review",
+      "postedAt": "2026-12-26",
+      "source": "Three small calls left over from the December 26 polish work and boss review.",
+      "summary": {
+        "lead": "Three quick yes-or-no style calls. Each one is small to build, and each changes how something feels, so they need your answer rather than a guess.",
+        "stats": [
+          {
+            "value": "3",
+            "label": "quick calls"
+          }
+        ],
+        "points": [
+          "**Gear drop spins.** Should ordinary gear spin once or twice in the air before it lands?",
+          "**Hexed faces in new offers.** Can a hexed face show up in a normal offer, or does it stay a Fox-only trick?",
+          "**Boss die past Stumble.** Can you overshoot Stumble by hitting too much, or does Stumble lock once it’s rolled?"
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "spins",
+          "title": "Gear drop spins",
+          "blurb": "Today it depends on how long the gear is in the air.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Gear pops out of a monster, turns in the air and lands in its frame. Right now a drop that stays up for 0.75 seconds or longer turns twice, and a shorter one turns once."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Choice",
+                "What it feels like"
+              ],
+              "rows": [
+                [
+                  "1 spin",
+                  "Quicker and calmer. You read the item sooner"
+                ],
+                [
+                  "2 spins",
+                  "A bit more show on every drop"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hexed",
+          "title": "Hexed faces in new offers",
+          "blurb": "A hexed face does nothing until a Die Bench or the Teahouse lifts it.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Today a hex is a punishment: the Fox stops one of your faces from working until the next Die Bench or Teahouse."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Choice",
+                "What it means"
+              ],
+              "rows": [
+                [
+                  "Allow in normal offers",
+                  "Offers get riskier, and lifting hexes matters more"
+                ],
+                [
+                  "Keep special or Fox-only",
+                  "A hex always means the Fox did it, so normal offers stay clean"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stumble",
+          "title": "Boss die tipping past Stumble",
+          "blurb": "Three star hits tip a boss’s die one side over. Keep hitting and it can tip past Stumble.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Choice",
+                "What it means"
+              ],
+              "rows": [
+                [
+                  "Allow tipping past",
+                  "Keeps the skill of knowing when to stop hitting"
+                ],
+                [
+                  "Lock Stumble",
+                  "Kinder. Once Stumble is up, it stays up"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Earlier suggestion",
+              "text": "Keep tipping past Stumble possible, but light Stumble in gold so you can see when to stop."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "gear-spins",
+          "source": "Small polish 1",
+          "prompt": "Ordinary gear drops: 1 spin or 2 spins?",
+          "type": "single",
+          "hint": "No pick. This one is pure feel.",
+          "section": "spins",
+          "options": [
+            {
+              "id": "1-spin",
+              "label": "1 spin"
+            },
+            {
+              "id": "2-spins",
+              "label": "2 spins"
+            },
+            {
+              "id": "keep-today-s-mix",
+              "label": "Keep today’s mix",
+              "detail": "Long drops spin twice, short ones once"
+            }
+          ]
+        },
+        {
+          "id": "hexed-offers",
+          "source": "Small polish 2",
+          "prompt": "Hexed faces in new offers?",
+          "type": "single",
+          "hint": "No pick recorded. Your call.",
+          "section": "hexed",
+          "options": [
+            {
+              "id": "allow-in-normal-offers",
+              "label": "Allow in normal offers"
+            },
+            {
+              "id": "keep-special-or-fox-only",
+              "label": "Keep special or Fox-only"
+            }
+          ]
+        },
+        {
+          "id": "stumble-lock",
+          "source": "Small polish 3",
+          "prompt": "Can a boss’s die tip past Stumble?",
+          "type": "single",
+          "hint": "Keep it, but light Stumble in gold so you know when to stop.",
+          "recommended": [
+            "yes-and-light-stumble-in-gold"
+          ],
+          "section": "stumble",
+          "options": [
+            {
+              "id": "yes-and-light-stumble-in-gold",
+              "label": "Yes, and light Stumble in gold"
+            },
+            {
+              "id": "yes-exactly-as-today",
+              "label": "Yes, exactly as today"
+            },
+            {
+              "id": "no-lock-stumble-once-rolled",
+              "label": "No, lock Stumble once rolled"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "et-m0-lacquer-noir",
+      "project": "emerald-tower",
+      "title": "Emerald Tower — M0 Back Booth Lacquer Noir Proof",
+      "status": "needs_review",
+      "postedAt": "2026-12-26",
+      "source": "M0 look proof renders, December 25, 2026. Both images are work-in-progress Blender renders, not the game running live.",
+      "summary": {
+        "lead": "This is the look test for the whole game: carved wooden figures in a miniature noir card parlor at 2 a.m. If it makes you stop scrolling, approve it, and the remaining 2048px bake and live Godot capture can resume.",
+        "stats": [
+          {
+            "value": "2",
+            "label": "renders to judge"
+          },
+          {
+            "value": "8 of 13",
+            "label": "texture sets baked"
+          },
+          {
+            "value": "0",
+            "label": "live Godot captures so far"
+          }
+        ],
+        "points": [
+          "**What’s shown.** The wide hero shot with full lighting, and a close-up of the dealer, cards, felt and materials.",
+          "**What’s not proven yet.** The same corner running live in Godot. That is the next step after your approval.",
+          "**The bar from the plan.** You’d stop scrolling for it, live looks as good as the still, and it runs at 60 frames per second at 1440p on your PC."
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/img/et_m0_hero_final_a.png",
+          "thumb": "assets/img/thumbs/et_m0_hero_final_a.webp",
+          "width": 1920,
+          "height": 1080,
+          "caption": "Hero shot: the Back Booth under one brass lamp",
+          "alt": "Two carved wooden figures play cards in a curved burgundy leather booth under a brass lamp, with a green-lit cigarette machine in the corner"
+        },
+        {
+          "src": "assets/img/et_m0_closeup_v05.png",
+          "thumb": "assets/img/thumbs/et_m0_closeup_v05.webp",
+          "width": 1280,
+          "height": 720,
+          "caption": "Close-up: the dealer, painted face, cards and felt",
+          "alt": "Close-up of a carved wooden dealer in a striped shirt and vest sliding an ace across green felt, with a second ace slipping from the sleeve"
+        }
+      ],
+      "sections": [
+        {
+          "id": "look",
+          "title": "What to look for",
+          "blurb": "The proof is only about the look. No gameplay is in it.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Lighting",
+                  "body": "One warm brass lamp over the table, dust and smoke in the beam, and real darkness beyond it. The bar glows out of focus behind."
+                },
+                {
+                  "title": "Emerald",
+                  "body": "Emerald is only ever light, and it means the Tower is acting. Here it comes from the cigarette machine."
+                },
+                {
+                  "title": "Figures",
+                  "body": "The climber is matte and chipped. The house dealer has white gloves, striped sleeves, a painted face, visible joints and a card slipping from the sleeve."
+                },
+                {
+                  "title": "Materials",
+                  "body": "Tufted burgundy leather, dark wood panelling, brass trim, woven green felt. Nothing looks new: every surface has a chip, stain or fingerprint."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "next",
+          "title": "What happens if you approve",
+          "blurb": "Finish the bake, export the scene, then capture it running in Godot.",
+          "blocks": [
+            {
+              "type": "list",
+              "ordered": true,
+              "items": [
+                "Finish the texture bake. Eight of 13 sets are done, the cigarette machine was part-way, and the lamp, props, curtain and bar are left at 2048px.",
+                "Export the corner and load it in Godot with matching lamp, glow and fog.",
+                "Capture a real in-engine screenshot, framed to match the hero shot.",
+                "Show you the still and the live version side by side."
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "If it doesn’t pass",
+              "text": "The plan allows three rounds. After three failed rounds, the style choice is reopened."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "approve-look",
+          "source": "M0 look proof 1",
+          "prompt": "Approve this look, and resume the 2048px bake and live Godot capture?",
+          "type": "single",
+          "hint": "No pick. This one is for your eyes.",
+          "section": "next",
+          "options": [
+            {
+              "id": "yes-approve-and-resume",
+              "label": "Yes, approve and resume"
+            },
+            {
+              "id": "yes-with-the-tweaks-below",
+              "label": "Yes, with the tweaks below"
+            },
+            {
+              "id": "not-yet-show-me-another-pass",
+              "label": "Not yet, show me another pass"
+            }
+          ]
+        },
+        {
+          "id": "look-tweaks",
+          "source": "M0 look proof 2",
+          "prompt": "Any lighting or material tweaks?",
+          "type": "multi",
+          "hint": "Pick as many as you like.",
+          "section": "look",
+          "notePrompt": "What should change?",
+          "options": [
+            {
+              "id": "no-tweaks",
+              "label": "No tweaks",
+              "exclusive": true
+            },
+            {
+              "id": "brighter-lamp",
+              "label": "Brighter lamp"
+            },
+            {
+              "id": "easier-to-read-faces",
+              "label": "Easier-to-read faces"
+            },
+            {
+              "id": "less-green-glow",
+              "label": "Less green glow"
+            },
+            {
+              "id": "more-green-glow",
+              "label": "More green glow"
+            },
+            {
+              "id": "less-shiny-leather-and-wood",
+              "label": "Less shiny leather and wood"
+            },
+            {
+              "id": "more-wear-and-chips",
+              "label": "More wear and chips"
+            },
+            {
+              "id": "something-else",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-drops-pacing-9644612",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — Drops, Pacing & Throwing Stars (9644612)",
+      "status": "approved",
+      "botStage": {
+        "label": "Approved",
+        "tone": "done"
+      },
+      "postedAt": "2026-12-26",
+      "pickedUpAt": "2026-12-27T07:31:08.000Z",
+      "source": "Build and fix reports, December 26, 2026. Final commit 9644612.",
+      "summary": {
+        "lead": "You tested this one and approved it. Gear stays where it lands, shops ask for one choice, the capsule cat has its own room, and ordinary stars stop at the first monster.",
+        "stats": [
+          {
+            "value": "5,945",
+            "label": "checks passed"
+          },
+          {
+            "value": "0",
+            "label": "failed"
+          }
+        ],
+        "points": [
+          "**Drops.** Gear falls straight down and stays there. Coins hop up and fly to you, over the ground and never through it.",
+          "**Pacing.** The Treasure Room is pick 1 of 3. The Teahouse sells a rice cake plus one other thing.",
+          "**Capsule Cat.** Its own room behind its own door, with 3 pulls at 40, 60 and 90 coins.",
+          "**Stars.** Ricochet bounces off walls only. A normal star hits one monster and is gone."
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/img/ssn_doors_1.png",
+          "width": 960,
+          "height": 540,
+          "pixelArt": true,
+          "caption": "Room 2: three doors, now with a Capsule Cat door",
+          "alt": "The ninja stands in front of three shrine gates labelled Fox Deal, Treasure and Capsule Cat"
+        },
+        {
+          "src": "assets/img/ssn_teahouse.png",
+          "width": 960,
+          "height": 540,
+          "pixelArt": true,
+          "caption": "Teahouse: a rice cake for 30, plus BUY 1 of three",
+          "alt": "The Teahouse with a rice cake for 30 coins and a Buy 1 sign over items for 60, 70 and 80 coins"
+        },
+        {
+          "src": "assets/img/ssn_cat_1.png",
+          "width": 960,
+          "height": 540,
+          "pixelArt": true,
+          "caption": "Capsule Cat room: 60 coins, 2 LEFT",
+          "alt": "The ninja beside a capsule machine showing a price of 60 coins and 2 left"
+        },
+        {
+          "src": "assets/img/ssn_coins_2.png",
+          "width": 960,
+          "height": 540,
+          "pixelArt": true,
+          "caption": "Room clear: coins fly to you, arrows point to gear",
+          "alt": "Room Clear screen with a line of coins flying through the air to the ninja and gear arrows at the right edge"
+        }
+      ],
+      "sections": [
+        {
+          "id": "changed",
+          "title": "What changed",
+          "blurb": "Everything in the approved build.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**Gear never slides.** It steps aside only for a gate, uneven ground, a pit or other gear. A small arrow with the gear’s icon points to anything out of view.",
+                "**The Reward Die** comes down well clear of any gear.",
+                "**Hearts** stay where they land until you’re close.",
+                "**Treasure Room.** PICK 1 hangs over the centre stone. The other two leave in a puff, one after the other.",
+                "**Teahouse.** Rice cake 30, separate. BUY 1 of a face for 60, an upgrade for 70, or +1 STAR for 80, then 120. Walking in lifts hexes.",
+                "**Capsule Cat.** 2 LEFT, 1 LEFT, SOLD OUT. Room 3 now offers 3 of the 4 doors.",
+                "**Monster bounces** stay for the Starlight Claw, Ricochet’s 12-star roll and Plague Pinball."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fixed",
+          "title": "Fixed in the final pass",
+          "blurb": "Three bugs found in review.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Coins no longer pass through stone. In 24,820 test coins, frames spent inside the ground went from 9,442 to 0.",
+                "Plague Pinball works without Ricochet again.",
+                "Ricochet no longer gives the Starlight Claw an extra monster hit."
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ssn-cursor-anim-step1",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — Bold Ring Cursor & Step 1 Animation Fixes",
+      "status": "approved",
+      "botStage": {
+        "label": "In Progress — Review & Merge",
+        "tone": "progress"
+      },
+      "postedAt": "2026-12-26",
+      "pickedUpAt": "2026-12-27T07:31:08.000Z",
+      "source": "Step 1 build summary, December 26, 2026. Built on its own branch, not merged yet.",
+      "summary": {
+        "lead": "Aiming is untouched, as you asked. The dotted line is gone, a bold white and gold ring replaces the thin crosshair, and the Step 1 animation fixes and 3 polish tweaks are built. It’s now in review and merge.",
+        "stats": [
+          {
+            "value": "33 px",
+            "label": "ring, up from 19"
+          },
+          {
+            "value": "6,195",
+            "label": "checks passed"
+          },
+          {
+            "value": "0",
+            "label": "failed"
+          }
+        ],
+        "points": [
+          "**Cursor.** White ring with four ticks and a dark outline. Gold and tighter on an enemy, dashed when blocked or out of reach.",
+          "**Quick clicks behind him.** He keeps facing his throw until the arm is down, so he no longer snaps around mid-swing.",
+          "**Stars leave from the claw,** not his belly. What they hit is the same as before.",
+          "**Legs keep their own rhythm** while he throws, and no longer flicker when he speeds up or slows down."
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/img/ssn_cursor_now_vs_bold.png",
+          "width": 1440,
+          "height": 600,
+          "pixelArt": true,
+          "caption": "Old crosshair beside the bold white and gold rings, in all six lands. The dotted line in these mockups is now removed",
+          "alt": "Six land backgrounds, each showing the small old crosshair, the bold white ring and the gold ring"
+        },
+        {
+          "src": "assets/img/ssn_backwards_quick_click.png",
+          "width": 1260,
+          "height": 496,
+          "pixelArt": true,
+          "caption": "The old problem: after a quick click behind him, he snaps around and swings at nothing. Fixed in Step 1",
+          "alt": "Twenty-eight numbered frames showing the ninja throwing left, then flipping to face right mid-swing"
+        }
+      ],
+      "sections": [
+        {
+          "id": "cursor",
+          "title": "The new cursor",
+          "blurb": "Still the real system pointer, so it never lags behind your hand.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Moment",
+                "What the cursor does"
+              ],
+              "rows": [
+                [
+                  "Normal",
+                  "Bold white ring, four short ticks, heavy dark outline"
+                ],
+                [
+                  "On an enemy",
+                  "Turns gold and tightens to 29 px"
+                ],
+                [
+                  "You throw",
+                  "A quick small kick outward"
+                ],
+                [
+                  "Your star hits",
+                  "One crisp snap in"
+                ],
+                [
+                  "Out of reach or blocked by a wall",
+                  "Breaks into a dashed ring"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The gold corners on the enemy you’re about to hit stay, and so does Pip’s gold throw arc."
+            }
+          ]
+        },
+        {
+          "id": "polish",
+          "title": "The 3 polish tweaks",
+          "blurb": "Tithe wording, hex hint and the Capsule Cat door icon.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**Tithe card:** “Teahouse, Die Bench and Capsule Cat prices +50%.”",
+                "**Hex hint:** “DIE BENCH OR TEAHOUSE LIFTS IT”.",
+                "**Capsule Cat door icon:** the ear and patch are now orange, matching the cat inside."
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Not checked yet",
+              "text": "The pointer has only been seen on Linux at 1920×1080, not on Windows or with several monitors. Nobody has judged the feel by hand."
+            }
+          ]
+        }
+      ],
+      "questions": []
+    },
+    {
+      "id": "ssn-backpedal-alt-swipes",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja — Backpedal & Alternating Claw Swipes",
+      "status": "approved",
+      "botStage": {
+        "label": "In Progress — 400-Outfit Bake",
+        "tone": "progress"
+      },
+      "postedAt": "2026-12-26",
+      "pickedUpAt": "2026-12-27T07:31:08.000Z",
+      "source": "Animation preview and full-bake brief, December 26, 2026. Approved in chat.",
+      "summary": {
+        "lead": "You approved the one-outfit preview in chat. 58 new poses give him a real backwards move and two different claw swipes, and the full 400-outfit bake is running now.",
+        "stats": [
+          {
+            "value": "58",
+            "label": "new poses"
+          },
+          {
+            "value": "177",
+            "label": "frames per outfit"
+          },
+          {
+            "value": "400",
+            "label": "outfits baking"
+          }
+        ],
+        "points": [
+          "**Boxer backpedal.** 8 frames with toes toward the enemy and quick short steps, plus a slower careful back-step.",
+          "**Alternating swipes.** Overhand, then backhand, so holding throw flows from one into the other.",
+          "**Three heights.** Up, level and down for both swipes, so he aims where he throws and never through his own face.",
+          "**No slowdown.** The star still leaves the claw at the same instant as before."
+        ]
+      },
+      "images": [
+        {
+          "src": "assets/img/ssn_sheet_alternating_swipes.png",
+          "thumb": "assets/img/thumbs/ssn_sheet_alternating_swipes.webp",
+          "width": 3936,
+          "height": 3180,
+          "pixelArt": true,
+          "caption": "Overhand and backhand swipes at up, level and down",
+          "alt": "Sprite sheet of six rows showing overhand and backhand claw swipes aimed up, level and down, from wind-up to settle"
+        },
+        {
+          "src": "assets/img/ssn_sheet_backpedal.png",
+          "thumb": "assets/img/thumbs/ssn_sheet_backpedal.webp",
+          "width": 3584,
+          "height": 1560,
+          "pixelArt": true,
+          "caption": "Backpedal, slow back-step, quick turn and air poses",
+          "alt": "Sprite sheet showing eight backpedal frames, eight slow back-step frames, three quick-turn frames and three air poses"
+        }
+      ],
+      "sections": [
+        {
+          "id": "poses",
+          "title": "The 58 new poses",
+          "blurb": "Added after the existing 119, so nothing already in the game moves.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Set",
+                "Frames"
+              ],
+              "rows": [
+                [
+                  "Boxer backpedal",
+                  "8"
+                ],
+                [
+                  "Slow back-step",
+                  "8"
+                ],
+                [
+                  "Quick turn",
+                  "3"
+                ],
+                [
+                  "Air poses: rising, apex, falling",
+                  "3"
+                ],
+                [
+                  "Overhand and backhand swipes at up, level and down",
+                  "24"
+                ],
+                [
+                  "Settling back to ready",
+                  "4"
+                ],
+                [
+                  "Running legs while he throws",
+                  "8"
+                ],
+                [
+                  "**Total**",
+                  "**58**"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bake",
+          "title": "What’s running now",
+          "blurb": "Every outfit and wear layer gets all 177 frames, then gets checked.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "All 400 claw, hat and cloak outfits, plus the boot, armor and charm layers.",
+                "Checks for cut-off claws, loose pixels and texture size on every sheet.",
+                "Then it merges with the cursor and Step 1 work, and the full test suite runs."
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": []
+    }
+  ]
+}
