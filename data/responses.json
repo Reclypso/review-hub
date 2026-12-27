@@ -79,5 +79,24 @@
     },
     "notes": "We need more things to interact with on the maps themselves like walls to climb over or narrow sections you have to get through, actual buildings that have collision you can jump on kinda like in maplestory kerning city, things like that we need ideas for this.",
     "syncedAt": "2026-12-27T18:51:58.371Z"
+  },
+  "ssn-boss-overhaul": {
+    "status": "ready_for_bot",
+    "updatedAt": "2026-12-27T18:55:11.622Z",
+    "answers": {
+      "touch-damage": "yes-bosses-shrine-elite-and-wardens",
+      "touch-safety": "yes-all-three",
+      "drift-speed": "yes-13-to-35",
+      "boss-order": "master-slime-then-one-at-a-time",
+      "split-clock": "yes-12-seconds-and-2",
+      "gold-signature": "yes",
+      "skill-cuts": "none-build-as-listed",
+      "new-boss-art": "yes-when-we-reach-each-boss"
+    },
+    "questionNotes": {
+      "split-slimes": "just make it 2 to 4 slimes variable random, 200 health is fine maybe each slime has it's own basic ability and the slime has different colors to show you what ability they have."
+    },
+    "notes": "",
+    "syncedAt": "2026-12-27T18:55:12.159Z"
   }
 }
