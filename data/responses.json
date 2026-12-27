@@ -98,5 +98,18 @@
     },
     "notes": "",
     "syncedAt": "2026-12-27T18:55:12.159Z"
+  },
+  "ssn-elevenlabs-audio": {
+    "status": "ready_for_bot",
+    "updatedAt": "2026-12-27T18:56:24.219Z",
+    "answers": {
+      "start-batch-1": "yes-fox-voice-first",
+      "fox-words": "no-only-laughs-growls-and-breaths",
+      "pick-by-ear": "yes-from-a-shortlist-of-3",
+      "batches-2-3": "yes-with-one-test-song-first"
+    },
+    "questionNotes": {},
+    "notes": "Ya get started on the audio for everything I will let you know if something specific needs to be changed. ",
+    "syncedAt": "2026-12-27T18:56:24.786Z"
   }
 }
