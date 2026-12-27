@@ -111,5 +111,18 @@
     "questionNotes": {},
     "notes": "Ya get started on the audio for everything I will let you know if something specific needs to be changed. ",
     "syncedAt": "2026-12-27T18:56:24.786Z"
+  },
+  "ssn-small-polish": {
+    "status": "ready_for_bot",
+    "updatedAt": "2026-12-27T18:57:36.773Z",
+    "answers": {
+      "gear-spins": "keep-today-s-mix",
+      "stumble-lock": "yes-and-light-stumble-in-gold"
+    },
+    "questionNotes": {
+      "hexed-offers": "idk what this is just decide on your own"
+    },
+    "notes": "",
+    "syncedAt": "2026-12-27T18:57:37.316Z"
   }
 }
