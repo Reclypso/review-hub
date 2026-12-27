@@ -61,5 +61,23 @@
     },
     "notes": "",
     "syncedAt": "2026-12-27T18:49:59.994Z"
+  },
+  "ssn-map-sizes": {
+    "status": "ready_for_bot",
+    "updatedAt": "2026-12-27T18:51:57.872Z",
+    "answers": {
+      "favorite-shape": [
+        "tall-climbs",
+        "tight-brawls",
+        "long-running-fights"
+      ],
+      "land-shapes": "yes-a-shape-per-land",
+      "tall-camera": "glide"
+    },
+    "questionNotes": {
+      "favorite-shape": "all of them are good we need variety. "
+    },
+    "notes": "We need more things to interact with on the maps themselves like walls to climb over or narrow sections you have to get through, actual buildings that have collision you can jump on kinda like in maplestory kerning city, things like that we need ideas for this.",
+    "syncedAt": "2026-12-27T18:51:58.371Z"
   }
 }
