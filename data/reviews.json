@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T02:07:31.666Z",
+  "updatedAt": "2026-12-28T03:47:04.911Z",
   "projects": [
     {
       "id": "six-sided-ninja",
@@ -4373,6 +4373,2061 @@
         }
       ],
       "questions": []
+    },
+    {
+      "id": "ssn-modes-overview",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja \u2014 Making It Whole: the Big Picture",
+      "status": "needs_review",
+      "postedAt": "2026-12-27",
+      "source": "Opus 5.6 max game-modes and progression review, December 27, 2026. Read-only review of build 35c248f. Opus read the code and notes; it did not play.",
+      "summary": {
+        "lead": "There\u2019s plenty of game here. What\u2019s missing is a reason to roll again. One road is the only way to play, and when you finish it, the game forgets almost everything you did.",
+        "stats": [
+          {
+            "value": "1",
+            "label": "way to play today"
+          },
+          {
+            "value": "~4",
+            "label": "full runs fill every shelf"
+          },
+          {
+            "value": "1",
+            "label": "record the game keeps"
+          },
+          {
+            "value": "6",
+            "label": "ideas to fix it"
+          }
+        ],
+        "points": [
+          "**Six ideas.** A book that remembers you, boss rematches, dares on the road, a tower, the real ending, and a weekly hand from the Gambler.",
+          "**Build first:** page one of the Ledger, plus sparring with your freed bosses. Both are Small.",
+          "**First big new mode:** Boss Roll. All six bosses back to back, with a die choosing the rules.",
+          "**The heart of it:** Nine Tails and the Last Heist, the ending the story is still missing.",
+          "**One rule stays.** New things unlock looks and options, never power."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "missing",
+          "title": "What\u2019s missing today",
+          "blurb": "One road, the same rooms, and no memory.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The game holds **36 die faces, 47 pieces of gear, 21 combos, 18 fox deals, six bosses and 438 handwritten waves**. All of it sits on one road."
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "One way to play",
+                  "body": "One road, in three lengths. Zen Mode is the same road, gentler. The rest are practice rooms."
+                },
+                {
+                  "title": "The same eight rooms",
+                  "body": "Every land runs in the same order. You choose your way once: one door out of three, after room 2."
+                },
+                {
+                  "title": "Shelves fill up fast",
+                  "body": "Only 20 pieces of gear count as found. About **four finished six-land runs** fill every shelf."
+                },
+                {
+                  "title": "The game forgets you",
+                  "body": "Runs, wins, best times, streaks, combos: none are kept. The only record is your streak against the Gambler."
+                },
+                {
+                  "title": "The story ends once",
+                  "body": "The mirror shows your real face, and then there\u2019s nothing left to find out. You can pet your freed bosses. That\u2019s all they do."
+                },
+                {
+                  "title": "No \u201cthat one again\u201d",
+                  "body": "You liked Master Slime and the portals. You can\u2019t choose to replay either. The Fox waits behind 47 other rooms."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "The funny part",
+              "text": "The game already writes your last 200 runs to a small text file that never leaves your PC. Nothing in the game reads it. The Ledger could open with your real history in it."
+            }
+          ]
+        },
+        {
+          "id": "whole",
+          "title": "What a whole game answers",
+          "blurb": "Five minutes, an evening, a week, a few months.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A game you keep has something for each of these. Right now yours has a great answer to one of them."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "You\u2019ve got",
+                "Today",
+                "With this plan"
+              ],
+              "rows": [
+                [
+                  "**Five minutes**",
+                  "Bet with the Gambler",
+                  "Spar a boss. Race a portal"
+                ],
+                [
+                  "**An evening**",
+                  "The road",
+                  "The road with dares. A Boss Roll. A climb"
+                ],
+                [
+                  "**A week**",
+                  "Nothing new",
+                  "The Gambler\u2019s next hand"
+                ],
+                [
+                  "**A few months**",
+                  "20 pieces and 3 looks",
+                  "Nine tails, a full Ledger, the real ending"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "six-ideas",
+          "title": "The six ideas at a glance",
+          "blurb": "One makes the road better. Five give you something else to do.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "The Thief\u2019s Ledger",
+                  "tag": "Small, then Medium",
+                  "body": "A book at home that keeps your records, your winners, every combo and every first.",
+                  "meta": [
+                    {
+                      "label": "Come back for",
+                      "value": "the page that says 1 AWAY"
+                    }
+                  ]
+                },
+                {
+                  "title": "Boss Roll",
+                  "tag": "Small, then Medium",
+                  "body": "Spar any boss you\u2019ve freed. Then ring the bell and fight all six in a row on one health bar.",
+                  "meta": [
+                    {
+                      "label": "Come back for",
+                      "value": "a better time, and a new die for Pip to wear"
+                    }
+                  ]
+                },
+                {
+                  "title": "Dares and Crossroads",
+                  "tag": "Small, then Medium",
+                  "body": "The Fox bets you can\u2019t do something on the road. Win a rare. Lose, and it\u2019s Debt.",
+                  "meta": [
+                    {
+                      "label": "Come back for",
+                      "value": "a road that asks new questions"
+                    }
+                  ]
+                },
+                {
+                  "title": "The Pagoda",
+                  "tag": "Medium test, then Large",
+                  "body": "Finish a road and that ninja is saved. Take them up a tower and see how high they get.",
+                  "meta": [
+                    {
+                      "label": "Come back for",
+                      "value": "one more floor"
+                    }
+                  ]
+                },
+                {
+                  "title": "Nine Tails and the Last Heist",
+                  "tag": "Medium, then Large",
+                  "body": "Win with extra rules to bring the little fox\u2019s tails home. Then there\u2019s one last job.",
+                  "meta": [
+                    {
+                      "label": "Come back for",
+                      "value": "the next memory, then the real ending"
+                    }
+                  ]
+                },
+                {
+                  "title": "The Gambler\u2019s Table",
+                  "tag": "Medium",
+                  "body": "Every Monday, one hand: his ninja, his dice, his time to beat.",
+                  "meta": [
+                    {
+                      "label": "Come back for",
+                      "value": "Monday"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "**Small** mostly reuses what\u2019s there. **Medium** is one new system and some art. **Large** is several new systems, or a lot of balancing."
+            }
+          ]
+        },
+        {
+          "id": "top-picks",
+          "title": "Top picks",
+          "blurb": "If you only read one section, read this one.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "1. Ledger page one, plus sparring",
+                  "tag": "Small",
+                  "body": "The least work here. It changes how the game feels the first time you die: something was kept, and the boss who got you is waiting at home."
+                },
+                {
+                  "title": "2. Boss Roll",
+                  "tag": "Medium",
+                  "body": "The first big mode that isn\u2019t the road, built from one of the two things you liked most today."
+                },
+                {
+                  "title": "3. Nine Tails and the Last Heist",
+                  "tag": "Medium, then Large",
+                  "body": "The best reason to keep playing after the credits, and the ending the game deserves."
+                },
+                {
+                  "title": "The big swing: the Pagoda",
+                  "tag": "Medium test",
+                  "body": "Build 12 floors with no new art. If it\u2019s fun, it could be the mode people stay for. If not, park it."
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "The smallest taste",
+              "text": "A NEW BEST tag on the end card, and a rematch with Master Slime at home."
+            }
+          ]
+        },
+        {
+          "id": "build-order",
+          "title": "Build order",
+          "blurb": "One step at a time. You play each one before the next starts.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "First, let the four builds that are running now finish."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Step",
+                "Size",
+                "What you\u2019re checking"
+              ],
+              "rows": [
+                [
+                  "**1. Ledger page one, and sparring**",
+                  "Small",
+                  "Do you care about a record? Do you fight for fun?"
+                ],
+                [
+                  "**2. Save between lands**",
+                  "Medium",
+                  "Do you finish six lands more often?"
+                ],
+                [
+                  "**3. Boss Roll**",
+                  "Medium",
+                  "Do you ring the bell without being asked?"
+                ],
+                [
+                  "**4. Dares**",
+                  "Small",
+                  "Do you ever say no?"
+                ],
+                [
+                  "**5. The Pagoda, 12 floors only**",
+                  "Medium",
+                  "Keep going, or park it?"
+                ],
+                [
+                  "**6. Nine Tails, then the Last Heist**",
+                  "Medium, then Large",
+                  "Do you light one more?"
+                ],
+                [
+                  "**7. The Gambler\u2019s Table**",
+                  "Medium",
+                  "Do you replay a hand?"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "**What I moved.** Your notebook puts Nine Tails before Endless Waves. I\u2019d test the Pagoda first. You asked for something other than the six-land road, and Nine Tails is still that road."
+            }
+          ]
+        },
+        {
+          "id": "front-door",
+          "title": "Your Teahouse is the front door",
+          "blurb": "Everyone who moved in gets a job.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The title screen already has eight rows. New modes should live in your house, where you can see them."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "At home",
+                "What it starts"
+              ],
+              "rows": [
+                [
+                  "A freed boss",
+                  "A sparring match"
+                ],
+                [
+                  "A bell in the Sanctuary",
+                  "Boss Roll"
+                ],
+                [
+                  "A little torii in the garden",
+                  "Portal races"
+                ],
+                [
+                  "Daruma and his wish tablets",
+                  "Your one pinned goal"
+                ],
+                [
+                  "The small fox by the fire",
+                  "Nine Tails"
+                ],
+                [
+                  "The Gambler",
+                  "This week\u2019s hand"
+                ],
+                [
+                  "A pagoda, out the window",
+                  "The climb"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "No pile of clicks",
+              "text": "The RUN LENGTH dial can list every mode you\u2019ve opened too, and every end card gets RUN AGAIN."
+            }
+          ]
+        },
+        {
+          "id": "groundwork",
+          "title": "The groundwork",
+          "blurb": "Four quiet jobs that make the rest possible.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Save between lands",
+                  "tag": "Medium",
+                  "body": "48 rooms in one sitting is a lot. Rest at a gate and carry on tomorrow. The save is used up when you continue, so you can\u2019t rewind a bad fight."
+                },
+                {
+                  "title": "One shelf for all seven slots",
+                  "tag": "Small",
+                  "body": "Hats and cloaks never count as found today. They should, even though you\u2019d still only pick them up on the road."
+                },
+                {
+                  "title": "One box of rules",
+                  "tag": "Small to Medium",
+                  "body": "Lights out, heavier boss dice, a Fox who collects sooner. Build the twists once and four ideas share them."
+                },
+                {
+                  "title": "Same prizes for everyone",
+                  "tag": "Small",
+                  "body": "The Gambler\u2019s weekly hand needs the game to roll the same prizes for every player."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "built-or-planned",
+          "title": "Built, planned or just an idea",
+          "blurb": "What\u2019s in the game, and what\u2019s only on paper.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Where it stands",
+                "What"
+              ],
+              "rows": [
+                [
+                  "**Built**",
+                  "The road, Zen Mode, Die Lab, Fox Gates, visiting monsters, the Die Merchant"
+                ],
+                [
+                  "**Built, new art coming**",
+                  "The Teahouse, freed bosses, the Gambler\u2019s bets"
+                ],
+                [
+                  "**Planned only**",
+                  "Nine Tails, Daily Roll, combo journal. No code"
+                ],
+                [
+                  "**Notebook ideas**",
+                  "Endless Waves, the weekly loadout. No code"
+                ],
+                [
+                  "**Pitched before**",
+                  "Save between lands, portal replays, wishes. No code"
+                ],
+                [
+                  "**New today**",
+                  "Boss sparring, Boss Roll, dares, the Last Heist"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "old-rules",
+          "title": "Your old rules, checked",
+          "blurb": "Most of them stay. Today changes one.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "The rule",
+                "My verdict"
+              ],
+              "rows": [
+                [
+                  "Unlocks add options, never power",
+                  "**Keep.** Today\u2019s one exception, starting in gear you\u2019ve found, is enough"
+                ],
+                [
+                  "Nothing outside a run makes it easier",
+                  "**Keep.** A Pagoda climber is strong only inside the Pagoda"
+                ],
+                [
+                  "No more modes until the main run is fun",
+                  "**Changed by you, today.** Every mode still reuses the road\u2019s best parts"
+                ],
+                [
+                  "No daily chores",
+                  "**Keep.** Weekly, optional, and it never expires"
+                ],
+                [
+                  "Never a casino",
+                  "**Keep.** Bets are about your hands. No coins ride on luck"
+                ],
+                [
+                  "No rooms on top of rooms",
+                  "**Keep.** The Back Road swaps a room and adds none"
+                ],
+                [
+                  "Failing a puzzle costs only the prize",
+                  "**Keep for puzzles.** High Tide already bites, and a dare is a bet, so I\u2019d let it bite too"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-to-do",
+          "title": "What not to do",
+          "blurb": "The traps that ruin this kind of plan.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**No permanent power.** No levels, no stat boosts.",
+                "**Nothing that expires.** No daily login, no streak to protect.",
+                "**No second currency, no loot boxes.**",
+                "**Don\u2019t build two modes at once.** You\u2019d never know which one was fun.",
+                "**Don\u2019t hang modes on the title screen.** It\u2019s full.",
+                "**No new lands or monsters** just to feed a mode.",
+                "**No online boards yet.** Wait for Steam and real players.",
+                "**Don\u2019t tune hard modes from the bots.** They\u2019re clumsy, and people aren\u2019t clumsy in the same way."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "how-sure",
+          "title": "How sure I am",
+          "blurb": "Read, not played.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**Sure:** what\u2019s in the game, what\u2019s only planned, and what the save keeps.",
+                "**Fairly sure:** the Ledger, sparring and saving between lands. Each fixes something I can point at in the files.",
+                "**Guessing:** whether the Pagoda is fun, how hard Nine Tails should be, and how often you\u2019d take a dare.",
+                "**My own sum:** \u201cabout four runs\u201d uses the game\u2019s real drop tables, for a player who finishes every road and grabs everything new."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The full write-up, with the files behind the main claims, is in `MODES_REPORT.md`."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "modes-build-first",
+          "source": "Build order",
+          "prompt": "Which of these should Opus build first?",
+          "type": "multi",
+          "max": 3,
+          "hint": "The Ledger and sparring first, because they\u2019re small and you\u2019ll feel them right away. Then a save, so a long road fits a busy day.",
+          "recommended": [
+            "ledger-page-one",
+            "spar-and-boss-roll",
+            "save-between-lands"
+          ],
+          "section": "build-order",
+          "options": [
+            {
+              "id": "ledger-page-one",
+              "label": "Ledger, page one",
+              "detail": "Records, NEW BEST, saved winners. Small"
+            },
+            {
+              "id": "spar-and-boss-roll",
+              "label": "Sparring and Boss Roll",
+              "detail": "Small, then Medium"
+            },
+            {
+              "id": "save-between-lands",
+              "label": "Save between lands",
+              "detail": "Medium"
+            },
+            {
+              "id": "dares",
+              "label": "Dares on the road",
+              "detail": "Small"
+            },
+            {
+              "id": "pagoda-test",
+              "label": "Pagoda, 12 floors",
+              "detail": "Medium"
+            },
+            {
+              "id": "nine-tails",
+              "label": "Nine Tails",
+              "detail": "Medium, then Large with the ending"
+            },
+            {
+              "id": "gamblers-table",
+              "label": "The Gambler\u2019s Table",
+              "detail": "Medium"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-next-big",
+          "source": "Build order",
+          "prompt": "After Boss Roll, what\u2019s the next big one?",
+          "type": "single",
+          "hint": "Test the Pagoda. It\u2019s the furthest from the six-land road, so it\u2019s worth finding out early if it\u2019s fun.",
+          "recommended": [
+            "pagoda"
+          ],
+          "section": "build-order",
+          "options": [
+            {
+              "id": "pagoda",
+              "label": "The Pagoda",
+              "detail": "A 12-floor test first"
+            },
+            {
+              "id": "nine-tails",
+              "label": "Nine Tails",
+              "detail": "The story, and the real ending"
+            },
+            {
+              "id": "gamblers-table",
+              "label": "The Gambler\u2019s Table",
+              "detail": "A new hand every Monday"
+            },
+            {
+              "id": "road-first",
+              "label": "A better road",
+              "detail": "Dares, crossroads and strange rooms"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-save-between-lands",
+          "source": "Groundwork",
+          "prompt": "Rest at a land\u2019s gate and carry on another day?",
+          "type": "single",
+          "hint": "Yes, early. Today a 48-room run is one sitting or nothing.",
+          "recommended": [
+            "yes-early"
+          ],
+          "section": "groundwork",
+          "options": [
+            {
+              "id": "yes-early",
+              "label": "Yes, build it early"
+            },
+            {
+              "id": "yes-later",
+              "label": "Yes, but later"
+            },
+            {
+              "id": "no-one-sitting",
+              "label": "No, one sitting",
+              "detail": "Quitting should still end the run"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-front-door",
+          "source": "Your Teahouse is the front door",
+          "prompt": "How should you open a new mode?",
+          "type": "single",
+          "hint": "Both. Walk up to it when you\u2019re home, or pick it on the RUN LENGTH dial when you just want to play.",
+          "recommended": [
+            "home-and-dial"
+          ],
+          "section": "front-door",
+          "options": [
+            {
+              "id": "home-and-dial",
+              "label": "At home and on the dial",
+              "detail": "Walk up to it, or pick it before a run"
+            },
+            {
+              "id": "home-only",
+              "label": "Only at home",
+              "detail": "You always walk up to it"
+            },
+            {
+              "id": "menu-only",
+              "label": "Only in the menu",
+              "detail": "Fastest, less charm"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-modes-new-modes",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja \u2014 Four New Ways to Play",
+      "status": "needs_review",
+      "postedAt": "2026-12-27",
+      "source": "Opus 5.6 max game-modes and progression review, December 27, 2026. Read-only review of build 35c248f. Opus read the code and notes; it did not play.",
+      "summary": {
+        "lead": "Four modes that aren\u2019t the six-land story: rematch your bosses, climb a tower with a ninja who won, chase the real ending, or play the Gambler\u2019s hand of the week.",
+        "stats": [
+          {
+            "value": "6",
+            "label": "bosses in a Boss Roll"
+          },
+          {
+            "value": "36",
+            "label": "floors in the Pagoda"
+          },
+          {
+            "value": "8",
+            "label": "tails to bring home"
+          },
+          {
+            "value": "0",
+            "label": "new monsters needed"
+          }
+        ],
+        "points": [
+          "**Boss Roll.** Spar any freed boss at home. Then fight them all in a row, on one health bar, with a die picking the rules.",
+          "**The Pagoda.** Every ninja who finishes a road is saved. Pick one and climb: fights, a Fox Gate, a boss, a deal, repeat.",
+          "**Nine Tails.** Light extra rules, win the road, and bring the little fox\u2019s tails home. All nine open one last heist.",
+          "**The Gambler\u2019s Table.** A new hand every Monday, the same for everyone. Old hands never expire.",
+          "**They lean on what\u2019s there.** The bosses, rooms, gates and deals are built. So are most of the rule switches."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "boss-roll",
+          "title": "Boss Roll",
+          "tag": "Small, then Medium",
+          "blurb": "Your favorite fight whenever you want it. Then all six in a row.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Walk up to a freed boss and pick SPAR. When you\u2019re warm, ring the bell and fight everyone in your house, back to back, on one health bar."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "The loop",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "**You do**",
+                  "Spar, race a portal, or ring the bell."
+                ],
+                [
+                  "**You get**",
+                  "Best times, a NO HIT seal, and Pip dressed as a boss\u2019s die."
+                ],
+                [
+                  "**Why you come back**",
+                  "Every boss you free makes the Roll longer."
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How it works"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Spar** any boss who lives with you.",
+                "**The bad dream.** The last boss who beat you also turns up at home, even before you\u2019ve freed him. Practice there and skip the walk.",
+                "**Between bosses** you pick one: a new face, an upgrade or a heal.",
+                "**At the end** choose a boss you beat. Pip can wear his die from then on.",
+                "**Portal races.** All four Fox Gates, on a clock, through a small torii in the garden."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "The Rule Die"
+            },
+            {
+              "type": "text",
+              "text": "It rolls before every boss. Take what it shows, or tip it and pay in Debt."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Side",
+                "What changes"
+              ],
+              "rows": [
+                [
+                  "**HEAVY DIE**",
+                  "His die takes four star hits to tip, not three"
+                ],
+                [
+                  "**GOLD START**",
+                  "His gold move is there from the first second"
+                ],
+                [
+                  "**SHORT TEMPER**",
+                  "The Fox collects at 5 Debt, not 6"
+                ],
+                [
+                  "**LIGHTS OUT**",
+                  "You, Pip and fire are the only light"
+                ],
+                [
+                  "**BODYGUARD**",
+                  "An elite joins in"
+                ],
+                [
+                  "**MERCY**",
+                  "No rule. You heal instead"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Good to know",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "**Why it matters**",
+                  "You liked Master Slime, and every other boss is being rebuilt to match him. Today you meet each one once a road, at most."
+                ],
+                [
+                  "**Already there**",
+                  "The code can drop you into any boss room or portal, but only as a testing shortcut. Every Rule Die side has a switch."
+                ],
+                [
+                  "**Risk**",
+                  "The full Roll waits for the boss rebuild. Some rules will be unfair with some bosses, so it needs a \u201cnever together\u201d list."
+                ],
+                [
+                  "**It works when**",
+                  "You fight a boss twice in a row on purpose."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pagoda",
+          "title": "The Pagoda",
+          "tag": "Medium test, then Large",
+          "blurb": "Winners don\u2019t disappear. They climb.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Finish any road and that ninja is saved on a scroll: outfit, dice, levels and combos. Pick a scroll, walk to the Pagoda, and see how high they get."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "The loop",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "**You do**",
+                  "Climb with a ninja who won."
+                ],
+                [
+                  "**You get**",
+                  "A lit window for every floor, and a new look at floors 12, 24 and 36."
+                ],
+                [
+                  "**Why you come back**",
+                  "One more floor. Or a better climber."
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How it works"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Four quick fights.** One wave each.",
+                "**One Fox Gate.** A puzzle or a High Tide climb. Fail it and you only miss its prize.",
+                "**A boss.**",
+                "**Sign one of three fox deals** to go on. Then the next six floors begin."
+              ],
+              "ordered": true
+            },
+            {
+              "type": "text",
+              "text": "Six blocks make 36 floors, with the Nine-Tailed Fox at the top. Then the tower keeps going."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "You can already see it",
+              "text": "A pagoda with lit windows is painted on the skyline of the very first room. Every floor you reach would light one more window, out there and from your own house."
+            },
+            {
+              "type": "callout",
+              "tone": "good",
+              "title": "The very top",
+              "text": "The Fox has 18 deals. One every six floors makes 108, the number of times temple bells ring in Japan at New Year. Nobody is meant to get there. Somebody will."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Good to know",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "**Why it matters**",
+                  "Today the best ninja you ever build vanishes on the win screen. Here, winning is where something starts."
+                ],
+                [
+                  "**Already there**",
+                  "54 fight rooms, six bosses, four gates and 18 deals. It grew out of your Endless Waves idea."
+                ],
+                [
+                  "**Risk**",
+                  "My least certain idea. It\u2019s still mostly fighting. So build 12 floors, play them, then decide. Harder floors mean nastier mixes, never longer health bars."
+                ],
+                [
+                  "**It works when**",
+                  "You play a road just to bring home a better climber."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nine-tails",
+          "title": "Nine Tails",
+          "tag": "Medium",
+          "blurb": "The small fox by your fire has one tail. He used to have nine.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "After your first full win he asks: **ONE MORE GAME?** Eight tails are still out there, and each one is a rule. Light as many as you dare, then walk the road."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "The loop",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "**You do**",
+                  "Light up to eight rules and win all six lands."
+                ],
+                [
+                  "**You get**",
+                  "Every lit tail comes home at once, each with a picture and one line of the past."
+                ],
+                [
+                  "**Why you come back**",
+                  "The next memory. And carrying one more than last time."
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Tail",
+                "The rule"
+              ],
+              "rows": [
+                [
+                  "**SHORT TEMPER**",
+                  "The Fox collects at 5 Debt, not 6"
+                ],
+                [
+                  "**HEAVY DICE**",
+                  "Boss dice take four star hits to tip"
+                ],
+                [
+                  "**GREEDY HOUSE**",
+                  "Everything costs half again as much"
+                ],
+                [
+                  "**THIN BROTH**",
+                  "Heals of 2 only give 1"
+                ],
+                [
+                  "**MARKED CARD**",
+                  "One face starts cursed: double power, +1 Debt each time it lands"
+                ],
+                [
+                  "**ELITE NIGHT**",
+                  "An elite in every fight"
+                ],
+                [
+                  "**DOUBLE ROLL**",
+                  "Bosses roll twice"
+                ],
+                [
+                  "**THE FOX CHEATS BACK**",
+                  "Once a room, he tips your die"
+                ]
+              ],
+              "caption": "Six of the eight are switches the code already has. The last two are new work."
+            },
+            {
+              "type": "text",
+              "text": "**One change to your plan.** It lists nine rules. I\u2019d drop \u201cenemies hit harder\u201d, the dullest. That leaves eight, which is exactly how many tails he\u2019s missing."
+            },
+            {
+              "type": "text",
+              "text": "**Fair play.** Losing costs nothing. Zen wins bring tails home too. A careful player needs eight wins. A brave one needs two or three."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Good to know",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "**Why it matters**",
+                  "The story has a great start and a great finish, and no afterwards."
+                ],
+                [
+                  "**Already there**",
+                  "The rule switches, and the little fox already sitting by your fire."
+                ],
+                [
+                  "**Risk**",
+                  "Nobody has measured how hard the road is for people. Bots win one six-land run in 72, but they\u2019re clumsy. Tune it from your runs."
+                ],
+                [
+                  "**It works when**",
+                  "You light one tail more than you should."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "last-heist",
+          "title": "The Last Heist",
+          "tag": "Large, with the memories",
+          "blurb": "The real ending. Big spoiler, but it\u2019s your game.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "**The memories.** Every tail is a bet he once won. A rice cake. The Slime\u2019s crown. The Dragon\u2019s lanterns. The Tanuki\u2019s drum. The Koi\u2019s moon. Daruma\u2019s arms. The Gambler\u2019s face. And last of all, yours."
+            },
+            {
+              "type": "heading",
+              "text": "When the ninth tail is home"
+            },
+            {
+              "type": "list",
+              "items": [
+                "The road runs on past the Fox Court, back to the shrine where you stole Pip.",
+                "The altar is empty. The gate is shut, and it won\u2019t open while you\u2019re carrying him.",
+                "The Fox told you to keep him. **Nobody ever asked Pip.** So you put him down.",
+                "You walk out alone. No music. Nobody bouncing at your heels. You get about five steps."
+              ],
+              "ordered": true
+            },
+            {
+              "type": "quotes",
+              "items": [
+                "WAIT FOR ME!"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Leave Pip lying around today and he grows legs, shouts that line and runs after you. This time he had a choice."
+            },
+            {
+              "type": "text",
+              "text": "Then the title screen changes. Under EVERY SIX IS BORROWED, a second line appears: **EXCEPT THIS ONE.**"
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "Keep it quiet",
+              "text": "This only works with no badge popping up over it. The rewards wait at home: nine foxfire tails, and your own face to wear."
+            }
+          ]
+        },
+        {
+          "id": "gamblers-table",
+          "title": "The Gambler\u2019s Table",
+          "tag": "Medium",
+          "blurb": "New hand every Monday. Same cards for everyone.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "One claw, one outfit, six faces, one twist and one land. He\u2019s already set a time. Beat it."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "The loop",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "**You do**",
+                  "Play his hand as often as you like."
+                ],
+                [
+                  "**You get**",
+                  "A stamp for beating his time. Six stamps: Pip in the Gambler\u2019s black and gold."
+                ],
+                [
+                  "**Why you come back**",
+                  "New hand on Monday."
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "items": [
+                "**No internet.** The date picks the hand.",
+                "**Same for everyone.** Same rooms, same offers, same prizes. Your throws stay your own.",
+                "**Nothing expires.** Old hands stay in his drawer.",
+                "**Friends\u2019 times** can come later, on Steam."
+              ]
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Good to know",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "**Why it matters**",
+                  "A reason to open the game next week, and builds you\u2019d never pick yourself."
+                ],
+                [
+                  "**Already there**",
+                  "The Gambler, his bets and his grudge. It\u2019s the weekly loadout from your notebook, and it replaces the planned Daily Roll."
+                ],
+                [
+                  "**Risk**",
+                  "A dull hand is a dull week. It needs about 26 good ones, and a person should beat each before it ships."
+                ],
+                [
+                  "**It works when**",
+                  "You play the same hand three times in a row."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "folded-in",
+          "title": "The usual modes, and where they went",
+          "blurb": "Endless, boss rush, daily, weekly, speedrun.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Mode",
+                "Where it went"
+              ],
+              "rows": [
+                [
+                  "Endless tower",
+                  "The Pagoda"
+                ],
+                [
+                  "Boss rush with rules",
+                  "Boss Roll"
+                ],
+                [
+                  "Curse ladder",
+                  "Nine Tails"
+                ],
+                [
+                  "Weekly loadout",
+                  "The Gambler\u2019s Table"
+                ],
+                [
+                  "Daily run",
+                  "Folded into the weekly hand. A week gives you time to get good. A daily one turns into a chore"
+                ],
+                [
+                  "Speedrun",
+                  "Clocks on the road, the bosses, the portals and the Table. No mode of its own"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "modes-spar-who",
+          "source": "Boss Roll",
+          "prompt": "Who can you spar at home?",
+          "type": "single",
+          "hint": "Freed bosses, plus the last one who beat you. That\u2019s the one you most want to practice on.",
+          "recommended": [
+            "freed-plus-last-loss"
+          ],
+          "section": "boss-roll",
+          "options": [
+            {
+              "id": "freed-plus-last-loss",
+              "label": "Freed, plus the last loss",
+              "detail": "The boss who beat you turns up as a bad dream"
+            },
+            {
+              "id": "freed-only",
+              "label": "Freed bosses only",
+              "detail": "You earn each rematch"
+            },
+            {
+              "id": "any-met",
+              "label": "Any boss you\u2019ve met"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-boss-roll-rules",
+          "source": "Boss Roll",
+          "prompt": "How wild should Boss Roll be?",
+          "type": "single",
+          "hint": "A Rule Die you can tip. It\u2019s the game\u2019s own trick, and no two Rolls play the same.",
+          "recommended": [
+            "rule-die"
+          ],
+          "section": "boss-roll",
+          "options": [
+            {
+              "id": "rule-die",
+              "label": "A Rule Die you can tip"
+            },
+            {
+              "id": "pick-rules",
+              "label": "I pick the rules",
+              "detail": "Choose your own limits before you start"
+            },
+            {
+              "id": "pure-race",
+              "label": "No rules, just a race",
+              "detail": "Same fight every time, best clock wins"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-pagoda-who",
+          "source": "The Pagoda",
+          "prompt": "Who climbs the Pagoda?",
+          "type": "single",
+          "hint": "A ninja who finished a road. It makes every win worth something afterwards.",
+          "recommended": [
+            "a-winner"
+          ],
+          "section": "pagoda",
+          "options": [
+            {
+              "id": "a-winner",
+              "label": "A ninja who won",
+              "detail": "Saved with their dice, levels and outfit"
+            },
+            {
+              "id": "any-gear",
+              "label": "Anyone, in any gear",
+              "detail": "Your original idea: bring your best of everything"
+            },
+            {
+              "id": "house-kit",
+              "label": "The same kit for all",
+              "detail": "Pure skill, easy to compare"
+            },
+            {
+              "id": "skip",
+              "label": "Skip the Pagoda"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-pagoda-floors",
+          "source": "The Pagoda",
+          "prompt": "What fills the floors?",
+          "type": "single",
+          "hint": "Fights, gates and bosses. The gate floor stops it from being one long brawl.",
+          "recommended": [
+            "fights-gates-bosses"
+          ],
+          "section": "pagoda",
+          "options": [
+            {
+              "id": "fights-gates-bosses",
+              "label": "Fights, gates, bosses",
+              "detail": "Four fights, one gate, one boss"
+            },
+            {
+              "id": "fights-bosses",
+              "label": "Fights and bosses only",
+              "detail": "Closest to Fight Caves"
+            },
+            {
+              "id": "mostly-climbing",
+              "label": "Mostly climbing",
+              "detail": "Jump-quest floors, with a boss every sixth"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-tails-style",
+          "source": "Nine Tails",
+          "prompt": "How do you bring the tails home?",
+          "type": "single",
+          "hint": "Light as many as you dare. Careful players take one. Show-offs take all eight.",
+          "recommended": [
+            "as-many-as-you-dare"
+          ],
+          "section": "nine-tails",
+          "options": [
+            {
+              "id": "as-many-as-you-dare",
+              "label": "As many as I dare"
+            },
+            {
+              "id": "one-at-a-time",
+              "label": "One at a time",
+              "detail": "A set order, each one harder"
+            },
+            {
+              "id": "drawn-at-random",
+              "label": "Drawn at random",
+              "detail": "The Fox deals you rules"
+            },
+            {
+              "id": "skip",
+              "label": "Skip Nine Tails"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-true-ending",
+          "source": "The Last Heist",
+          "prompt": "What happens when all nine are home?",
+          "type": "single",
+          "hint": "The Last Heist. It\u2019s small, it\u2019s quiet, and it pays off the joke the game has told since day one.",
+          "recommended": [
+            "last-heist"
+          ],
+          "section": "last-heist",
+          "options": [
+            {
+              "id": "last-heist",
+              "label": "The Last Heist",
+              "detail": "Put Pip back, and see what he does"
+            },
+            {
+              "id": "short-scene",
+              "label": "A shorter scene",
+              "detail": "The little fox gets his tails, and that\u2019s it"
+            },
+            {
+              "id": "keep-ending",
+              "label": "Keep today\u2019s ending",
+              "detail": "Tails are only for looks"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-table-rhythm",
+          "source": "The Gambler\u2019s Table",
+          "prompt": "When does the Gambler deal a new hand?",
+          "type": "single",
+          "hint": "Every Monday, and the old ones stay in his drawer so nothing is ever missed.",
+          "recommended": [
+            "every-monday"
+          ],
+          "section": "gamblers-table",
+          "options": [
+            {
+              "id": "every-monday",
+              "label": "Every Monday",
+              "detail": "Old hands stay playable"
+            },
+            {
+              "id": "when-you-win",
+              "label": "When I beat the last one",
+              "detail": "No calendar at all"
+            },
+            {
+              "id": "skip",
+              "label": "Skip this mode"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-modes-growth-road",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja \u2014 Growth, Rewards and a Road That Bets Back",
+      "status": "needs_review",
+      "postedAt": "2026-12-27",
+      "source": "Opus 5.6 max game-modes and progression review, December 27, 2026. Read-only review of build 35c248f. Opus read the code and notes; it did not play.",
+      "summary": {
+        "lead": "The game should remember what you did, show it off at home, and give the road new questions to ask. None of it makes you stronger.",
+        "stats": [
+          {
+            "value": "21",
+            "label": "combos to light up"
+          },
+          {
+            "value": "36",
+            "label": "die faces to turn over"
+          },
+          {
+            "value": "27",
+            "label": "new things to earn"
+          },
+          {
+            "value": "0",
+            "label": "extra power"
+          }
+        ],
+        "points": [
+          "**The Thief\u2019s Ledger.** One book for your records, your winners, every combo and every first. It fills itself in.",
+          "**Six gold dots** under the title. Each part of the game has one finish line. Six lit is 100%.",
+          "**27 new things to earn.** New dice for Pip to wear, gold claws, trails, and changes to your house.",
+          "**Dares.** At each land\u2019s gate the Fox bets you can\u2019t do something. Win a rare. Lose, and it\u2019s Debt.",
+          "**Crossroads.** After the mini-boss, choose the Teahouse or a strange room. Still eight rooms."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "ledger",
+          "title": "The Thief\u2019s Ledger",
+          "tag": "Small, then Medium",
+          "blurb": "The game starts remembering you.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Today a legendary run and a terrible one leave the same mark: none. With the Ledger, even a run you lose can light something up."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "The loop",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "**You do**",
+                  "Play anything at all."
+                ],
+                [
+                  "**You get**",
+                  "NEW BEST on the end card, a combo lit up, a dot on your claw."
+                ],
+                [
+                  "**Why you come back**",
+                  "The book says 1 AWAY."
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "What\u2019s in it"
+            },
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "Page one",
+                  "tag": "Small",
+                  "body": "Runs, wins, fastest road, biggest hit, longest streak. Beat one and the end card says NEW BEST."
+                },
+                {
+                  "title": "Winners",
+                  "tag": "Small",
+                  "body": "Every win is kept as a card: outfit, six dice, combos. The Pagoda puts them back to work."
+                },
+                {
+                  "title": "Combos",
+                  "tag": "Small",
+                  "body": "21 dark shapes. Make one and it stays lit. Missing one face? It says 1 AWAY."
+                },
+                {
+                  "title": "Six dots on every claw",
+                  "tag": "Medium",
+                  "body": "Beat a boss, beat three different ones, make a combo, hit a \u00d76 streak, finish a road, then one dare of its own. Six dots turn its flash gold."
+                },
+                {
+                  "title": "The wall of 36",
+                  "tag": "Medium",
+                  "body": "Every die face hangs face-down in the Dice Vault until you do its one \u201cfirst\u201d. Each full row of six changes something in your house."
+                },
+                {
+                  "title": "One pinned goal",
+                  "tag": "Small",
+                  "body": "Hang a wish with Daruma. He gets one eye when you make it and the other when you keep it. It never runs out."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Good to know",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "**Why it matters**",
+                  "Every run leaves a mark. It also gives the new collection rooms something to show, since claws and faces are open almost from the start."
+                ],
+                [
+                  "**Already there**",
+                  "A run file nobody reads yet, gold art for all 36 faces, stars that already awaken for looks only, and the collection rooms being built now."
+                ],
+                [
+                  "**Risk**",
+                  "Homework. So the gold dot asks for the 21 combos and nothing more, and nothing counts to a thousand."
+                ],
+                [
+                  "**It works when**",
+                  "You read the end card instead of skipping it."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gold-dots",
+          "title": "Six gold dots under the title",
+          "tag": "Small",
+          "blurb": "What 100% means, at a glance.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Each part of the game has one clear finish line. Cross it, and a gold dot lights up under the game\u2019s name, like the six on a die."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Dot",
+                "Lights up when"
+              ],
+              "rows": [
+                [
+                  "**The Road**",
+                  "You win all six lands"
+                ],
+                [
+                  "**The Ledger**",
+                  "You\u2019ve made all 21 combos"
+                ],
+                [
+                  "**The Bosses**",
+                  "You finish a Boss Roll with all six"
+                ],
+                [
+                  "**The Pagoda**",
+                  "You reach floor 36"
+                ],
+                [
+                  "**The Tails**",
+                  "All nine are home"
+                ],
+                [
+                  "**The Table**",
+                  "You beat six of the Gambler\u2019s times"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rewards",
+          "title": "What you earn",
+          "blurb": "It looks amazing and does nothing.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "You asked for rewards that feel like the NX shop. Today there are 3 looks to win. This adds 27 things."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Where",
+                "What you get"
+              ],
+              "rows": [
+                [
+                  "**Boss Roll**",
+                  "**6** dice for Pip to wear: Jelly, Lantern, Thunder, Moon, Daruma, Fox"
+                ],
+                [
+                  "**Claw dots**",
+                  "**9** claws with a gold flash"
+                ],
+                [
+                  "**The wall of 36**",
+                  "**6** changes to your house, one per full row of six"
+                ],
+                [
+                  "**The Pagoda**",
+                  "**3** effects: a swarm of little lanterns, storm steps, windows of light"
+                ],
+                [
+                  "**Nine Tails**",
+                  "**2** big ones: nine foxfire tails behind you, and your own face to wear"
+                ],
+                [
+                  "**The Gambler**",
+                  "**1** Pip in black and gold"
+                ]
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Keep new clothes rare",
+              "text": "The hero is drawn as 400 complete outfits. One new hat means about 50 more sheets of art, and a cloak about 80. A new Pip is just a fresh set of colors. So make Pips and trails the everyday prizes."
+            }
+          ]
+        },
+        {
+          "id": "power-rule",
+          "title": "Looks, never power",
+          "blurb": "The rule that holds the whole plan together.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The road gives gear. Everything outside it gives looks, story and trophies. **None of the 27 rewards touches a number.**"
+            },
+            {
+              "type": "text",
+              "text": "One exception exists today: boots, stars, armor and charms you\u2019ve found can be worn from the first room. I\u2019d keep that, and stop there."
+            },
+            {
+              "type": "text",
+              "text": "The Pagoda is the one new bend. A climber brings a finished ninja\u2019s strength along, but only inside the tower."
+            }
+          ]
+        },
+        {
+          "id": "dares",
+          "title": "Dares",
+          "tag": "Small",
+          "blurb": "A deal is something you sign. A dare is something you do.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "At each land\u2019s gate the Fox offers two dares. Take one, or walk past. It lasts for that land only."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "The loop",
+                "What happens"
+              ],
+              "rows": [
+                [
+                  "**You do**",
+                  "Take a dare for one land."
+                ],
+                [
+                  "**You get**",
+                  "Win: your pick of three rare prizes. Lose: +2 Debt."
+                ],
+                [
+                  "**Why you come back**",
+                  "No two roads ask you the same thing."
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Dare",
+                "What you do"
+              ],
+              "rows": [
+                [
+                  "**HANDS OFF**",
+                  "No tips. Take what the die gives you"
+                ],
+                [
+                  "**RUNNING TAB**",
+                  "Walk into the boss room with 4 Debt or more"
+                ],
+                [
+                  "**STRAIGHT SIX**",
+                  "Land six different faces in a row"
+                ],
+                [
+                  "**SHOW-OFF**",
+                  "Land the same face four times in a row"
+                ],
+                [
+                  "**CLEAN KILL**",
+                  "Beat the mini-boss without getting hurt"
+                ],
+                [
+                  "**TRAVEL LIGHT**",
+                  "Starter clothes only"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Good to know",
+                "Details"
+              ],
+              "rows": [
+                [
+                  "**Why it matters**",
+                  "You\u2019ll always spend most of your time on the road. Dares change how you play it, not how much health a monster has."
+                ],
+                [
+                  "**Already there**",
+                  "The pick-one-of-three rare prize from High Tide, the deal screen, and \u201cStraights\u201d from your notebook."
+                ],
+                [
+                  "**Risk**",
+                  "More to read at the gate. So: two dares, one short line each, and you can walk straight past."
+                ],
+                [
+                  "**It works when**",
+                  "You turn down a dare and regret it."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "crossroads",
+          "title": "Crossroads and strange rooms",
+          "tag": "Medium",
+          "blurb": "A second choice of route, with the same eight rooms.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "After the mini-boss, the road splits."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Door",
+                "What\u2019s behind it"
+              ],
+              "rows": [
+                [
+                  "**TEAHOUSE**",
+                  "Heal, buy, breathe"
+                ],
+                [
+                  "**BACK ROAD**",
+                  "No rest, a strange room, a better prize"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Four strange rooms are still waiting"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**Marked Thief.** Chase him down before he gets away. I\u2019d build this one first.",
+                "**Lights Out.** Throw Pip to see what\u2019s coming.",
+                "**Sleeping Prize.** Gold under a sleeping fox.",
+                "**Festival Truce.** Nobody fights. There\u2019s a mask stall."
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Only the Die Merchant is built today, and he shows up about every other time you cross the Lantern Market."
+            }
+          ]
+        },
+        {
+          "id": "house-rules",
+          "title": "House Rules",
+          "tag": "Small",
+          "blurb": "One twist for the whole road. Stranger, not harder.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Before a run, roll one if you feel like it. This one waits for the box of rules that Boss Roll needs."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Rule",
+                "What changes"
+              ],
+              "rows": [
+                [
+                  "**BLACKOUT**",
+                  "You, Pip and fire are the only light"
+                ],
+                [
+                  "**MIXED COMPANY**",
+                  "Visitors from other lands in every fight"
+                ],
+                [
+                  "**GLASS NINJA**",
+                  "You hit twice as hard, and so do they"
+                ],
+                [
+                  "**ODD DICE**",
+                  "You start with six random faces"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Nine Tails and the Gambler\u2019s Table pull from the same box, so each new twist gets used four times."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "modes-ledger-depth",
+          "source": "The Thief\u2019s Ledger",
+          "prompt": "How much of the Ledger do you want?",
+          "type": "single",
+          "hint": "Page one now. Then let each new mode bring its own page, so it never feels like a checklist dumped on you.",
+          "recommended": [
+            "grow-it"
+          ],
+          "section": "ledger",
+          "options": [
+            {
+              "id": "grow-it",
+              "label": "Page one, then grow it",
+              "detail": "A new page with each mode"
+            },
+            {
+              "id": "page-one-only",
+              "label": "Page one only",
+              "detail": "Records and winners, nothing else"
+            },
+            {
+              "id": "whole-book",
+              "label": "The whole book at once"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-hundred-percent",
+          "source": "Six gold dots",
+          "prompt": "How should the game show 100%?",
+          "type": "single",
+          "hint": "Six gold dots. You can read them in a second, and each one is a thing you did.",
+          "recommended": [
+            "six-dots"
+          ],
+          "section": "gold-dots",
+          "options": [
+            {
+              "id": "six-dots",
+              "label": "Six gold dots",
+              "detail": "Under the title, one per finish line"
+            },
+            {
+              "id": "percent",
+              "label": "A percentage",
+              "detail": "Counts every little thing"
+            },
+            {
+              "id": "house-shows-it",
+              "label": "Only the house shows it",
+              "detail": "No number and no dots"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-reward-taste",
+          "source": "What you earn",
+          "prompt": "Which rewards would you actually chase?",
+          "type": "multi",
+          "max": 3,
+          "hint": "New dice for Pip, trails and the claw glow. They look great in motion and they\u2019re cheap to make a lot of.",
+          "recommended": [
+            "pip-dice",
+            "trails",
+            "gold-claws"
+          ],
+          "section": "rewards",
+          "options": [
+            {
+              "id": "pip-dice",
+              "label": "New dice for Pip",
+              "detail": "Jelly, Lantern, Thunder, Moon and more"
+            },
+            {
+              "id": "trails",
+              "label": "Trails and auras",
+              "detail": "Foxfire tails, lantern swarm, storm steps"
+            },
+            {
+              "id": "gold-claws",
+              "label": "Gold claw flashes"
+            },
+            {
+              "id": "house-things",
+              "label": "Things for the house",
+              "detail": "Props, trophies and little secrets"
+            },
+            {
+              "id": "clothes",
+              "label": "New clothes",
+              "detail": "The most art work, so fewer of them"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-power-rule",
+          "source": "Looks, never power",
+          "prompt": "Keep the rule: rewards never make you stronger?",
+          "type": "single",
+          "hint": "Yes. It keeps a win meaning something, and it keeps new players and old ones on the same road.",
+          "recommended": [
+            "keep-it"
+          ],
+          "section": "power-rule",
+          "options": [
+            {
+              "id": "keep-it",
+              "label": "Yes, looks only"
+            },
+            {
+              "id": "small-boosts",
+              "label": "Allow small boosts",
+              "detail": "Tiny permanent upgrades between runs"
+            },
+            {
+              "id": "more-choices",
+              "label": "Looks, plus more choices",
+              "detail": "New starting picks, never stronger ones"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-road-first",
+          "source": "Dares and Crossroads",
+          "prompt": "What should the road get first?",
+          "type": "single",
+          "hint": "Dares. They\u2019re small, and they change all six lands at once.",
+          "recommended": [
+            "dares"
+          ],
+          "section": "dares",
+          "options": [
+            {
+              "id": "dares",
+              "label": "Dares"
+            },
+            {
+              "id": "crossroads",
+              "label": "The crossroads",
+              "detail": "Teahouse or Back Road"
+            },
+            {
+              "id": "strange-room",
+              "label": "One strange room",
+              "detail": "Marked Thief first"
+            },
+            {
+              "id": "house-rules",
+              "label": "House Rules",
+              "detail": "One twist for the whole run"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "modes-dare-cost",
+          "source": "Dares",
+          "prompt": "What does losing a dare cost?",
+          "type": "single",
+          "hint": "+2 Debt. \u201cOnly the prize\u201d is right for puzzles. But if a dare is free to lose, you\u2019d say yes every time, and it\u2019s no longer a choice.",
+          "recommended": [
+            "two-debt"
+          ],
+          "section": "dares",
+          "options": [
+            {
+              "id": "two-debt",
+              "label": "+2 Debt"
+            },
+            {
+              "id": "only-the-prize",
+              "label": "Only the prize",
+              "detail": "Same as your puzzle rule"
+            },
+            {
+              "id": "lose-an-item",
+              "label": "One piece of gear",
+              "detail": "The harshest version"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        }
+      ]
     }
   ]
 }
