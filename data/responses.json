@@ -21,8 +21,8 @@
     "syncedAt": "2026-12-27T07:31:08.000Z"
   },
   "ssn-rpg-depth": {
-    "status": "ready_for_bot",
-    "updatedAt": "2026-12-27T18:37:39.291Z",
+    "status": "done",
+    "updatedAt": "2026-12-28T02:07:31.666Z",
     "answers": {
       "bosses-freed": "freed",
       "home-style": "a-room-i-walk-around",
@@ -44,11 +44,11 @@
       "top-puzzles": "Also I like the tide lift idea maybe tide lift can be like a get to the tower before the tide drowns you type thing a more dangerous type of jump quest with good rewards if you make it to the top in time. It's kinda like this tower climbing game where lava is below you and if you touch it you die but in this you would just get washed away with the tide and maybe lose an item if you fail and go back to your original map."
     },
     "notes": "",
-    "syncedAt": "2026-12-27T18:40:44.472Z"
+    "syncedAt": "2026-12-28T02:07:31.666Z"
   },
   "ssn-jump-quests": {
-    "status": "ready_for_bot",
-    "updatedAt": "2026-12-27T18:49:59.364Z",
+    "status": "done",
+    "updatedAt": "2026-12-28T02:07:31.666Z",
     "answers": {
       "first-course": "high-tide",
       "cheat-the-clock": "in",
@@ -60,11 +60,11 @@
       "treasure-odds": "Maybe add cosmetics and effects for rewards instead of just in game combat items like golden scarf trails or other cool fancy beautiful effects something that is premium like something in maplestory in the NX shop that costed real money and gave you a super cool effect. These extra effects can be selected at the start of any run or mode and are just cool flex items you have that dont give you in game advantage."
     },
     "notes": "",
-    "syncedAt": "2026-12-27T18:49:59.994Z"
+    "syncedAt": "2026-12-28T02:07:31.666Z"
   },
   "ssn-map-sizes": {
-    "status": "ready_for_bot",
-    "updatedAt": "2026-12-27T18:51:57.872Z",
+    "status": "done",
+    "updatedAt": "2026-12-28T02:07:31.666Z",
     "answers": {
       "favorite-shape": [
         "tall-climbs",
@@ -78,11 +78,11 @@
       "favorite-shape": "all of them are good we need variety. "
     },
     "notes": "We need more things to interact with on the maps themselves like walls to climb over or narrow sections you have to get through, actual buildings that have collision you can jump on kinda like in maplestory kerning city, things like that we need ideas for this.",
-    "syncedAt": "2026-12-27T18:51:58.371Z"
+    "syncedAt": "2026-12-28T02:07:31.666Z"
   },
   "ssn-boss-overhaul": {
-    "status": "ready_for_bot",
-    "updatedAt": "2026-12-27T18:55:11.622Z",
+    "status": "done",
+    "updatedAt": "2026-12-28T02:07:31.666Z",
     "answers": {
       "touch-damage": "yes-bosses-shrine-elite-and-wardens",
       "touch-safety": "yes-all-three",
@@ -97,11 +97,11 @@
       "split-slimes": "just make it 2 to 4 slimes variable random, 200 health is fine maybe each slime has it's own basic ability and the slime has different colors to show you what ability they have."
     },
     "notes": "",
-    "syncedAt": "2026-12-27T18:55:12.159Z"
+    "syncedAt": "2026-12-28T02:07:31.666Z"
   },
   "ssn-elevenlabs-audio": {
-    "status": "ready_for_bot",
-    "updatedAt": "2026-12-27T18:56:24.219Z",
+    "status": "done",
+    "updatedAt": "2026-12-28T02:07:31.666Z",
     "answers": {
       "start-batch-1": "yes-fox-voice-first",
       "fox-words": "no-only-laughs-growls-and-breaths",
@@ -110,11 +110,11 @@
     },
     "questionNotes": {},
     "notes": "Ya get started on the audio for everything I will let you know if something specific needs to be changed. ",
-    "syncedAt": "2026-12-27T18:56:24.786Z"
+    "syncedAt": "2026-12-28T02:07:31.666Z"
   },
   "ssn-small-polish": {
-    "status": "ready_for_bot",
-    "updatedAt": "2026-12-27T18:57:36.773Z",
+    "status": "done",
+    "updatedAt": "2026-12-28T02:07:31.666Z",
     "answers": {
       "gear-spins": "keep-today-s-mix",
       "stumble-lock": "yes-and-light-stumble-in-gold"
@@ -123,6 +123,6 @@
       "hexed-offers": "idk what this is just decide on your own"
     },
     "notes": "",
-    "syncedAt": "2026-12-27T18:57:37.316Z"
+    "syncedAt": "2026-12-28T02:07:31.666Z"
   }
 }

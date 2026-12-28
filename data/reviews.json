@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T07:31:08.000Z",
+  "updatedAt": "2026-12-28T02:07:31.666Z",
   "projects": [
     {
       "id": "six-sided-ninja",
@@ -16,7 +16,7 @@
       "id": "ssn-rpg-depth",
       "project": "six-sided-ninja",
       "title": "Six-Sided Ninja \u2014 RPG & Whole-Game Depth",
-      "status": "needs_review",
+      "status": "done",
       "postedAt": "2026-12-26",
       "source": "Opus depth analysis, December 26, 2026. Read-only review of rooms, fight plans, story scenes, notes and saved test-bot runs. Nothing was changed, and Opus has not played it, so judge feel with your own hands.",
       "summary": {
@@ -49,6 +49,17 @@
       },
       "images": [],
       "sections": [
+        {
+          "id": "shipped",
+          "title": "Shipped in 35c248f",
+          "blurb": "Merged to master on December 27, 2026, with all four tracks together.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Built and merged: the walk-around Teahouse home room, freed bosses living there, the Gambler as a rival, mid-fight Fox Gates (about two lands in three, returning to the same fight), and all 28 faces from run one. All four tracks are on master at `35c248f`, pushed to GitHub. The full test suite passed 7,018 checks, with 0 failed and 0 engine or script errors. Ready for your playtest."
+            }
+          ]
+        },
         {
           "id": "why",
           "title": "Why it feels bland now",
@@ -1082,17 +1093,17 @@
           ]
         }
       ],
-      "pickedUpAt": "2026-12-27T18:37:39.291Z",
+      "pickedUpAt": "2026-12-28T02:07:31.666Z",
       "botStage": {
-        "label": "In Progress \u2014 Opus 5.6 (Fox Gates + Teahouse)",
-        "tone": "progress"
+        "label": "Shipped (35c248f)",
+        "tone": "done"
       }
     },
     {
       "id": "ssn-jump-quests",
       "project": "six-sided-ninja",
       "title": "Six-Sided Ninja \u2014 60-Second Jump Quests",
-      "status": "needs_review",
+      "status": "done",
       "postedAt": "2026-12-26",
       "source": "Opus Jump Quest ideas, Part 1, December 26, 2026. Ideas to review; nothing is approved or built. Distances come from the game\u2019s own speed and jump numbers, and Opus has not played it, so your hands get the final say on feel. Two builds in progress change how he looks and aims when he throws, not how he moves.",
       "summary": {
@@ -1126,6 +1137,17 @@
       },
       "images": [],
       "sections": [
+        {
+          "id": "shipped",
+          "title": "Shipped in 35c248f",
+          "blurb": "Merged to master on December 27, 2026, with all four tracks together.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Built and merged: the High Tide rising-tide climb jump quest (cheat-the-clock Fox offer, rare treasure at the top, washed away returns to the map) and the three cosmetic flex looks. All four tracks are on master at `35c248f`, pushed to GitHub. The full test suite passed 7,018 checks, with 0 failed and 0 engine or script errors. Ready for your playtest."
+            }
+          ]
+        },
         {
           "id": "why-fits",
           "title": "Why it fits",
@@ -1602,17 +1624,17 @@
           ]
         }
       ],
-      "pickedUpAt": "2026-12-27T18:49:59.364Z",
+      "pickedUpAt": "2026-12-28T02:07:31.666Z",
       "botStage": {
-        "label": "In Progress \u2014 Opus 5.6 (High Tide + Cosmetics)",
-        "tone": "progress"
+        "label": "Shipped (35c248f)",
+        "tone": "done"
       }
     },
     {
       "id": "ssn-map-sizes",
       "project": "six-sided-ninja",
       "title": "Six-Sided Ninja \u2014 Different Map Sizes",
-      "status": "needs_review",
+      "status": "done",
       "postedAt": "2026-12-26",
       "source": "Opus Jump Quest and map size ideas, Part 2, December 26, 2026. Ideas to review; nothing is approved or built.",
       "summary": {
@@ -1641,6 +1663,17 @@
       },
       "images": [],
       "sections": [
+        {
+          "id": "shipped",
+          "title": "Shipped in 35c248f",
+          "blurb": "Merged to master on December 27, 2026, with all four tracks together.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Built and merged: map variety with tall, tight and long rooms, interactive buildings, walls and passages. All four tracks are on master at `35c248f`, pushed to GitHub. The full test suite passed 7,018 checks, with 0 failed and 0 engine or script errors. Ready for your playtest."
+            }
+          ]
+        },
         {
           "id": "today",
           "title": "What the game has now",
@@ -1878,17 +1911,17 @@
           ]
         }
       ],
-      "pickedUpAt": "2026-12-27T18:51:57.872Z",
+      "pickedUpAt": "2026-12-28T02:07:31.666Z",
       "botStage": {
-        "label": "In Progress \u2014 Opus 5.6 (Map Variety + Geometry)",
-        "tone": "progress"
+        "label": "Shipped (35c248f)",
+        "tone": "done"
       }
     },
     {
       "id": "ssn-boss-overhaul",
       "project": "six-sided-ninja",
       "title": "Six-Sided Ninja \u2014 Full Boss Overhaul",
-      "status": "needs_review",
+      "status": "done",
       "postedAt": "2026-12-26",
       "source": "Opus boss and audio review, Part A and Part C, December 26, 2026. Review only; nothing in the game was changed.",
       "summary": {
@@ -1921,6 +1954,17 @@
       },
       "images": [],
       "sections": [
+        {
+          "id": "shipped",
+          "title": "Shipped in 35c248f",
+          "blurb": "Merged to master on December 27, 2026, with all four tracks together.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Built and merged: the Master Slime boss overhaul, touch damage on bosses, shrine elites and wardens with the three touch-safety rules, and the split into 2-4 slimes on the 12-second clock. All four tracks are on master at `35c248f`, pushed to GitHub. The full test suite passed 7,018 checks, with 0 failed and 0 engine or script errors. Ready for your playtest."
+            }
+          ]
+        },
         {
           "id": "today",
           "title": "What the bosses do today",
@@ -2956,17 +3000,17 @@
           ]
         }
       ],
-      "pickedUpAt": "2026-12-27T18:55:11.622Z",
+      "pickedUpAt": "2026-12-28T02:07:31.666Z",
       "botStage": {
-        "label": "In Progress \u2014 Opus 5.6 (Master Slime)",
-        "tone": "progress"
+        "label": "Shipped (35c248f)",
+        "tone": "done"
       }
     },
     {
       "id": "ssn-elevenlabs-audio",
       "project": "six-sided-ninja",
       "title": "Six-Sided Ninja \u2014 Full ElevenLabs Audio Replacement",
-      "status": "needs_review",
+      "status": "done",
       "postedAt": "2026-12-26",
       "source": "Opus boss and audio review, Part B and Part C, December 26, 2026. No sound was made and no credits were spent. Opus cannot listen to audio: these findings come from sound records, the tools that made each file, exact file matching and frequency measurements. The final judgement is yours.",
       "summary": {
@@ -3023,6 +3067,17 @@
       },
       "images": [],
       "sections": [
+        {
+          "id": "shipped",
+          "title": "Shipped in 35c248f",
+          "blurb": "Merged to master on December 27, 2026, with all four tracks together.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Built and merged: every sound and song is now real ElevenLabs audio, with the 15-song Shonen soundtrack, the Concept 1 Fox God voice and cutscene audio. No synthesised sounds are left. All four tracks are on master at `35c248f`, pushed to GitHub. The full test suite passed 7,018 checks, with 0 failed and 0 engine or script errors. Ready for your playtest."
+            }
+          ]
+        },
         {
           "id": "count",
           "title": "The exact count",
@@ -3605,17 +3660,17 @@
           ]
         }
       ],
-      "pickedUpAt": "2026-12-27T18:56:24.219Z",
+      "pickedUpAt": "2026-12-28T02:07:31.666Z",
       "botStage": {
-        "label": "In Progress \u2014 Opus 5.6 (ElevenLabs Batch 1)",
-        "tone": "progress"
+        "label": "Shipped (35c248f)",
+        "tone": "done"
       }
     },
     {
       "id": "ssn-small-polish",
       "project": "six-sided-ninja",
       "title": "Six-Sided Ninja \u2014 Small Polish Calls",
-      "status": "needs_review",
+      "status": "done",
       "postedAt": "2026-12-26",
       "source": "Three small calls left over from the December 26 polish work and boss review.",
       "summary": {
@@ -3634,6 +3689,17 @@
       },
       "images": [],
       "sections": [
+        {
+          "id": "shipped",
+          "title": "Shipped in 35c248f",
+          "blurb": "Merged to master on December 27, 2026, with all four tracks together.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Built and merged: the gear spin mix kept, the light Stumble in gold, and hexed offers from the Fox only. All four tracks are on master at `35c248f`, pushed to GitHub. The full test suite passed 7,018 checks, with 0 failed and 0 engine or script errors. Ready for your playtest."
+            }
+          ]
+        },
         {
           "id": "spins",
           "title": "Gear drop spins",
@@ -3789,10 +3855,10 @@
           ]
         }
       ],
-      "pickedUpAt": "2026-12-27T18:57:36.773Z",
+      "pickedUpAt": "2026-12-28T02:07:31.666Z",
       "botStage": {
-        "label": "In Progress \u2014 Opus 5.6 (Polish)",
-        "tone": "progress"
+        "label": "Shipped (35c248f)",
+        "tone": "done"
       }
     },
     {
