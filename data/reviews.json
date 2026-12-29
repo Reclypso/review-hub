@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T03:47:04.911Z",
+  "updatedAt": "2026-12-29T03:16:58.385Z",
   "projects": [
     {
       "id": "six-sided-ninja",
@@ -6419,6 +6419,2179 @@
               "id": "lose-an-item",
               "label": "One piece of gear",
               "detail": "The harshest version"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ssn-defense-mobility-die-skills",
+      "project": "six-sided-ninja",
+      "title": "Six-Sided Ninja \u2014 Defense and Mobility Die Skills",
+      "status": "needs_review",
+      "postedAt": "2026-12-28",
+      "source": "Opus design review, December 28, 2026, from your message that evening. Read-only review of the newest die-icons build, caf88083, and the unmerged Wave 2 branches. Opus read the code and didn\u2019t play. Every number is a first guess.",
+      "summary": {
+        "lead": "You were right: 28 of today\u2019s 36 die skills are attacks. Here are your three ideas worked out, nine more, and six skills to cut.",
+        "stats": [
+          {
+            "value": "12",
+            "label": "new or remade skills, 3 of them yours"
+          },
+          {
+            "value": "6",
+            "label": "skills to cut"
+          },
+          {
+            "value": "2 \u2192 7",
+            "label": "mobility skills"
+          },
+          {
+            "value": "2 \u2192 5",
+            "label": "defense skills"
+          }
+        ],
+        "points": [
+          "**Your three come first.** Leaves and wind for 10 seconds of speed, a smokescreen where most attacks miss, and the golden aura: 5 seconds untouchable.",
+          "**Five more I\u2019d build.** Free dashes in any direction, a parry, two paper shields, extra air jumps, and vines that hold enemies.",
+          "**Six to cut.** LODESTONE, AVENGER, LAST PIP, SLOW DRIP, TAILWIND and COIN SHOT. They repeat other skills or play themselves.",
+          "**Combos stay as they are.** Every new skill takes a seat in the same family as the one that leaves.",
+          "**Nothing is built.** These are proposals. Your answers decide."
+        ]
+      },
+      "images": [],
+      "sections": [
+        {
+          "id": "plan",
+          "title": "The plan",
+          "tag": "36 stay 36",
+          "blurb": "Six skills out, six in, six reworked. Three of the eight headline skills are yours.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Kind",
+                "Today",
+                "After"
+              ],
+              "rows": [
+                [
+                  "Attack",
+                  "28",
+                  "20"
+                ],
+                [
+                  "Control (stun, pull, slow, root)",
+                  "4",
+                  "4"
+                ],
+                [
+                  "Defense",
+                  "2",
+                  "5"
+                ],
+                [
+                  "Mobility",
+                  "2",
+                  "7"
+                ]
+              ],
+              "caption": "Each skill counted once, by its main job."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Out",
+                "In",
+                "Kind"
+              ],
+              "rows": [
+                [
+                  "LODESTONE",
+                  "**SIX STEPS**",
+                  "Mobility"
+                ],
+                [
+                  "AVENGER",
+                  "**CALL BLUFF**",
+                  "Defense"
+                ],
+                [
+                  "LAST PIP",
+                  "**RED WARDS**",
+                  "Defense"
+                ],
+                [
+                  "SLOW DRIP",
+                  "**BINDWEED**",
+                  "Control"
+                ],
+                [
+                  "TAILWIND",
+                  "**PAPER CRANES**",
+                  "Mobility"
+                ],
+                [
+                  "COIN SHOT",
+                  "**SHRINE LIGHT**, your golden aura",
+                  "Defense"
+                ],
+                [
+                  "LEAF GALE, the old version",
+                  "**LEAF GALE**, your leaves and wind",
+                  "Mobility"
+                ],
+                [
+                  "SMOKE DASH",
+                  "**SMOKESCREEN**, your smokescreen",
+                  "Defense"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Four more skills change from \u201cmore damage\u201d into movement or control: NIGHTFALL, UPDRAFT, SHADOW STEP and TOXIC TRAIL. Four new ideas wait in reserve."
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "Why one out, one in",
+              "text": "Every new skill takes a seat in the same family as the old one. So all 21 combos stay as easy to build as they are now, and the Ledger wall stays 6 \u00d7 6."
+            },
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "This comes from code, not from playing",
+              "text": "I read every skill and its numbers. I didn\u2019t run the game and found no play logs. If I call a skill weak and you love it, keep it."
+            }
+          ]
+        },
+        {
+          "id": "yours",
+          "title": "Your three ideas",
+          "tag": "Build first",
+          "blurb": "Leaves and wind, the smokescreen, the golden aura.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "LEAF GALE",
+                  "tag": "Your idea \u00b7 Mobility",
+                  "body": "Leaves burst out of Pip, throw enemies back, then whirl around you for 10 seconds while you run faster.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "**+40% run speed for 10 seconds** (level 2: +50%, level 3: +60%). The burst does 40 damage and a launch"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "The ring of 12 leaves from the first version of the game, passing in front of and behind you. They stream back when you run"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "A dry rush of leaves, then a soft wind that rises with your speed"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "You reach him sooner, so the next charge starts sooner"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "A streak makes the burst hit harder. Keeping the wind up nonstop means tipping onto your streak: 1 Debt a throw"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "Good with BODYGUARD: two enemies to outrun"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "Speed only. You can still be hit"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`Leaves burst out. You run 40% faster for 10 seconds.`"
+                    },
+                    {
+                      "label": "Always",
+                      "value": "`+12% run speed.` As today"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Small. It reworks today\u2019s LEAF GALE, whose icon is already a leaf in the wind"
+                    }
+                  ]
+                },
+                {
+                  "title": "SMOKESCREEN",
+                  "tag": "Your idea \u00b7 Defense",
+                  "body": "A thick cloud where Pip lands. While you stand in it, most attacks miss.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "**70% of attacks miss, for 8 seconds.** 50% for elites and bosses. 230 pixels wide (level 2: 280, level 3: 330)"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "Low purple-grey smoke that swirls as you move. You get a bright outline. A dodge shows `MISS`"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "A paper bomb pop and a hiss. Fight sounds go a little dull inside"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "Throw him at your feet to hide, or ahead of you to have somewhere to run. Your stars fly out at full strength"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "A streak only grows the 40-damage puff. A new cloud replaces the old one"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "LIGHTS OUT: its edge glows so you can find it. HEAVY DIE: a safer spot to land four star hits"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "You have to stay put. Fire, thorns, puddles and bumping into a boss always hit"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`Smoke for 8 seconds. Most attacks miss you inside.`"
+                    },
+                    {
+                      "label": "Tooltip",
+                      "value": "`FLOOR HAZARDS STILL HIT`"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Medium. It reworks SMOKE DASH, whose icon is already a smoke puff. Each attack rolls once and the game has to remember it"
+                    }
+                  ]
+                },
+                {
+                  "title": "SHRINE LIGHT",
+                  "tag": "Your golden aura \u00b7 Defense",
+                  "body": "The Diablo-style golden aura. Nothing can hurt you for 5 seconds.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "**5 seconds, always.** Then it rests for 20 (level 2: 18, level 3: 16). A flash of 60 damage when Pip lands"
+                    },
+                    {
+                      "label": "Why a rest",
+                      "value": "Without one, copies on the die could keep you safe for well over half of a fight. With it, about a fifth"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "The richer oval from your aura mock-ups, with light at the feet and rising sparkles. It\u2019s already animated"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "A temple bell and a warm swell. A small chime for every hit it eats"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "Hold him with this face up, and throw a second before the boss\u2019s big move"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "A streak grows only the flash. The Fox still collects his Debt"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "HEAVY DIE: 5 seconds to stand still and hit his die. LIGHTS OUT: you light the room"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "Landing it while it rests gives the flash, not the safety"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`Nothing can hurt you for 5 seconds.`"
+                    },
+                    {
+                      "label": "Tooltip",
+                      "value": "`THEN RESTS 20 SECONDS`"
+                    },
+                    {
+                      "label": "Always",
+                      "value": "`+50% coins from enemies.` Kept from COIN SHOT"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Medium. Being untouchable already exists in the game"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "more",
+          "title": "Five more I\u2019d build",
+          "tag": "New",
+          "blurb": "Two ways to move, two ways to block, one way to hold enemies still.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "SIX STEPS",
+                  "tag": "Mobility \u00b7 for LODESTONE",
+                  "body": "Your next 6 dashes are free and go in any direction, up and diagonal too.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "6 dashes within 8 seconds (level 2: 10, level 3: 12). Three straight up is about two and a half jumps"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "Six star pips circle your feet. One goes out per dash"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "Six notes going up a scale"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "Dash up to juggle him, or across the room to grab him"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "A streak doesn\u2019t add steps. It grows the 40-damage landing"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "GOLD START: gets you clear of the boss\u2019s signature move"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "You\u2019re untouchable during a dash, as now, but with a tiny gap between two"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`6 free dashes, in any direction.`"
+                    },
+                    {
+                      "label": "Always",
+                      "value": "`Dash through an attack: Pip charges 10%.`"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Medium"
+                    }
+                  ]
+                },
+                {
+                  "title": "CALL BLUFF",
+                  "tag": "Defense, parry \u00b7 for AVENGER",
+                  "body": "You take a stance. The next hit doesn\u2019t hurt you and goes back to whoever sent it.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "One hit within 4 seconds (level 2: 5, level 3: 6). 90 damage back. Close attackers are stunned for 1.5 seconds, bosses for less than half that"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "A mirror-bright star turns in front of you. Then a freeze, a white slash and `BLUFF!`"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "One high held note, then a hard clang"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "If nobody hits you, he gets 25% of his charge back"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "The counter grows with your power. At \u00d73 it hits for 270"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "BODYGUARD: two attackers, more chances to be hit"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "One hit. Floor hazards are blocked, but nothing flies back"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`The next hit within 4 seconds bounces back.`"
+                    },
+                    {
+                      "label": "Always",
+                      "value": "`+2 stars per throw for 5 seconds after you block or take a hit.`"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Medium"
+                    }
+                  ]
+                },
+                {
+                  "title": "RED WARDS",
+                  "tag": "Defense, shield \u00b7 for LAST PIP",
+                  "body": "Two paper charms with red ink circle you. Each one blocks a hit.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "2 wards (level 2: 3, level 3: 4). They last until used or until you leave the room"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "Two slips of paper on a slow orbit. One burns away per hit"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "Paper flutter, then a snap and a sizzle"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "The one to throw early, when there\u2019s nothing to dodge yet"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "No extra wards from a streak. It grows the 50-damage landing"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "SHORT TEMPER: tipping to it brings the Fox closer"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "Refills every 12 seconds at most. Floor hazards use up wards too"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`2 wards. Each blocks a hit.`"
+                    },
+                    {
+                      "label": "Tooltip",
+                      "value": "`REFILLS EVERY 12 SECONDS AT MOST`"
+                    },
+                    {
+                      "label": "Always",
+                      "value": "`+60% star damage at 2 HP or less.` Kept from LAST PIP"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Small"
+                    }
+                  ]
+                },
+                {
+                  "title": "PAPER CRANES",
+                  "tag": "Mobility, air \u00b7 for TAILWIND",
+                  "body": "A paper crane unfolds under your foot whenever you jump in mid-air.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "3 extra jumps each time you leave the ground, for 8 seconds (level 2: 10, level 3: 12). Each is a bit lower than a normal jump"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "A white crane takes the push and glides off. The ones you have left hover at your shoulder"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "A quick fold and two wingbeats, higher each time"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "Juggling him gets much easier. Hitting him always comes before a jump"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "A streak grows the 40-damage gust, not the jumps"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "Nothing special"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "The air isn\u2019t safe. Flyers and shots still reach you"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`3 extra jumps in mid-air, for 8 seconds.`"
+                    },
+                    {
+                      "label": "Always",
+                      "value": "`-40% dash cooldown.` Kept from TAILWIND"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Small"
+                    }
+                  ]
+                },
+                {
+                  "title": "BINDWEED",
+                  "tag": "Control, root \u00b7 for SLOW DRIP",
+                  "body": "Vines crawl out from Pip and hold every enemy on the ground where it stands.",
+                  "meta": [
+                    {
+                      "label": "Numbers",
+                      "value": "Held for 3 seconds, 360 pixels wide (level 2: 420, level 3: 480). 20 damage and poison. Elites 1.5 seconds"
+                    },
+                    {
+                      "label": "You see",
+                      "value": "Green-violet vines coil up their legs. Small white flowers wilt as time runs out"
+                    },
+                    {
+                      "label": "You hear",
+                      "value": "Creaking rope and leaves, then a wet snap"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "Walk away, or line up his next landing on enemies that can\u2019t move"
+                    },
+                    {
+                      "label": "Streak, Debt",
+                      "value": "A streak raises the damage only"
+                    },
+                    {
+                      "label": "Rule Die",
+                      "value": "BODYGUARD: takes him out of the fight for a moment"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "Held enemies can still attack. Flyers are free. Bosses are only poisoned"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`Roots enemies on the ground for 3 seconds.`"
+                    },
+                    {
+                      "label": "Always",
+                      "value": "`Every 6th star hit leaves a poison pool.` Kept from SLOW DRIP"
+                    },
+                    {
+                      "label": "Work",
+                      "value": "Medium"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "title": "Four in reserve",
+          "tag": "Not now",
+          "blurb": "Good enough to write down. Each has a reason to wait.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "BACK DOOR",
+                  "tag": "Defense and mobility",
+                  "body": "Pip\u2019s landing spot is marked for 10 seconds. The next hit sends you there instead of hurting you.",
+                  "meta": [
+                    {
+                      "label": "Levels",
+                      "value": "12 seconds at level 2, 14 at level 3"
+                    },
+                    {
+                      "label": "Look, sound",
+                      "value": "A small shadow door in the floor. A knock when it opens, a slam when it shuts"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "Throw him somewhere safe first. A streak grows only a 50-damage slam at the door"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "One use. If the mark is on fire, that\u2019s where you land"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`The next hit sends you back to Pip\u2019s mark instead.`"
+                    },
+                    {
+                      "label": "Why it waits",
+                      "value": "Close to BODY SWAP and RED WARDS"
+                    }
+                  ]
+                },
+                {
+                  "title": "SLOW ROLL",
+                  "tag": "Utility, slow time",
+                  "body": "Everything but you and Pip moves at half speed for 4 seconds. Bosses at 80%.",
+                  "meta": [
+                    {
+                      "label": "Levels",
+                      "value": "4.5 seconds at level 2, 5 at level 3"
+                    },
+                    {
+                      "label": "Look, sound",
+                      "value": "Colors fade, a big die turns slowly behind the room, and every sound drops in pitch"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "He flies at normal speed, so juggling gets easy. A streak doesn\u2019t slow more. GOLD START: time to read the boss\u2019s signature move"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "Short, and nothing takes extra damage"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`Enemies move at half speed for 4 seconds.`"
+                    },
+                    {
+                      "label": "Why it waits",
+                      "value": "The reworked NIGHTFALL does nearly the same. Pick one"
+                    }
+                  ]
+                },
+                {
+                  "title": "SHED SKIN",
+                  "tag": "Defense",
+                  "body": "For 10 seconds, the next hit only gets your skin. It draws attacks for a moment, then bursts for 60 damage and poison.",
+                  "meta": [
+                    {
+                      "label": "Levels",
+                      "value": "A wider burst: 100, 120, 140 pixels"
+                    },
+                    {
+                      "label": "Look, sound",
+                      "value": "A pale paper copy of you that crumples. A dry peel, then a wet pop"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "No special link. A streak grows the burst. BODYGUARD: a second target helps"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "One hit"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`The next hit only gets your skin. It bursts.`"
+                    },
+                    {
+                      "label": "Why it waits",
+                      "value": "Half RED WARDS, half DECOY"
+                    }
+                  ]
+                },
+                {
+                  "title": "WALL CLAWS",
+                  "tag": "Mobility, walls",
+                  "body": "For 8 seconds you can cling to any wall, climb it and jump off. Stars from a wall hit 25% harder.",
+                  "meta": [
+                    {
+                      "label": "Levels",
+                      "value": "10 seconds at level 2, 12 at level 3"
+                    },
+                    {
+                      "label": "Look, sound",
+                      "value": "Sparks and claw marks. Metal on stone"
+                    },
+                    {
+                      "label": "With Pip",
+                      "value": "You can reach him on high ledges. A streak doesn\u2019t add time. Nothing special with the Rule Die"
+                    },
+                    {
+                      "label": "Limits",
+                      "value": "Needs walls"
+                    },
+                    {
+                      "label": "Card text",
+                      "value": "`Climb any wall for 8 seconds.`"
+                    },
+                    {
+                      "label": "Why it waits",
+                      "value": "Boss rooms and most flat rooms only have their outer walls. Worth it once more rooms go up"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reworks",
+          "title": "Four more reworks",
+          "tag": "Same names, same icons",
+          "blurb": "They already sit on the die. They just don\u2019t move you or protect you yet.",
+          "blocks": [
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "Today",
+                "Instead"
+              ],
+              "rows": [
+                [
+                  "**NIGHTFALL**",
+                  "Slows enemies, and they take 40% more damage",
+                  "Enemies **and their shots** at half speed for 5 seconds. No extra damage. A boss isn\u2019t slowed, his shots are"
+                ],
+                [
+                  "**UPDRAFT**",
+                  "A wind column lifts enemies and does nothing for you",
+                  "You ride it up, about two jumps high, for 5 seconds. Enemies are thrown aside"
+                ],
+                [
+                  "**SHADOW STEP**",
+                  "Your shadow cuts 6 enemies while you watch",
+                  "Your next 3 dashes take **you** behind an enemy and cut for 60"
+                ],
+                [
+                  "**TOXIC TRAIL**",
+                  "Poison behind you for 6 seconds",
+                  "The same, and you run 25% faster while it lasts"
+                ]
+              ],
+              "caption": "Their always-bonuses stay as they are."
+            },
+            {
+              "type": "text",
+              "text": "SHADOW STEP is the one I\u2019d miss most. Its bonus is +50% star damage from behind, and today nothing in the skill takes you there."
+            }
+          ]
+        },
+        {
+          "id": "cuts",
+          "title": "Six to cut",
+          "tag": "Your pruning list",
+          "blurb": "Repeats, or skills that play themselves.",
+          "blocks": [
+            {
+              "type": "cards",
+              "items": [
+                {
+                  "title": "LODESTONE",
+                  "tag": "Star",
+                  "body": "Pulls enemies to Pip, then a 95-damage blast.",
+                  "meta": [
+                    {
+                      "label": "Why cut",
+                      "value": "CYCLONE already pulls, and better. Its bonus, coins flying to you, is also what the Magnet Seal does"
+                    },
+                    {
+                      "label": "In its seat",
+                      "value": "SIX STEPS"
+                    }
+                  ]
+                },
+                {
+                  "title": "AVENGER",
+                  "tag": "Star",
+                  "body": "12 homing stars, more when you\u2019re hurt.",
+                  "meta": [
+                    {
+                      "label": "Why cut",
+                      "value": "It aims itself. It\u2019s one of four volleys, and the third skill that says \u201clow health, more damage\u201d"
+                    },
+                    {
+                      "label": "In its seat",
+                      "value": "CALL BLUFF, which keeps the bonus and makes it better"
+                    }
+                  ]
+                },
+                {
+                  "title": "LAST PIP",
+                  "tag": "Blood",
+                  "body": "A blast that grows as you lose health.",
+                  "meta": [
+                    {
+                      "label": "Why cut",
+                      "value": "The third round blast in its family, and it\u2019s only good when you\u2019re losing. BLOOD MOON covers that"
+                    },
+                    {
+                      "label": "In its seat",
+                      "value": "RED WARDS, which keeps the bonus"
+                    }
+                  ]
+                },
+                {
+                  "title": "SLOW DRIP",
+                  "tag": "Venom",
+                  "body": "Poison drips on the nearest enemy for 8 seconds.",
+                  "meta": [
+                    {
+                      "label": "Why cut",
+                      "value": "It plays itself, and it\u2019s small. I think it\u2019s the weakest of the 36"
+                    },
+                    {
+                      "label": "In its seat",
+                      "value": "BINDWEED, which keeps the bonus"
+                    }
+                  ]
+                },
+                {
+                  "title": "TAILWIND",
+                  "tag": "Wind",
+                  "body": "A gust, then +40% run speed for 6 seconds.",
+                  "meta": [
+                    {
+                      "label": "Why cut",
+                      "value": "The same promise as your leaf idea, shorter and plainer. LEAF GALE takes over"
+                    },
+                    {
+                      "label": "In its seat",
+                      "value": "PAPER CRANES, which keeps the bonus"
+                    }
+                  ]
+                },
+                {
+                  "title": "COIN SHOT",
+                  "tag": "Fox",
+                  "body": "10 homing coins.",
+                  "meta": [
+                    {
+                      "label": "Why cut",
+                      "value": "FOXFIRE with coins on it. CROWN RAIN is the better coin show"
+                    },
+                    {
+                      "label": "In its seat",
+                      "value": "SHRINE LIGHT, which keeps the coin bonus"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "callout",
+              "tone": "info",
+              "title": "If you want to cut deeper",
+              "text": "TOADSTOOLS is next in line: venom still has VENOM BURST, TOXIC TRAIL and ROYAL JELLY for poison."
+            }
+          ]
+        },
+        {
+          "id": "audit",
+          "title": "All 36 skills, one by one",
+          "tag": "The full audit",
+          "blurb": "24 keep, 6 rework, 6 cut. The number is my guess at how fun it is, out of 5.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The repeats fall into four groups. **Volleys that aim themselves:** AVENGER, COIN SHOT, FOXFIRE, CROWN RAIN. **Round blasts at Pip:** ten skills, from STUN BELL to ROYAL JELLY. **Poison near the floor:** five. **Hits the nearest few:** SHADOW STEP, RED THREAD, THUNDERCLAP."
+            },
+            {
+              "type": "heading",
+              "text": "Star"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "What it does",
+                "Verdict"
+              ],
+              "rows": [
+                [
+                  "STAR BURST",
+                  "12 piercing stars around Pip",
+                  "**Keep** \u00b7 3. Clear and honest, a good first skill"
+                ],
+                [
+                  "RICOCHET",
+                  "12 bouncing stars. Your own stars bounce too",
+                  "**Keep** \u00b7 4. The bonus alone is a build"
+                ],
+                [
+                  "BOULDER STAR",
+                  "2 giant slow stars",
+                  "**Keep** \u00b7 4. Nothing else feels like it"
+                ],
+                [
+                  "LODESTONE",
+                  "Pull, then a blast",
+                  "**Cut** \u00b7 2. Both halves exist elsewhere"
+                ],
+                [
+                  "TWIN MOONS",
+                  "2 moons circle you for 8 seconds and pop shots",
+                  "**Keep** \u00b7 5. Attack and guard in one"
+                ],
+                [
+                  "AVENGER",
+                  "12 homing stars, more when hurt",
+                  "**Cut** \u00b7 2. A volley like three others"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Shadow"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "What it does",
+                "Verdict"
+              ],
+              "rows": [
+                [
+                  "AFTERIMAGE",
+                  "Copies throw with you for 5 seconds",
+                  "**Keep** \u00b7 4. Could start with two copies, not one"
+                ],
+                [
+                  "NIGHTFALL",
+                  "Slows the room, enemies take +40%",
+                  "**Rework** \u00b7 3. The damage half repeats CORROSION"
+                ],
+                [
+                  "DECOY",
+                  "A straw double eats shots, then bursts",
+                  "**Keep** \u00b7 5. Real defense, and clever"
+                ],
+                [
+                  "BODY SWAP",
+                  "You and Pip trade places, both ends explode",
+                  "**Keep** \u00b7 5. The best movement skill today"
+                ],
+                [
+                  "RISING SHADOW",
+                  "Spikes launch everyone on the ground",
+                  "**Keep** \u00b7 3. Simple, but the +1 air dash is great"
+                ],
+                [
+                  "SHADOW STEP",
+                  "Your shadow cuts the 6 nearest",
+                  "**Rework** \u00b7 2. You should be the one stepping"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Venom"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "What it does",
+                "Verdict"
+              ],
+              "rows": [
+                [
+                  "VENOM BURST",
+                  "A poison cloud. Your stars poison",
+                  "**Keep** \u00b7 3. Every poison build starts here"
+                ],
+                [
+                  "TOXIC TRAIL",
+                  "Poison behind you for 6 seconds",
+                  "**Rework** \u00b7 3. It\u2019s about running, so let it be fast"
+                ],
+                [
+                  "ROYAL JELLY",
+                  "A slam, two shockwaves, poison",
+                  "**Keep** \u00b7 4. A loud boss prize"
+                ],
+                [
+                  "CORROSION",
+                  "Nearby enemies take +50% for 6 seconds",
+                  "**Keep** \u00b7 3. Makes the next throw matter"
+                ],
+                [
+                  "SLOW DRIP",
+                  "Drips on the nearest enemy",
+                  "**Cut** \u00b7 1. Plays itself"
+                ],
+                [
+                  "TOADSTOOLS",
+                  "5 mushrooms burst after a moment",
+                  "**Keep** \u00b7 3. A delay you can plan around"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Wind"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "What it does",
+                "Verdict"
+              ],
+              "rows": [
+                [
+                  "SMOKE DASH",
+                  "A blast and a short shield",
+                  "**Rework** \u00b7 2. A shield you barely notice"
+                ],
+                [
+                  "CYCLONE",
+                  "Pulls enemies in and shreds them",
+                  "**Keep** \u00b7 5. Sets up everything else"
+                ],
+                [
+                  "LEAF GALE",
+                  "Two gusts launch enemies",
+                  "**Rework** \u00b7 2. The name promises more"
+                ],
+                [
+                  "TAILWIND",
+                  "A gust, then speed for 6 seconds",
+                  "**Cut** \u00b7 3. Your leaf idea does it better"
+                ],
+                [
+                  "THUNDERCLAP",
+                  "Lightning stuns up to 6 enemies",
+                  "**Keep** \u00b7 4. Feels like a prize"
+                ],
+                [
+                  "UPDRAFT",
+                  "A column lifts enemies",
+                  "**Rework** \u00b7 2. Does nothing for you"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Blood"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "What it does",
+                "Verdict"
+              ],
+              "rows": [
+                [
+                  "STUN BELL",
+                  "Stuns nearby enemies for 2.2 seconds",
+                  "**Keep** \u00b7 4. Already half a defense skill"
+                ],
+                [
+                  "GLASS FANG",
+                  "Finishes weak enemies. Deal and take double",
+                  "**Keep** \u00b7 4. A real gamble"
+                ],
+                [
+                  "BLOOD MOON",
+                  "Cuts nearby enemies, heals 1 HP on a kill",
+                  "**Keep** \u00b7 4. The only skill that heals"
+                ],
+                [
+                  "RED THREAD",
+                  "Ties 6 enemies together: hurt one, all bleed",
+                  "**Keep** \u00b7 4. Changes who you shoot"
+                ],
+                [
+                  "LAST PIP",
+                  "A blast that grows as you\u2019re hurt",
+                  "**Cut** \u00b7 2. Only good when you\u2019re losing"
+                ],
+                [
+                  "LITTLE DARUMA",
+                  "Two rollers. Survive one killing blow per land",
+                  "**Keep** \u00b7 4. The bonus saves runs"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Fox"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Skill",
+                "What it does",
+                "Verdict"
+              ],
+              "rows": [
+                [
+                  "COIN SHOT",
+                  "10 homing coins",
+                  "**Cut** \u00b7 2. A twin of two others"
+                ],
+                [
+                  "SLIME FRIEND",
+                  "A huge slime lands on them",
+                  "**Keep** \u00b7 5. Pure character"
+                ],
+                [
+                  "FOXFIRE",
+                  "9 flames hunt enemies",
+                  "**Keep** \u00b7 3. One volley is right, and it\u2019s the fox\u2019s own"
+                ],
+                [
+                  "DRAGON FIRE",
+                  "Fire runs along the floor both ways",
+                  "**Keep** \u00b7 4. A strong boss prize"
+                ],
+                [
+                  "WILD FACE",
+                  "Both neighbors on the die go off",
+                  "**Keep** \u00b7 5. The most \u201cdice\u201d of them all"
+                ],
+                [
+                  "CROWN RAIN",
+                  "Coins rain on enemies",
+                  "**Keep** \u00b7 3. The one coin skill"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rules",
+          "title": "How a defense skill works on a die",
+          "tag": "Shared rules",
+          "blurb": "Pip decides what you roll. You decide when to throw it.",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "You see Pip\u2019s face before you throw, and you can hold him as long as you like. So a defense skill is a panic button in your hand. Holding it has a price: Pip doesn\u2019t charge while you wait."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "What matters",
+                "In the game now"
+              ],
+              "rows": [
+                [
+                  "**Your health**",
+                  "6 HP, and almost every hit takes 1. \u201cTake 30% less damage\u201d would do nothing, so defense has to block or dodge whole hits"
+                ],
+                [
+                  "**When it starts**",
+                  "When Pip lands, about 1 second after the throw. Picking him up triggers nothing"
+                ],
+                [
+                  "**How often**",
+                  "About every 8 seconds in a busy fight. Never faster than 6 seconds after you have him back"
+                ],
+                [
+                  "**Steering**",
+                  "First tip free, then 1 Debt each. Tipping onto the skill you landed last always costs 1 Debt"
+                ],
+                [
+                  "**Speed**",
+                  "You run 262 pixels a second. A screen is 960 wide"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Rules for everything that lasts"
+            },
+            {
+              "type": "list",
+              "items": [
+                "**On you or on the ground.** Smoke, vines and wind columns stay where Pip landed. Everything else flies to you, wherever you are.",
+                "**No stacking.** The same skill again starts its time over. Different skills run side by side. Copies share one limit.",
+                "**Safe seconds never grow.** Streaks, juggles and curses only raise the damage of the landing. A level improves one listed number. A cursed skill works one level higher, up to 3.",
+                "**One hit, one block.** If several skills could stop a hit, only the first is used up: SHRINE LIGHT, then smoke, then CALL BLUFF, then your gear and deals, then RED WARDS.",
+                "**Leaving a room ends everything**, rests included. Time stands still in menus, cutscenes and boss intros.",
+                "**The last second blinks.**",
+                "**Pits:** there are none. I checked every fight room in all six lands, and no floor has a gap. If pits come later, no skill saves you from one."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ring",
+          "title": "Rewards and the starting six",
+          "tag": "Balance",
+          "blurb": "What you\u2019d be offered, and what you\u2019d begin with.",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "What a new run sees on its first dice"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Chance of a defense or mobility skill",
+                "Today",
+                "After"
+              ],
+              "rows": [
+                [
+                  "One new skill",
+                  "12%",
+                  "40%"
+                ],
+                [
+                  "A normal reward die",
+                  "16%",
+                  "57%"
+                ],
+                [
+                  "A die with three new skills",
+                  "33%",
+                  "100%"
+                ]
+              ],
+              "caption": "Counted from the reward code. \u201cAfter\u201d includes the mix rule and the new starting six below."
+            },
+            {
+              "type": "list",
+              "items": [
+                "**The pool today:** 28 skills, 22 of them attacks. After the swap: 14 attack, 3 control, 4 defense, 7 mobility.",
+                "**Boss prizes stay:** five skills only bosses give.",
+                "**The mix rule:** when a die shows several new skills, they come from different kinds. A three-skill die shows one attack, one mobility, and one defense or control.",
+                "**SMOKESCREEN joins the pool.** Today a starter like SMOKE DASH never comes back once you overwrite it.",
+                "**One particular skill,** say SHRINE LIGHT, turns up on about 1 normal die in 18."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "The starting six"
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Today",
+                "Proposed"
+              ],
+              "rows": [
+                [
+                  "STAR BURST",
+                  "STAR BURST"
+                ],
+                [
+                  "RICOCHET",
+                  "**SMOKESCREEN**"
+                ],
+                [
+                  "SMOKE DASH",
+                  "STUN BELL"
+                ],
+                [
+                  "CYCLONE",
+                  "RICOCHET"
+                ],
+                [
+                  "STUN BELL",
+                  "**LEAF GALE**"
+                ],
+                [
+                  "AFTERIMAGE",
+                  "AFTERIMAGE"
+                ]
+              ],
+              "caption": "In order round the die."
+            },
+            {
+              "type": "text",
+              "text": "Whatever Pip rolls, one free tip then reaches an attack **and** a way out. Only CYCLONE leaves, and it becomes a reward. With LEAF GALE next to it, every run would start with two wind skills and be halfway to a combo for free. SHRINE LIGHT is something you find."
+            },
+            {
+              "type": "text",
+              "text": "The new loadout screen picks a claw, a star and a keepsake, not skills. Nothing changes there."
+            }
+          ]
+        },
+        {
+          "id": "saves",
+          "title": "Saved ninjas, the Ledger and Wave 2",
+          "tag": "What it touches",
+          "blurb": "Read in the code, not run.",
+          "blocks": [
+            {
+              "type": "callout",
+              "tone": "warn",
+              "title": "Cut skills must not be deleted",
+              "text": "If a skill disappears from the game, loading your save swaps it for a starter on every saved ninja, and saves that. So cut skills get retired: never offered again, still there for ninjas who have them."
+            },
+            {
+              "type": "table",
+              "columns": [
+                "Where",
+                "What happens",
+                "What I\u2019d do"
+              ],
+              "rows": [
+                [
+                  "**Pagoda, saved winners**",
+                  "They climb with exactly the die they won with. Reworked skills change for them too",
+                  "Keep cut skills working for them"
+                ],
+                [
+                  "**Ledger wall**",
+                  "Six of the 36 squares get a new picture and start empty",
+                  "A row that was full stays full and keeps its Teahouse gift"
+                ],
+                [
+                  "**Dice Vault**",
+                  "New skills show up as closed doors by themselves",
+                  "Nothing"
+                ],
+                [
+                  "**Unlocks**",
+                  "There are none. Every skill can turn up from the first run",
+                  "Keep it that way"
+                ],
+                [
+                  "**Gambler\u2019s Table**",
+                  "15 of his 26 hands hold a cut skill, 19 a reworked one. His times were measured with the old ones",
+                  "See the question below"
+                ],
+                [
+                  "**Dares, Boss Roll, Nine Tails**",
+                  "One dare has a fixed list of attack skills. The others use the starting six",
+                  "Update the list. Mark old best times"
+                ],
+                [
+                  "**Fox Gates**",
+                  "They lend you the starting six. LEAF GALE makes them faster, air jumps can\u2019t skip them",
+                  "Check each gate once"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "**Timing.** Wave 2 is being merged now. This would start after it."
+            }
+          ]
+        },
+        {
+          "id": "risks",
+          "title": "Risks and build order",
+          "tag": "Before you say yes",
+          "blurb": "What could go wrong, and how to find out cheaply.",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "**Too safe.** Every block is worth a sixth of your health. The rests on SHRINE LIGHT and RED WARDS are first guesses.",
+                "**Longer fights.** Fewer attacks on a die means bosses take longer. Your stars still do the steady work, but I\u2019d measure it.",
+                "**Wrong skill, wrong time.** You\u2019ll roll SHRINE LIGHT with one slime left. Holding Pip and the free tip soften that.",
+                "**Clutter.** Leaves, moons, wards and gold light are a lot around one small ninja. At most one of them should pass in front of you.",
+                "**Two builds to watch.** Last Breath (locked at 1 HP, \u00d73 damage) with RED WARDS, and Ghost Wind with SIX STEPS."
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "The order I\u2019d build in"
+            },
+            {
+              "type": "list",
+              "items": [
+                "The shared part: what stops a hit, timers, rests.",
+                "**Your three.** Then play them.",
+                "The other five.",
+                "The four reworks, the reward pool, the starting six.",
+                "The Gambler\u2019s hands and times."
+              ],
+              "ordered": true
+            },
+            {
+              "type": "text",
+              "text": "Step 2 already answers the big question, whether defense is fun in this game, before the rest gets built."
+            },
+            {
+              "type": "text",
+              "text": "**Art:** six new skills need an icon, a Pip with that face and a golden reward die. The reworks keep theirs. **Sounds** are only ideas for now. If you build this, Opus would generate them with ElevenLabs."
+            }
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "dm-plan",
+          "source": "The plan",
+          "prompt": "How big should this change be?",
+          "type": "single",
+          "hint": "Six out, six in, plus four reworks. Your three get built and played first either way.",
+          "recommended": [
+            "full"
+          ],
+          "section": "plan",
+          "options": [
+            {
+              "id": "full",
+              "label": "The full plan",
+              "detail": "6 cut, 6 new, 6 reworked, your three included"
+            },
+            {
+              "id": "yours-first",
+              "label": "Only your three for now",
+              "detail": "Leaf Gale, Smokescreen and the aura. COIN SHOT goes, the rest waits"
+            },
+            {
+              "id": "deeper",
+              "label": "Cut deeper",
+              "detail": "More than six attack skills go"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-skill-leaf-gale",
+          "source": "LEAF GALE",
+          "prompt": "LEAF GALE: leaves and wind, 10 seconds of speed?",
+          "type": "single",
+          "hint": "Your idea. The icon and the leaf ring already exist.",
+          "recommended": [
+            "build"
+          ],
+          "section": "yours",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-leaf-follow",
+          "source": "LEAF GALE",
+          "prompt": "Do the leaves follow you, or stay where Pip lands?",
+          "type": "single",
+          "hint": "Follow you. Speed is for getting away, and a patch would hold you in place.",
+          "recommended": [
+            "follow"
+          ],
+          "section": "yours",
+          "options": [
+            {
+              "id": "follow",
+              "label": "They follow you"
+            },
+            {
+              "id": "area",
+              "label": "They stay in one spot",
+              "detail": "Fast only while you\u2019re inside the wind"
+            },
+            {
+              "id": "both",
+              "label": "Both",
+              "detail": "They follow you, and leave a short windy patch behind"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-skill-smokescreen",
+          "source": "SMOKESCREEN",
+          "prompt": "SMOKESCREEN: a cloud where most attacks miss you?",
+          "type": "single",
+          "hint": "Your idea. 70% feels high without being a promise.",
+          "recommended": [
+            "build"
+          ],
+          "section": "yours",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-smoke-boss",
+          "source": "SMOKESCREEN",
+          "prompt": "How often should elites and bosses miss you in the smoke?",
+          "type": "single",
+          "hint": "Half the time. Useful, but you can\u2019t just sit out a boss.",
+          "recommended": [
+            "half"
+          ],
+          "section": "yours",
+          "options": [
+            {
+              "id": "half",
+              "label": "50%"
+            },
+            {
+              "id": "same",
+              "label": "70%, like the rest"
+            },
+            {
+              "id": "never",
+              "label": "Never",
+              "detail": "Smoke only fools ordinary enemies"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-skill-shrine-light",
+          "source": "SHRINE LIGHT",
+          "prompt": "SHRINE LIGHT: your golden aura, 5 seconds untouchable?",
+          "type": "single",
+          "hint": "Your idea. The gold oval is already animated.",
+          "recommended": [
+            "build"
+          ],
+          "section": "yours",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-aura-limit",
+          "source": "SHRINE LIGHT",
+          "prompt": "What stops the golden aura from being always on?",
+          "type": "single",
+          "hint": "A rest you can see on the die. It\u2019s fair, and easy to learn.",
+          "recommended": [
+            "rest"
+          ],
+          "section": "yours",
+          "options": [
+            {
+              "id": "rest",
+              "label": "A 20-second rest"
+            },
+            {
+              "id": "wave",
+              "label": "Once per wave"
+            },
+            {
+              "id": "debt",
+              "label": "+1 Debt every time",
+              "detail": "More risky, more fox"
+            },
+            {
+              "id": "none",
+              "label": "Nothing",
+              "detail": "Let strong dice be strong"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-aura-name",
+          "source": "SHRINE LIGHT",
+          "prompt": "What should the golden aura be called?",
+          "type": "single",
+          "hint": "Shrine gear already means \u201cblocked\u201d in this game.",
+          "recommended": [
+            "shrine-light"
+          ],
+          "section": "yours",
+          "options": [
+            {
+              "id": "shrine-light",
+              "label": "SHRINE LIGHT"
+            },
+            {
+              "id": "golden-aura",
+              "label": "GOLDEN AURA"
+            },
+            {
+              "id": "fox-halo",
+              "label": "FOX HALO"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-skill-six-steps",
+          "source": "SIX STEPS",
+          "prompt": "SIX STEPS: six free dashes in any direction?",
+          "type": "single",
+          "hint": "The most fun to move with, I think.",
+          "recommended": [
+            "build"
+          ],
+          "section": "more",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-call-bluff",
+          "source": "CALL BLUFF",
+          "prompt": "CALL BLUFF: the next hit goes back?",
+          "type": "single",
+          "hint": "The one that rewards nerve.",
+          "recommended": [
+            "build"
+          ],
+          "section": "more",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-red-wards",
+          "source": "RED WARDS",
+          "prompt": "RED WARDS: two charms that each block a hit?",
+          "type": "single",
+          "hint": "The simplest shield, and the one to balance most carefully.",
+          "recommended": [
+            "build"
+          ],
+          "section": "more",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-paper-cranes",
+          "source": "PAPER CRANES",
+          "prompt": "PAPER CRANES: extra jumps in mid-air?",
+          "type": "single",
+          "hint": "Makes juggling Pip much easier.",
+          "recommended": [
+            "build"
+          ],
+          "section": "more",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-bindweed",
+          "source": "BINDWEED",
+          "prompt": "BINDWEED: vines that hold enemies still?",
+          "type": "single",
+          "hint": "Holds longer and wider than STUN BELL, but they can still attack.",
+          "recommended": [
+            "build"
+          ],
+          "section": "more",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-back-door",
+          "source": "BACK DOOR",
+          "prompt": "BACK DOOR: a hit sends you back to Pip\u2019s mark?",
+          "type": "single",
+          "hint": "Close to BODY SWAP.",
+          "recommended": [
+            "reserve"
+          ],
+          "section": "reserve",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build now"
+            },
+            {
+              "id": "reserve",
+              "label": "Keep in reserve"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-slow-roll",
+          "source": "SLOW ROLL",
+          "prompt": "SLOW ROLL: everyone else at half speed?",
+          "type": "single",
+          "hint": "Only if you\u2019d rather not rework NIGHTFALL.",
+          "recommended": [
+            "reserve"
+          ],
+          "section": "reserve",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build now"
+            },
+            {
+              "id": "reserve",
+              "label": "Keep in reserve"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-shed-skin",
+          "source": "SHED SKIN",
+          "prompt": "SHED SKIN: a hit only gets your skin?",
+          "type": "single",
+          "hint": "RED WARDS and DECOY cover it.",
+          "recommended": [
+            "reserve"
+          ],
+          "section": "reserve",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build now"
+            },
+            {
+              "id": "reserve",
+              "label": "Keep in reserve"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-skill-wall-claws",
+          "source": "WALL CLAWS",
+          "prompt": "WALL CLAWS: climb any wall?",
+          "type": "single",
+          "hint": "Too few walls in today\u2019s rooms.",
+          "recommended": [
+            "reserve"
+          ],
+          "section": "reserve",
+          "options": [
+            {
+              "id": "build",
+              "label": "Build now"
+            },
+            {
+              "id": "reserve",
+              "label": "Keep in reserve"
+            },
+            {
+              "id": "tweak",
+              "label": "Tweak",
+              "asksNote": true
+            },
+            {
+              "id": "skip",
+              "label": "Skip"
+            }
+          ],
+          "notePrompt": "What would you change?"
+        },
+        {
+          "id": "dm-reworks",
+          "source": "Four more reworks",
+          "prompt": "Which of these should be reworked?",
+          "type": "multi",
+          "hint": "All four. No new icons needed.",
+          "recommended": [
+            "nightfall",
+            "updraft",
+            "shadow-step",
+            "toxic-trail"
+          ],
+          "section": "reworks",
+          "options": [
+            {
+              "id": "nightfall",
+              "label": "NIGHTFALL",
+              "detail": "Slows shots too"
+            },
+            {
+              "id": "updraft",
+              "label": "UPDRAFT",
+              "detail": "You ride it up"
+            },
+            {
+              "id": "shadow-step",
+              "label": "SHADOW STEP",
+              "detail": "You step behind enemies"
+            },
+            {
+              "id": "toxic-trail",
+              "label": "TOXIC TRAIL",
+              "detail": "You run faster"
+            },
+            {
+              "id": "none",
+              "label": "None of them",
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "dm-cut-lodestone",
+          "source": "LODESTONE",
+          "prompt": "Cut LODESTONE?",
+          "type": "single",
+          "hint": "CYCLONE pulls better, and the Magnet Seal collects coins.",
+          "recommended": [
+            "cut"
+          ],
+          "section": "cuts",
+          "options": [
+            {
+              "id": "cut",
+              "label": "Cut"
+            },
+            {
+              "id": "keep",
+              "label": "Keep"
+            }
+          ]
+        },
+        {
+          "id": "dm-cut-avenger",
+          "source": "AVENGER",
+          "prompt": "Cut AVENGER?",
+          "type": "single",
+          "hint": "One of four volleys that aim themselves.",
+          "recommended": [
+            "cut"
+          ],
+          "section": "cuts",
+          "options": [
+            {
+              "id": "cut",
+              "label": "Cut"
+            },
+            {
+              "id": "keep",
+              "label": "Keep"
+            }
+          ]
+        },
+        {
+          "id": "dm-cut-last-pip",
+          "source": "LAST PIP",
+          "prompt": "Cut LAST PIP?",
+          "type": "single",
+          "hint": "The third round blast in its family.",
+          "recommended": [
+            "cut"
+          ],
+          "section": "cuts",
+          "options": [
+            {
+              "id": "cut",
+              "label": "Cut"
+            },
+            {
+              "id": "keep",
+              "label": "Keep"
+            }
+          ]
+        },
+        {
+          "id": "dm-cut-slow-drip",
+          "source": "SLOW DRIP",
+          "prompt": "Cut SLOW DRIP?",
+          "type": "single",
+          "hint": "Plays itself. My weakest of the 36.",
+          "recommended": [
+            "cut"
+          ],
+          "section": "cuts",
+          "options": [
+            {
+              "id": "cut",
+              "label": "Cut"
+            },
+            {
+              "id": "keep",
+              "label": "Keep"
+            }
+          ]
+        },
+        {
+          "id": "dm-cut-tailwind",
+          "source": "TAILWIND",
+          "prompt": "Cut TAILWIND?",
+          "type": "single",
+          "hint": "Your LEAF GALE does the same, longer.",
+          "recommended": [
+            "cut"
+          ],
+          "section": "cuts",
+          "options": [
+            {
+              "id": "cut",
+              "label": "Cut"
+            },
+            {
+              "id": "keep",
+              "label": "Keep"
+            }
+          ]
+        },
+        {
+          "id": "dm-cut-coin-shot",
+          "source": "COIN SHOT",
+          "prompt": "Cut COIN SHOT?",
+          "type": "single",
+          "hint": "CROWN RAIN is the better coin skill.",
+          "recommended": [
+            "cut"
+          ],
+          "section": "cuts",
+          "options": [
+            {
+              "id": "cut",
+              "label": "Cut"
+            },
+            {
+              "id": "keep",
+              "label": "Keep"
+            }
+          ]
+        },
+        {
+          "id": "dm-start",
+          "source": "The starting six",
+          "prompt": "What should a new run start with?",
+          "type": "single",
+          "hint": "Both of your ideas from the first minute, and always a way out one tip away.",
+          "recommended": [
+            "new-six"
+          ],
+          "section": "ring",
+          "options": [
+            {
+              "id": "new-six",
+              "label": "LEAF GALE and SMOKESCREEN",
+              "detail": "CYCLONE becomes a reward"
+            },
+            {
+              "id": "smoke-only",
+              "label": "Only SMOKESCREEN is new",
+              "detail": "It takes SMOKE DASH\u2019s place, the other five stay"
+            },
+            {
+              "id": "with-aura",
+              "label": "All three of yours",
+              "detail": "The golden aura too, from the start"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-mix",
+          "source": "Rewards",
+          "prompt": "Should reward dice mix the kinds?",
+          "type": "single",
+          "hint": "Always. Three attacks on one die is no real choice.",
+          "recommended": [
+            "always"
+          ],
+          "section": "ring",
+          "options": [
+            {
+              "id": "always",
+              "label": "Always mixed"
+            },
+            {
+              "id": "random",
+              "label": "Fully random",
+              "detail": "As today"
+            },
+            {
+              "id": "three-only",
+              "label": "Only on three-skill dice"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-saved",
+          "source": "Saved ninjas",
+          "prompt": "What about cut skills on ninjas you already saved?",
+          "type": "single",
+          "hint": "They keep them. It\u2019s the die they won with.",
+          "recommended": [
+            "keep-them"
+          ],
+          "section": "saves",
+          "options": [
+            {
+              "id": "keep-them",
+              "label": "They keep them"
+            },
+            {
+              "id": "swap",
+              "label": "They get the new skill",
+              "detail": "The one that took the same seat"
+            },
+            {
+              "id": "other",
+              "label": "Something else",
+              "asksNote": true
+            }
+          ]
+        },
+        {
+          "id": "dm-gambler",
+          "source": "Gambler\u2019s Table",
+          "prompt": "What about the Gambler\u2019s hands?",
+          "type": "single",
+          "hint": "Swap and measure again, before many records are set. Stamps you\u2019ve earned stay.",
+          "recommended": [
+            "swap"
+          ],
+          "section": "saves",
+          "options": [
+            {
+              "id": "swap",
+              "label": "Swap in the new skills",
+              "detail": "And measure his times again"
+            },
+            {
+              "id": "keep-old",
+              "label": "Keep the old skills there",
+              "detail": "The only place you\u2019d still meet them"
+            },
+            {
+              "id": "new-hands",
+              "label": "Deal 26 new hands",
+              "detail": "More work, but built around defense too"
             },
             {
               "id": "other",

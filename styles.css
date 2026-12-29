@@ -221,7 +221,7 @@ input::placeholder, textarea::placeholder { color: var(--ink-3); opacity: 1; }
 .stage { color: var(--ink-2); font-weight: 520; }
 
 /* One tick per question: filled means answered. */
-.ticks { display: flex; gap: 3px; }
+.ticks { display: flex; gap: 3px; flex-wrap: wrap; min-width: 0; }
 .tick { width: 12px; height: 5px; border-radius: 2px; background: var(--line-2); transition: background-color 200ms; }
 .tick.on { background: var(--sky); }
 .progress { display: inline-flex; align-items: center; gap: 8px; font-variant-numeric: tabular-nums; }
